@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T22:25:09.266Z",
+  "generatedAt": "2026-12-03T03:36:00.110Z",
   "demo": false,
-  "count": 122,
+  "count": 121,
   "events": [
     {
       "id": "vp-16102",
@@ -53,22 +53,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16109",
       "image": "https://www.visitplovdiv.com/sites/default/files/897547145_2007404134206193_2156149651951537907_n_0.jpg",
       "description": "\r\nЗа контакт във връзка поставяне на преместваеми обекти:\n\r\nОбявление: https://www.plovdiv.bg/wp-content/uploads/2026/10/ObyavlenieKoleda2.pdf\n\r\nСхема: https://www.plovdiv.bg/wp-content/uploads/2026/10/ShemaKoleda.pdf",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16082-26",
-      "title": "Капан за самотен мъж",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-25T17:00:00.000Z",
-      "end": "2026-11-25T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/kapan-samoten-maj",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "от Робер Тома",
       "source": "Visit Plovdiv"
     },
     {
@@ -348,36 +332,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "kolodrum-kupa-na-cev-po-volejbol-za-jeni-2026-2027-marica-plovdiv-sreshtu-ribola-kastela-harvatiq",
-      "title": "Купа на CEV по волейбол за жени 2026/2027: Марица (Пловдив) срещу Рибола (Кащела, Хърватия)",
-      "category": "volleyball",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-01T22:00:00.000Z",
-      "end": "2026-12-02T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Зала „Колодрум“",
-      "address": "ул. „Асеновградско шосе“ 8, Пловдив",
-      "url": "https://kolodrumplovdiv.com/bg/sybitia/kupa-na-cev-po-volejbol-za-jeni-2026-2027-marica-plovdiv-sreshtu-ribola-kastela-harvatiq",
-      "image": "https://kolodrumplovdiv.com/uploads/6b04237052838_big_1760790053422Ql.webp",
-      "source": "Колодрум Пловдив"
-    },
-    {
-      "id": "op-19410",
-      "title": "Коледен камион",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-02T12:00:00.000Z",
-      "end": "2026-12-02T15:00:00.000Z",
-      "venue": "бул. „Цар Борис III-ти Обединител“ 37",
-      "url": "https://opoznaiplovdiv.bg/listing/koleden-kamion-02-12-03-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-kamion-02.12-03.12.2026-768x523.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
       "id": "vp-16113-3",
       "title": "Елизабет или кралицата девственица",
       "category": "theatre",
@@ -424,6 +378,20 @@
       "url": "https://kolodrumplovdiv.com/bg/sybitia/botev-akademik-sreshtu-lokomotiv-plovdivsko-basketbolno-derbi",
       "image": "https://kolodrumplovdiv.com/uploads/6b003bf258ddb_PLVDERBY.jpg",
       "source": "Колодрум Пловдив"
+    },
+    {
+      "id": "op-19410",
+      "title": "Коледен камион",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-03T12:00:00.000Z",
+      "end": "2026-12-03T15:00:00.000Z",
+      "venue": "бул. „Цар Борис III-ти Обединител“ 37",
+      "url": "https://opoznaiplovdiv.bg/listing/koleden-kamion-02-12-03-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-kamion-02.12-03.12.2026-768x523.webp",
+      "source": "Опознай Пловдив"
     },
     {
       "id": "vp-16113-5",
@@ -604,20 +572,19 @@
       "source": "Спортен календар"
     },
     {
-      "id": "spk-8583",
-      "title": "ДТ Купа Черноморец",
-      "category": "classical",
+      "id": "spk-7788",
+      "title": "НАЦИОНАЛНА ВЕРИГА „МЛАДИ ТАЛАНТИ“ - под 11 , под 13 , под 15 г.",
+      "category": "sport-other",
       "ages": [
         "all"
       ],
-      "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T11:00:00.000Z",
-      "venue": "Спортна зала \"Нефтохимик\", Пловдив",
-      "address": "ж.к. Лазур 69, 8001 ж.к. Лазур, Бургас, Бургас",
-      "organizer": "Клуб по спортна акробатика Черноморец",
-      "url": "https://sportenkalendar.bg/sybitie/dt-kupa-cernomorec-8583",
-      "image": "https://sportenkalendar.bg//uploads/events/76ab988e-633b-45e0-90ba-7373c01edc62-6b070d89c6502256220723.png",
-      "description": "8-ми Държавен турнир „Купа Черноморец“ ?\n\nГотови ли сте за истински спортен празник в Бургас?\nНад 250 състезатели от 10 клуба излизат на квадрата в битка за отличията!\n\n? Място: Спортна зала „Нефтохимик“, гр. Бургас\n\n? Начало: 10:00 ч. (стартираме с най-малките таланти във възрастова група 6–8 г.)\n\nУчастващи клубове:\n? Бургас: „Черноморец“ (домакини), „Акро Джъмп“, „Нафтекс“, „Бургас“, „Нефтохимик“\n? Айтос: „Орел“, „Ейнджълс“\n? Варна: „Акро Старс“\n? Ботевград: „Акро Монстърс“\n? Левски: „Ив 03“\n\nЗаповядайте да подкрепим младите надежди!",
+      "start": "2026-12-05T07:00:00.000Z",
+      "end": "2026-12-06T02:00:00.000Z",
+      "venue": "Спортна зала \"Енергетик\", Пловдив",
+      "address": "ул.&quot;Александър Стамболийски&quot;42 Гълъбово България, Гълъбово",
+      "url": "https://sportenkalendar.bg/sybitie/nacionalna-veriga-mladi-talanti-pod-11-pod-13-pod-15-g-7788",
+      "image": "https://sportenkalendar.bg//uploads/events/pexels-amit-rai-8496276-6b0e8e20da0f9836041751.jpg",
+      "description": "НАЦИОНАЛНА ВЕРИГА „МЛАДИ ТАЛАНТИ“ - под 11 , под 13 , под 15 г.",
       "source": "Спортен календар"
     },
     {
@@ -1550,6 +1517,22 @@
       "url": "https://operaplovdiv.bg/bg/performance/details?id=514",
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/eeb9c945ca334e36ff09119e3513b78b4c4225e10a3a8a8f848ec6f7373f0645.jpeg&w=1500",
       "description": "Мюзикъл · За деца",
+      "source": "Опера Пловдив"
+    },
+    {
+      "id": "opera-511-202712219",
+      "title": "Вълшебната флейта",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-22T17:00:00.000Z",
+      "end": "2027-01-22T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=511",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/553bf073870aac6ee1eddae57e45e0dcedcbe358b6076e301dc3746ff2ff41aa.jpeg&w=1500",
+      "description": "Моцарт — Вълшебната флейта\nОпера",
       "source": "Опера Пловдив"
     },
     {
