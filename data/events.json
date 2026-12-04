@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T03:36:00.110Z",
+  "generatedAt": "2026-12-04T05:04:01.845Z",
   "demo": false,
-  "count": 121,
+  "count": 119,
   "events": [
     {
       "id": "vp-16102",
@@ -53,54 +53,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16109",
       "image": "https://www.visitplovdiv.com/sites/default/files/897547145_2007404134206193_2156149651951537907_n_0.jpg",
       "description": "\r\nЗа контакт във връзка поставяне на преместваеми обекти:\n\r\nОбявление: https://www.plovdiv.bg/wp-content/uploads/2026/10/ObyavlenieKoleda2.pdf\n\r\nСхема: https://www.plovdiv.bg/wp-content/uploads/2026/10/ShemaKoleda.pdf",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16086-6",
-      "title": "Турандот",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-26T17:00:00.000Z",
-      "end": "2026-11-26T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=549",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Опера – премиера",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16082-27",
-      "title": "Влюбеният дирижабъл",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-26T17:00:00.000Z",
-      "end": "2026-11-26T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/vlubeniqt-dirijabal",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "по стихове и спомени от и за Иван Методиев, Добромир Тонев, Миряна Башева и Гриша Трифонов",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16082-28",
-      "title": "Цигуларката на Бога",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-26T17:00:00.000Z",
-      "end": "2026-11-26T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/cigularkata-na-boga",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "от Стефан Цанев",
       "source": "Visit Plovdiv"
     },
     {
@@ -232,15 +184,15 @@
     },
     {
       "id": "vp-16124",
-      "title": "Коледни празници в Пловдив 2026",
+      "title": "Коледни и Новогодишни празници в Пловдив 2026",
       "category": "running",
       "ages": [
         "all"
       ],
       "start": "2026-11-30T22:00:00.000Z",
-      "end": "2026-12-28T21:59:00.000Z",
+      "end": "2026-12-31T21:59:00.000Z",
       "allDay": true,
-      "venue": "Пловдив",
+      "venue": "Различни локации",
       "price": "Безплатно",
       "organizer": "Община Пловдив",
       "url": "https://www.visitplovdiv.com/bg/node/16124",
@@ -364,36 +316,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "kolodrum-botev-akademik-sreshtu-lokomotiv-plovdivsko-basketbolno-derbi",
-      "title": "Пловдивско баскетболно дерби: Ботев Академик срещу Локомотив",
-      "category": "basketball",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-02T22:00:00.000Z",
-      "end": "2026-12-03T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Зала „Колодрум“",
-      "address": "ул. „Асеновградско шосе“ 8, Пловдив",
-      "url": "https://kolodrumplovdiv.com/bg/sybitia/botev-akademik-sreshtu-lokomotiv-plovdivsko-basketbolno-derbi",
-      "image": "https://kolodrumplovdiv.com/uploads/6b003bf258ddb_PLVDERBY.jpg",
-      "source": "Колодрум Пловдив"
-    },
-    {
-      "id": "op-19410",
-      "title": "Коледен камион",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-03T12:00:00.000Z",
-      "end": "2026-12-03T15:00:00.000Z",
-      "venue": "бул. „Цар Борис III-ти Обединител“ 37",
-      "url": "https://opoznaiplovdiv.bg/listing/koleden-kamion-02-12-03-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-kamion-02.12-03.12.2026-768x523.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
       "id": "vp-16113-5",
       "title": "Догодина по същото време",
       "category": "theatre",
@@ -426,42 +348,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "pp-159-20261231900",
-      "title": "Хамлет",
-      "category": "puppet",
-      "ages": [
-        "under18",
-        "18-40",
-        "40plus"
-      ],
-      "start": "2026-12-03T17:00:00.000Z",
-      "end": "2026-12-03T20:00:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/159-%D1%85%D0%B0%D0%BC%D0%BB%D0%B5%D1%82",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_159/small_list.jpg?f=64457",
-      "description": "Подходящо за 16+ г.\nТова е различен и атрактивен спектакъл, който с шега и лекота представя сериозния шекспиров сюжет.",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "bilet-8782",
-      "title": "Dara Ekimova Live @Plovdiv Event Center",
-      "category": "concert",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-03T17:00:00.000Z",
-      "end": "2026-12-03T20:00:00.000Z",
-      "venue": "Plovdiv Event Center",
-      "address": "Източни казарми, бул. \"Санкт Петербург\" 131, 4017 Пловдив, Пловдив",
-      "price": "26.99 EUR",
-      "organizer": "Вирджиния Рекърдс ЕООД",
-      "url": "https://bilet.bg/bg/events/dara-ekimova-live-at-plovdiv-event-center-8782",
-      "image": "https://panel.bilet.bg/media/events/f70da6a41234ae873511cb7854f4810f.png",
-      "description": "Dara Ekimova на живо в София и Пловдив. Албумът й “Сетива” е вече факт. Време е да го чуеш - на живо. Да го видиш - отблизо. Две клубни вечери с Dara Ekimova , с любимите нейни песни и със специалното ѝ звучене. 19 ноември в Строежа, София. 3 декември в Plovdiv Event Center, Пловдив. Врати: 19 :00 ч. Начало: 20 :00 ч. Лица под 18 годишна възраст влизат с придружител и попълнена декларация. Лица до 7 годишна възраст влизат БЕЗ билет и с придружител С билет.",
-      "source": "bilet.bg"
-    },
-    {
       "id": "op-19414",
       "title": "Коледен базар „Душата на Коледа“ в Капана",
       "category": "other",
@@ -474,22 +360,6 @@
       "venue": "Капана",
       "url": "https://opoznaiplovdiv.bg/listing/koleden-bazar-dushata-na-koleda-v-kapana-4-12-27-12-2026/",
       "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-bazar-„dushata-na-koleda-v-kapana-4.12-27.12.2026-768x432.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
-      "id": "op-19412",
-      "title": "Светлина и надежда",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-03T22:00:00.000Z",
-      "end": "2026-12-04T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Стария град",
-      "address": "Стария град",
-      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
       "source": "Опознай Пловдив"
     },
     {
@@ -540,6 +410,22 @@
       "source": "Опознай Пловдив"
     },
     {
+      "id": "op-19412",
+      "title": "Светлина и надежда",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-04T22:00:00.000Z",
+      "end": "2026-12-05T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Стария град",
+      "address": "Стария град",
+      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
+      "source": "Опознай Пловдив"
+    },
+    {
       "id": "kolodrum-mikele-morone-bulgariya-plovdiv-kontsert-turne",
       "title": "Микеле Мороне избра Пловдив за старт на европейското си турне",
       "category": "concert",
@@ -556,22 +442,6 @@
       "source": "Колодрум Пловдив"
     },
     {
-      "id": "spk-8475",
-      "title": "ХК \"НСА\" София - ХК \"Спартак\" Варна",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-05T00:00:00.000Z",
-      "end": "2026-12-05T02:00:00.000Z",
-      "venue": "НСА \"Васил Левски\", Пловдив",
-      "address": "Студентски град, ул. &quot;Акад. Стефан Младенов&quot; 21 София България, София",
-      "url": "https://sportenkalendar.bg/sybitie/hk-nsa-sofia-hk-spartak-varna-8475",
-      "image": "https://sportenkalendar.bg//uploads/events/238840909-1637716093227144-1584726721401561187-n-6226e3629cd50437588702-6b0eb5987f5cd163725675.jpg",
-      "description": "Среща от деветия кръг на \"А\" Републиканска хандбална група Мъже за спортно състезателната 2026/2027.",
-      "source": "Спортен календар"
-    },
-    {
       "id": "spk-7788",
       "title": "НАЦИОНАЛНА ВЕРИГА „МЛАДИ ТАЛАНТИ“ - под 11 , под 13 , под 15 г.",
       "category": "sport-other",
@@ -585,6 +455,23 @@
       "url": "https://sportenkalendar.bg/sybitie/nacionalna-veriga-mladi-talanti-pod-11-pod-13-pod-15-g-7788",
       "image": "https://sportenkalendar.bg//uploads/events/pexels-amit-rai-8496276-6b0e8e20da0f9836041751.jpg",
       "description": "НАЦИОНАЛНА ВЕРИГА „МЛАДИ ТАЛАНТИ“ - под 11 , под 13 , под 15 г.",
+      "source": "Спортен календар"
+    },
+    {
+      "id": "spk-8583",
+      "title": "ДТ Купа Черноморец",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-05T08:00:00.000Z",
+      "end": "2026-12-05T11:00:00.000Z",
+      "venue": "Спортна зала \"Нефтохимик\", Пловдив",
+      "address": "ж.к. Лазур 69, 8001 ж.к. Лазур, Бургас, Бургас",
+      "organizer": "Клуб по спортна акробатика Черноморец",
+      "url": "https://sportenkalendar.bg/sybitie/dt-kupa-cernomorec-8583",
+      "image": "https://sportenkalendar.bg//uploads/events/76ab988e-633b-45e0-90ba-7373c01edc62-6b070d89c6502256220723.png",
+      "description": "8-ми Държавен турнир „Купа Черноморец“ ?\n\nГотови ли сте за истински спортен празник в Бургас?\nНад 250 състезатели от 10 клуба излизат на квадрата в битка за отличията!\n\n? Място: Спортна зала „Нефтохимик“, гр. Бургас\n\n? Начало: 10:00 ч. (стартираме с най-малките таланти във възрастова група 6–8 г.)\n\nУчастващи клубове:\n? Бургас: „Черноморец“ (домакини), „Акро Джъмп“, „Нафтекс“, „Бургас“, „Нефтохимик“\n? Айтос: „Орел“, „Ейнджълс“\n? Варна: „Акро Старс“\n? Ботевград: „Акро Монстърс“\n? Левски: „Ив 03“\n\nЗаповядайте да подкрепим младите надежди!",
       "source": "Спортен календар"
     },
     {
@@ -664,7 +551,7 @@
       "end": "2026-12-05T20:00:00.000Z",
       "venue": "Bee Bop Café",
       "address": "ул. „Гладстон“ №1, Пловдив, България., Пловдив",
-      "price": "13.26 EUR",
+      "price": "13.65 EUR",
       "organizer": "ЕКИПАЖ ООД",
       "url": "https://bilet.bg/bg/events/dimholt-duzhd-9212",
       "image": "https://panel.bilet.bg/media/events/c50e62bb1ded35816ff0a0e6e8100aaa.png",
@@ -1007,7 +894,7 @@
       "end": "2026-12-13T02:30:00.000Z",
       "venue": "Plovdiv Event Center",
       "address": "Източни казарми, бул. \"Санкт Петербург\" 131, 4017 Пловдив, Пловдив",
-      "price": "10.5 EUR",
+      "price": "21 EUR",
       "organizer": "Ауто-Граф Детайлинг България ООД",
       "url": "https://bilet.bg/bg/events/grand-theft-auto-vice-city-y2k-dopamine-dragos-9356",
       "image": "https://panel.bilet.bg/media/events/503009a11b55552be153d601caf2b435.png",
@@ -1024,6 +911,23 @@
       ],
       "start": "2026-12-13T08:30:00.000Z",
       "end": "2026-12-13T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/409-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D1%8A%D0%B4%D0%B5-%D1%81%D0%B8",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_409/small_grid-dqdo-koleda.jpg?f=76582",
+      "description": "Подходящо за 3+ г.\nЗабавна коледна приказка, в която джуджетата имат „малък“ проблем.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "pp-409-202612131145",
+      "title": "Дядо Коледа, къде си?",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-13T09:45:00.000Z",
+      "end": "2026-12-13T12:45:00.000Z",
       "venue": "Държавен куклен театър Пловдив",
       "address": "ул. „Христо Г. Данов“ 14",
       "url": "https://pptheatre.com/bg/plays/p/409-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D1%8A%D0%B4%D0%B5-%D1%81%D0%B8",
@@ -1172,6 +1076,23 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "по мотиви от творбата на Захари Стоянов",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "pp-510-202612171800",
+      "title": "Коледата на Пин и Поли",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-17T16:00:00.000Z",
+      "end": "2026-12-17T19:00:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
+      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "vp-16113-20",
@@ -1536,6 +1457,39 @@
       "source": "Опера Пловдив"
     },
     {
+      "id": "opera-557-202712317",
+      "title": "Първите десет",
+      "category": "kids",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-23T15:00:00.000Z",
+      "end": "2027-01-23T18:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=557",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/dd700c158be1c8e55e7c2d8992c191eb3ce101cac96dea3d360950578b9cb67d.png&w=1500",
+      "description": "Концерт · За деца",
+      "source": "Опера Пловдив"
+    },
+    {
+      "id": "opera-559-202712919",
+      "title": "Пепеляшка",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-29T17:00:00.000Z",
+      "end": "2027-01-29T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=559",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/0193d833e7709a4f83ba4845873e50f6ce3acc024a1f3b22798e5c61dcfc67f6.jpeg&w=1500",
+      "description": "Росини — Пепеляшка\nОпера · Премиера",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "bilet-9213",
       "title": "Hubris. ///Live in Plovdiv",
       "category": "concert",
@@ -1552,6 +1506,24 @@
       "image": "https://panel.bilet.bg/media/events/6e9c3d596db4d80292380ee293aba7bb.png",
       "description": "Като една от първите ни звукови разходки през 2027 г. Ви представяме швейцарската пост-рок институция hubris. Една от най-големите европейски банди в жанра гостува за пръв път в Пловдив. Февруари месец е и най-подходящия за музиката рисуваща десатурирани пейзажи. hubris. е швейцарска построк група от Фрибург. Създаден през 2014 г., инструменталният квартет съчетава експериментален построк, атмосферна електроника и елементи от прогресив рока и метъла. Сред вдъхновенията на групата са Woodkid, Jon Hopkins и The Contortionist. Дългите им композиции предразполагат към вглъбяване и оставят място на емоциите да се разгърнат постепенно, от деликатни пасажи до мощни кулминации. Звученето им понякога напомня за Sigur R&oacute;s и Long Distance Calling, а в музиката им поетичната атмосфера се преплита със сурова енергия. Групата привлича по-широка публика с втория си албум Apocryphal Gravity (2017",
       "source": "bilet.bg"
+    },
+    {
+      "id": "sk-43554949",
+      "title": "David Phoenix",
+      "category": "concert",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-11T22:00:00.000Z",
+      "end": "2027-02-11T22:00:00.000Z",
+      "allDay": true,
+      "venue": "Club CODE",
+      "address": "Plovdiv",
+      "organizer": "David Phoenix",
+      "url": "https://www.songkick.com/concerts/43554949-david-phoenix-at-club-code?utm_medium=organic&utm_source=microformat",
+      "image": "https://images.sk-static.com/images/media/profile_images/artists/10238359/huge_avatar",
+      "description": "David Phoenix at Club CODE at 2027-02-12",
+      "source": "Songkick"
     },
     {
       "id": "kolodrum-medi-koncert-v-kolodrum-plovdiv-13-fevruari-2027",
@@ -1707,11 +1679,10 @@
       "start": "2027-04-23T21:00:00.000Z",
       "end": "2027-04-24T20:59:00.000Z",
       "allDay": true,
-      "tentative": true,
       "venue": "Асеновград",
       "organizer": "Сдружение „АСЕНОВГРАДСКИ БАИРИ”",
       "url": "https://tracksport.live/e/asenovgradski-bairi-2026",
-      "description": "Вид: Друго\nДистанции: 78 km, 48 km, 27 km, 11 km\n⚠ Ориентировъчна дата (по миналогодишното издание) — проверете при организатора.",
+      "description": "Вид: Друго\nДистанции: 78 km, 48 km, 27 km, 11 km",
       "source": "Календар Бягане"
     },
     {
