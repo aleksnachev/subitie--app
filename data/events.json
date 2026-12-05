@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T05:04:01.845Z",
+  "generatedAt": "2026-12-05T13:07:24.073Z",
   "demo": false,
-  "count": 119,
+  "count": 113,
   "events": [
     {
       "id": "vp-16102",
@@ -72,54 +72,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "vp-16082-29",
-      "title": "Английски прозорец",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-27T17:00:00.000Z",
-      "end": "2026-11-27T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/angliiski-prozorec",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "от Рей Куни",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16082-30",
-      "title": "Венецианска загадка",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-27T17:00:00.000Z",
-      "end": "2026-11-27T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/venecianska-zagadka",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "от Джузепе Берто",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16086-7",
-      "title": "Лепило за брада",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-28T09:00:00.000Z",
-      "end": "2026-11-28T12:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=514",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Семеен мюзикъл",
-      "source": "Visit Plovdiv"
-    },
-    {
       "id": "vp-16094",
       "title": "Saké @ International Fair",
       "category": "festival",
@@ -134,21 +86,6 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/839915080_1118982081114136_83616868086020056_n.png",
       "description": "\r\n\r\nSaké се завръща в Пловдив с още по-мащабно събитие, по-голяма локация и впечатляващ артистичен състав. Палата 2 на Международен панаир Пловдив ще се превърне в център на електронната музика с фестивална зона от над 3000 кв. м и седем артисти.\n\r\nХедлайнер на събитието ще бъде INNELLEA – един от най-актуалните артисти на електронната сцена през последните години. Със своя динамичен и енергичен звук той ще поведе публиката към окото на бурята и ще постави началото на една незабравима музикална нощ.\n\r\nТри десетилетия след последното подобно събитие Международен панаир Пловдив отново ще пулсира в ритъма на електронната музика – този път с продукция от съвсем различен мащаб.",
       "source": "Visit Plovdiv"
-    },
-    {
-      "id": "op-19303",
-      "title": "Събития на АМТИИ \"Проф. Асен Диамандиев\"",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-29T22:00:00.000Z",
-      "end": "2026-12-05T21:59:00.000Z",
-      "allDay": true,
-      "venue": "ул. „Тодор Самодумов“ 2",
-      "url": "https://opoznaiplovdiv.bg/listing/sabitiya-na-amtii-prof-asen-diamandiev-plovdiv-vhod-svoboden-3/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/listing-uploads/logo/2026/11/30.11.2026-768x1086.jpg",
-      "source": "Опознай Пловдив"
     },
     {
       "id": "vp-16082-31",
@@ -379,53 +316,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "opera-398-202612419",
-      "title": "Лешникотрошачката",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-04T17:00:00.000Z",
-      "end": "2026-12-04T20:00:00.000Z",
-      "venue": "Дом на културата \"Борис Христов\"",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
-      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/177d71dd1435f92d34bb45a1df26092184b201e477b98e4c0dbf4da8a12c655b.jpeg&w=1500",
-      "description": "Чайковски — Лешникотрошачката\nБалет",
-      "source": "Опера Пловдив"
-    },
-    {
-      "id": "op-19416",
-      "title": "„Тесери: пластове на времето“ - мозайки, театър, градска игра и 3D мапинг",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-04T22:00:00.000Z",
-      "end": "2026-12-05T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Пловдив",
-      "url": "https://opoznaiplovdiv.bg/listing/teseri-plastove-na-vremeto-mozajki-teatar-gradska-igra-i-3d-maping-05-12-06-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„teseri-plastove-na-vremeto-mozajki-teatar-gradska-igra-i-3d-maping-05.12-06.12.2026-768x557.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
-      "id": "op-19412",
-      "title": "Светлина и надежда",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-04T22:00:00.000Z",
-      "end": "2026-12-05T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Стария град",
-      "address": "Стария град",
-      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
       "id": "kolodrum-mikele-morone-bulgariya-plovdiv-kontsert-turne",
       "title": "Микеле Мороне избра Пловдив за старт на европейското си турне",
       "category": "concert",
@@ -440,89 +330,6 @@
       "url": "https://kolodrumplovdiv.com/bg/sybitia/mikele-morone-bulgariya-plovdiv-kontsert-turne",
       "image": "https://kolodrumplovdiv.com/uploads/6a476f477dbba_sybitiq.jpg",
       "source": "Колодрум Пловдив"
-    },
-    {
-      "id": "spk-7788",
-      "title": "НАЦИОНАЛНА ВЕРИГА „МЛАДИ ТАЛАНТИ“ - под 11 , под 13 , под 15 г.",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-05T07:00:00.000Z",
-      "end": "2026-12-06T02:00:00.000Z",
-      "venue": "Спортна зала \"Енергетик\", Пловдив",
-      "address": "ул.&quot;Александър Стамболийски&quot;42 Гълъбово България, Гълъбово",
-      "url": "https://sportenkalendar.bg/sybitie/nacionalna-veriga-mladi-talanti-pod-11-pod-13-pod-15-g-7788",
-      "image": "https://sportenkalendar.bg//uploads/events/pexels-amit-rai-8496276-6b0e8e20da0f9836041751.jpg",
-      "description": "НАЦИОНАЛНА ВЕРИГА „МЛАДИ ТАЛАНТИ“ - под 11 , под 13 , под 15 г.",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-8583",
-      "title": "ДТ Купа Черноморец",
-      "category": "classical",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-05T08:00:00.000Z",
-      "end": "2026-12-05T11:00:00.000Z",
-      "venue": "Спортна зала \"Нефтохимик\", Пловдив",
-      "address": "ж.к. Лазур 69, 8001 ж.к. Лазур, Бургас, Бургас",
-      "organizer": "Клуб по спортна акробатика Черноморец",
-      "url": "https://sportenkalendar.bg/sybitie/dt-kupa-cernomorec-8583",
-      "image": "https://sportenkalendar.bg//uploads/events/76ab988e-633b-45e0-90ba-7373c01edc62-6b070d89c6502256220723.png",
-      "description": "8-ми Държавен турнир „Купа Черноморец“ ?\n\nГотови ли сте за истински спортен празник в Бургас?\nНад 250 състезатели от 10 клуба излизат на квадрата в битка за отличията!\n\n? Място: Спортна зала „Нефтохимик“, гр. Бургас\n\n? Начало: 10:00 ч. (стартираме с най-малките таланти във възрастова група 6–8 г.)\n\nУчастващи клубове:\n? Бургас: „Черноморец“ (домакини), „Акро Джъмп“, „Нафтекс“, „Бургас“, „Нефтохимик“\n? Айтос: „Орел“, „Ейнджълс“\n? Варна: „Акро Старс“\n? Ботевград: „Акро Монстърс“\n? Левски: „Ив 03“\n\nЗаповядайте да подкрепим младите надежди!",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "pp-17-20261251030",
-      "title": "Супер Снежко и Коледния дух",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-05T08:30:00.000Z",
-      "end": "2026-12-05T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/17-%D1%81%D1%83%D0%BF%D0%B5%D1%80-%D1%81%D0%BD%D0%B5%D0%B6%D0%BA%D0%BE-%D0%B8-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D1%8F-%D0%B4%D1%83%D1%85",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_17/small_list.jpg?f=59248",
-      "description": "Подходящо за 3+ г.\nСпектакълът „Супер Снежко и Коледния дух” е за силата на сърцето и доброто, което се крие в него!",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "opera-398-202612511",
-      "title": "Лешникотрошачката",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-05T09:00:00.000Z",
-      "end": "2026-12-05T12:00:00.000Z",
-      "venue": "Дом на културата \"Борис Христов\"",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
-      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/177d71dd1435f92d34bb45a1df26092184b201e477b98e4c0dbf4da8a12c655b.jpeg&w=1500",
-      "description": "Чайковски — Лешникотрошачката\nБалет",
-      "source": "Опера Пловдив"
-    },
-    {
-      "id": "pp-17-20261251145",
-      "title": "Супер Снежко и Коледния дух",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-05T09:45:00.000Z",
-      "end": "2026-12-05T12:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/17-%D1%81%D1%83%D0%BF%D0%B5%D1%80-%D1%81%D0%BD%D0%B5%D0%B6%D0%BA%D0%BE-%D0%B8-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D1%8F-%D0%B4%D1%83%D1%85",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_17/small_list.jpg?f=59248",
-      "description": "Подходящо за 3+ г.\nСпектакълът „Супер Снежко и Коледния дух” е за силата на сърцето и доброто, което се крие в него!",
-      "source": "Куклен театър Пловдив"
     },
     {
       "id": "opera-398-202612518",
@@ -557,6 +364,37 @@
       "image": "https://panel.bilet.bg/media/events/c50e62bb1ded35816ff0a0e6e8100aaa.png",
       "description": "Българската блек метъл банда Dimholt ще представи най-скорошния си албум \"MetaForm\" за пръв път в Пловдив. Изключително симпатичните - Woundheir (вокали), Asen (китара), Rumen (китара), Yavor (бас) и Stanimir (барабани) ще нив разхождат из най-тъмните и интересни кътчета на човешката сетивност близо час. Метаформата предполага момента преди нейното създаване, като това означава, че именно това ще очакваме в Бий-Боп на 05.12.2026 г. С тях ще са пловдивските резци от ДЪЖД, които, със своя абразивно-мееланхоличен метъл, ще открият вечерта!",
       "source": "bilet.bg"
+    },
+    {
+      "id": "op-19416",
+      "title": "„Тесери: пластове на времето“ - мозайки, театър, градска игра и 3D мапинг",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-05T22:00:00.000Z",
+      "end": "2026-12-06T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Пловдив",
+      "url": "https://opoznaiplovdiv.bg/listing/teseri-plastove-na-vremeto-mozajki-teatar-gradska-igra-i-3d-maping-05-12-06-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„teseri-plastove-na-vremeto-mozajki-teatar-gradska-igra-i-3d-maping-05.12-06.12.2026-768x557.webp",
+      "source": "Опознай Пловдив"
+    },
+    {
+      "id": "spk-8113",
+      "title": "ОТКРИВАНЕ НА ЛЕДЕН ПАРК ICE PARK SOFIA",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-06T04:30:00.000Z",
+      "end": "2026-12-06T06:00:00.000Z",
+      "venue": "Княжеска градина Княжеска градина в София, Пловдив",
+      "address": "Център, бул. „Евлоги и Христо Георгиеви“ 99А, 1000 София, Княжеска градина в София",
+      "url": "https://sportenkalendar.bg/sybitie/otkrivane-na-leden-park-ice-park-sofia-8113",
+      "image": "https://sportenkalendar.bg//uploads/events/pic-15-69c554af07234275277010.jpg",
+      "description": "ОТКРИВАНЕ НА ЛЕДЕН ПАРК ICE PARK SOFIA\n\nКняжеската градина отново се преобразява в едно от най-привлекателните места в София през зимните месеци. С близо 8 000 квадратни метра ледена площ и 1 300 метра ледени алеи ICE PARK SOFIA се нарежда сред най-мащабните ледени паркове в Европа.\n\nПроектът ICE PARK SOFIA се реализира в партньорство със Столична община и Фондация „София - европейска столица на спорта“, с общата амбиция София да се утвърди като привлекателна европейска дестинация за спорт, активен отдих и зимни преживявания.",
+      "source": "Спортен календар"
     },
     {
       "id": "spk-8554",
@@ -704,6 +542,39 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "pp-698-20261281900",
+      "title": "Слон в стаята",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-08T17:00:00.000Z",
+      "end": "2026-12-08T20:00:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/698-slon-v-stayata",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_698/small_Untitled%20Design.jpg?f=61821",
+      "description": "Гостува Театър 199 ,,Валентин Стойчев\"",
+      "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "op-19412",
+      "title": "Светлина и надежда",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-08T22:00:00.000Z",
+      "end": "2026-12-09T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Стария град",
+      "address": "Стария град",
+      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
+      "source": "Опознай Пловдив"
+    },
+    {
       "id": "vp-16113-11",
       "title": "Едип и пророците",
       "category": "theatre",
@@ -748,6 +619,23 @@
       "url": "https://opoznaiplovdiv.bg/listing/nosthta-na-pre/",
       "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/11/nosthta-na-predpriemachite-christmas-party-09.12.2026-768x403.jpg",
       "source": "Опознай Пловдив"
+    },
+    {
+      "id": "spk-7964",
+      "title": "Традиционен регионален пешеходен поход по случай 149 години от Освобождението на Плевен от турско робство",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-10T07:00:00.000Z",
+      "end": "2026-12-10T10:00:00.000Z",
+      "venue": "от моста на Осман паша, с. Ясен до Параклис-мавзолей „Св. Георги Победоносец\" - Плевен, Пловдив",
+      "address": "от моста на Осман паша, с. Ясен до Параклис-мавзолей „Св. Георги Победоносец&quot; - Плевен",
+      "organizer": "Пешеходен клуб към ТД „Кайлъшка долина&quot;",
+      "url": "https://sportenkalendar.bg/sybitie/tradicionen-regionalen-pesehoden-pohod-po-slucaj-149-godini-ot-osvobozdenieto-na-pleven-ot-tursko-robstvo-7964",
+      "image": "https://sportenkalendar.bg//uploads/events/pexels-saikat-ghosh-914128-6b12d19414d7f851185725.jpg",
+      "description": "Традиционен регионален пешеходен поход по случай 149 години от Освобождението на Плевен от турско робство.",
+      "source": "Спортен календар"
     },
     {
       "id": "pp-17-202612101800",
@@ -832,21 +720,19 @@
       "source": "Опера Пловдив"
     },
     {
-      "id": "pp-40-202612120145",
-      "title": "Звездичка за Коледа",
-      "category": "puppet",
+      "id": "spk-8556",
+      "title": "Шампионат по гребен ергометър \"Пловдив-Заедно 2026",
+      "category": "sport-other",
       "ages": [
-        "all",
-        "under18"
+        "all"
       ],
-      "start": "2026-12-11T23:45:00.000Z",
-      "end": "2026-12-12T02:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
-      "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
-      "source": "Куклен театър Пловдив"
+      "start": "2026-12-12T07:00:00.000Z",
+      "end": "2026-12-12T09:00:00.000Z",
+      "venue": "макс про тенис и падел база -  Гребна база Пловдив, Пловдив",
+      "address": "макс про тенис и падел база -  Гребна база Пловдив",
+      "url": "https://sportenkalendar.bg/sybitie/sampionat-po-greben-ergomet-r-plovdiv-zaedno-2026-8556",
+      "image": "https://sportenkalendar.bg//uploads/events/ergo-2026-6b00005d1fe3f265774293.jpg",
+      "source": "Спортен календар"
     },
     {
       "id": "pp-40-202612121030",
@@ -858,6 +744,23 @@
       ],
       "start": "2026-12-12T08:30:00.000Z",
       "end": "2026-12-12T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
+      "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "pp-40-202612121145",
+      "title": "Звездичка за Коледа",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-12T09:45:00.000Z",
+      "end": "2026-12-12T12:45:00.000Z",
       "venue": "Държавен куклен театър Пловдив",
       "address": "ул. „Христо Г. Данов“ 14",
       "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
@@ -894,7 +797,7 @@
       "end": "2026-12-13T02:30:00.000Z",
       "venue": "Plovdiv Event Center",
       "address": "Източни казарми, бул. \"Санкт Петербург\" 131, 4017 Пловдив, Пловдив",
-      "price": "21 EUR",
+      "price": "21.42 EUR",
       "organizer": "Ауто-Граф Детайлинг България ООД",
       "url": "https://bilet.bg/bg/events/grand-theft-auto-vice-city-y2k-dopamine-dragos-9356",
       "image": "https://panel.bilet.bg/media/events/503009a11b55552be153d601caf2b435.png",
@@ -1670,22 +1573,6 @@
       "source": "Календар Бягане"
     },
     {
-      "id": "kb-asenovgradski_bairi-20270424",
-      "title": "Асеновградски Баири",
-      "category": "running",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-04-23T21:00:00.000Z",
-      "end": "2027-04-24T20:59:00.000Z",
-      "allDay": true,
-      "venue": "Асеновград",
-      "organizer": "Сдружение „АСЕНОВГРАДСКИ БАИРИ”",
-      "url": "https://tracksport.live/e/asenovgradski-bairi-2026",
-      "description": "Вид: Друго\nДистанции: 78 km, 48 km, 27 km, 11 km",
-      "source": "Календар Бягане"
-    },
-    {
       "id": "kb-natsionalen_shampionat_10_000m_pista-20270424",
       "title": "Национален шампионат 10 000м - писта",
       "category": "running",
@@ -1700,6 +1587,21 @@
       "organizer": "Българска федерация лека атлетика",
       "url": "https://bfla.org",
       "description": "Вид: Друго\nДистанции: 10 km\n⚠ Ориентировъчна дата (по миналогодишното издание) — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
+      "id": "kb-asenovgradski_bairi-20270424",
+      "title": "Асеновградски Баири",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-04-24T04:00:00.000Z",
+      "end": "2027-04-24T07:00:00.000Z",
+      "venue": "Акад. Николай Хайтов Square, Асеновград",
+      "organizer": "Сдружение „Асеновградски Баири“",
+      "url": "https://tracksport.live/e/asenovgradski-bairi-2026",
+      "description": "Вид: Трейл\nДистанции: 80 km, 70 km, 60 km, 47 km, 42.5 km, 30 km, 18 km, 12 km, 11.43 km, 7 km",
       "source": "Календар Бягане"
     },
     {
