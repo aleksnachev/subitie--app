@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:53:44.969Z",
+  "generatedAt": "2026-12-06T18:57:29.206Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -48,7 +48,10 @@
     },
     "29-entase": {
       "status": "ok",
-      "events": 0
+      "events": 0,
+      "warnings": [
+        "entase: 1 отговора, 12 постановки, 0 в Пловдив"
+      ]
     },
     "30-racecalendar": {
       "status": "ok",
