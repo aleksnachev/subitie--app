@@ -37,6 +37,9 @@ for (const file of files) {
   }
 }
 
+// Затваряме браузъра (ако някой източник го е ползвал), иначе процесът не приключва
+await (await import("./lib/browser.mjs")).closeBrowser();
+
 const cutoff = Date.now() - KEEP_AFTER_END_DAYS * 86400000;
 const events = dedupe(all)
   .filter((e) => new Date(e.end).getTime() >= cutoff)

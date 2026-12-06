@@ -39,7 +39,14 @@ GitHub (този repo) ──push──► Netlify ──► приложени�
 ```bash
 npx http-server -p 5173 -c-1
 ```
-и отворете http://localhost:5173. За да обновите данните: `node scripts/build-events.mjs`.
+и отворете http://localhost:5173.
+
+За да обновите данните (веднъж: инсталира браузъра за JavaScript сайтовете):
+```bash
+cd scripts && npm install && npx playwright install chromium && cd ..
+node scripts/build-events.mjs
+```
+Без `npm install` скриптът пак работи, само пропуска източниците, които искат браузър (Ticketstation).
 
 ## Netlify (еднократно)
 

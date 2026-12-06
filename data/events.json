@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T17:37:40.072Z",
+  "generatedAt": "2026-12-06T18:22:51.763Z",
   "demo": false,
-  "count": 108,
+  "count": 110,
   "events": [
     {
       "id": "vp-16102",
@@ -300,22 +300,6 @@
       "source": "Спортен календар"
     },
     {
-      "id": "spk-7727",
-      "title": "RACKET SPEED TOUR 2026 – КРЪГ 6 / ФИНАЛ",
-      "category": "tour",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-06T08:00:00.000Z",
-      "end": "2026-12-06T11:00:00.000Z",
-      "venue": "Пловдив",
-      "organizer": "БАДМИНТОН КЛУБ &quot;РАКЕТ СПИЙД&quot;",
-      "url": "https://sportenkalendar.bg/sybitie/racket-speed-tour-2026-kr-g-6-final-7727",
-      "image": "https://sportenkalendar.bg//uploads/events/00109-z62-8746-69776cc07c3f3176732158.jpg",
-      "description": "НАРЕДБА И УСЛОВИЯ ЗА УЧАСТИЕ RACKET SPEED TOUR 2026 – КРЪГ 6 / ФИНАЛ Дата на провеждане: 6 декември 2026 г.\nОрганизатор: Бадминтон клуб „Ракет Спийд“\n\nI. Място на провеждане Турнирът ще се проведе в една от залите на БК „Ракет Спийд“ в гр. София – Спортен комплекс „Академик“ или Спортен център „Челопечене“.\nКонкретната зала ще бъде обявена допълнително.\n\nII. Право на участие Могат да участват момчета и момичета под 11, под 13 и юноши и девойки от 14 до 17 години.\n\nIII. Дисциплини Единично\n\nДвойки – дете + родител (по желание)\n\nIV. Ранглиста и финално класиране Кръг 6 е финален турнир от веригата Racket Speed Tour 2026.\nСлед приключването му ще бъде оформена окончателната годишна ранглиста, въз основа на всички проведени кръгове.\n\nV. Такси за участие Единично: 15 евро\n\nДвойки (дете + родител): 20 евро\n\nVI. Система на провеждане Турнирът се провежда в един ден\n\nСистемата на игра се определ",
-      "source": "Спортен календар"
-    },
-    {
       "id": "spk-8555",
       "title": "Благотворително бягане “Nikola’s Run” в подкрепа дейността на фондация “Ела и ти”",
       "category": "running",
@@ -572,6 +556,23 @@
       "source": "Колодрум Пловдив"
     },
     {
+      "id": "spk-5645",
+      "title": "ДЕТСКИ ФУТБОЛЕН ТУРНИР ЗА КУПА „ОСВОБОЖДЕНИЕТО НА ПЛЕВЕН“",
+      "category": "football",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-11T07:00:00.000Z",
+      "end": "2026-12-12T03:00:00.000Z",
+      "venue": "Спортна зала УСШ, Пловдив",
+      "address": "жк.&quot;Сторгозия&quot;,5802 Плевен България, Плевен",
+      "organizer": "Община Плевен",
+      "url": "https://sportenkalendar.bg/sybitie/detski-futbolen-turnir-za-kupa-osvobozdenieto-na-pleven-5645",
+      "image": "https://sportenkalendar.bg//uploads/events/zala-696x522-672355bfb3fae634986429.jpg",
+      "description": "Детски футболен турнир за деца родени след 01.01.2015 г. за купа „Освобождението на Плевен” ще се проведе на 11-ти и 12-ти декември в Ученическа спортна школа в град Плевен. Турнирът е част от Спортния календар на Община Плевен за 2026 г.",
+      "source": "Спортен календар"
+    },
+    {
       "id": "opera-553-2026121119",
       "title": "Царицата на чардаша",
       "category": "opera",
@@ -603,22 +604,6 @@
       "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
       "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
       "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "spk-7",
-      "title": "Национален университетски шампионат по РЪГБИ 7",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-12T09:00:00.000Z",
-      "end": "2026-12-12T12:00:00.000Z",
-      "venue": "ВТУ „Тодор Каблешков“ – ЗСС, гр. София, Пловдив",
-      "address": "ВТУ „Тодор Каблешков“ – ЗСС, гр. София",
-      "url": "https://sportenkalendar.bg/sybitie/nacionalen-universitetski-sampionat-po-r-gbi-7",
-      "image": "https://sportenkalendar.bg//uploads/events/70b5181d-f2c5-413a-8798-a4c6732ca0ed-6b109ddaaa4cd617444807.png",
-      "description": "Национален университетски шампионат по РЪГБИ 7\n\nНа 12 декември 2026 г. (събота) София ще бъде домакин на Националния университетски шампионат по Ръгби 7. Надпреварата се организира от АУС „Академик“ със съдействието на Българската федерация по ръгби, а домакин е ВТУ „Тодор Каблешков“.\n\nОчаква ни динамичен състезателен ден с участие на мъжки и женски университетски отбори, много емоции и оспорвани двубои в битката за шампионските титли!\n\nПрограма:\n\n11:00 ч. – Мачове от груповата фаза (мъже и жени).\n\n14:00 ч. – Финали (мъже и жени).\n\nМясто: ВТУ „Тодор Каблешков“ – ЗСС, гр. София.\n\nЗаповядайте да подкрепим университетския спорт и участниците в битката за титлата!",
-      "source": "Спортен календар"
     },
     {
       "id": "pp-40-202612121145",
@@ -1589,6 +1574,36 @@
       "source": "Календар Бягане"
     },
     {
+      "id": "ts-25990",
+      "title": "AURA Festival pres. ALOK @ Ancient Theatre Plovdiv",
+      "category": "concert",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-05-29T14:00:00.000Z",
+      "end": "2027-05-29T17:00:00.000Z",
+      "venue": "Античен театър Пловдив",
+      "price": "от 66 €",
+      "url": "https://ticketstation.bg/bg/e25990-alok-2027",
+      "image": "https://d3u845fx6txnqz.cloudfront.net/places/b112-concerts-Alok.jpg",
+      "source": "Ticketstation"
+    },
+    {
+      "id": "ts-26025",
+      "title": "AURA Festival pres. MAHMUT ORHAN @ Ancient Theatre Plovdiv",
+      "category": "concert",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-05-30T14:00:00.000Z",
+      "end": "2027-05-30T17:00:00.000Z",
+      "venue": "Античен театър Пловдив",
+      "price": "от 66 €",
+      "url": "https://ticketstation.bg/bg/e26025-aura-mahmut-orhan-plovdiv-2027",
+      "image": "https://d3u845fx6txnqz.cloudfront.net/places/O396-concerts-AURA-Festival-pres-Mahmut-Orhan.jpg",
+      "source": "Ticketstation"
+    },
+    {
       "id": "kb-tepe_dzhambore_2026_tepe_jambore-20270612",
       "title": "Тепе Джамборе Tepe Jambore",
       "category": "running",
@@ -1622,23 +1637,6 @@
       "source": "bilet.bg"
     },
     {
-      "id": "vp-16066",
-      "title": "PhillGood",
-      "category": "festival",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-07-15T21:00:00.000Z",
-      "end": "2027-07-18T20:59:00.000Z",
-      "allDay": true,
-      "venue": "Гребна база",
-      "organizer": "Fest Team",
-      "url": "https://www.visitplovdiv.com/bg/node/16066",
-      "image": "https://www.visitplovdiv.com/sites/default/files/802858360_2467106747109253_5439786559745484590_n.jpg",
-      "description": "\r\n\r\nБританската суперзвезда Роби Уилямс е първото обявено име за второто издание на PhillGood.\n\r\nРоби Уилямс ще оглави първата фестивална вечер и ще се завърне в България след концерта си на стадион „Васил Левски“ през 2025 г., който събра над 40 000 фенове.\n\r\nСъс своите 90 милиона продадени албума по света и рекордните 16 албума, достигнали №1 във Великобритания, Роби Уилямс е сред най-успешните британски музикални артисти. Той е носител на рекордните 18 награди „BRIT“ и множество други международни отличия.\n\r\nВторото издание на PhillGood ще надгради концепцията на фестивала с акцент върху комфорта, достъпността и устойчивостта – специализирана настилка пред сцените, платформа за хора с двигателни затруднения, жестов превод на програмата „Музиката е за всички“ и чаши за многократна употреба.\n\r\nОстаналите имена в програмата на PhillGood 2027 ще бъдат обявявани поетапно.\n\n\r\n\r\nПовече инфор",
-      "source": "Visit Plovdiv"
-    },
-    {
       "id": "sk-3756289",
       "title": "Phill Good Festival 2027",
       "category": "festival",
@@ -1657,22 +1655,49 @@
       "source": "Songkick"
     },
     {
-      "id": "sk-1874504",
-      "title": "Hills Of Rock Festival 2027",
+      "id": "ts-24962",
+      "title": "PhillGood Festival 2027",
       "category": "festival",
       "ages": [
         "all"
       ],
-      "start": "2027-07-22T21:00:00.000Z",
-      "end": "2027-07-24T21:00:00.000Z",
-      "allDay": true,
-      "venue": "Гребна база Пловдив",
-      "address": "23 Yasna Polyana str., Plovdiv",
-      "organizer": "Hills Of Rock Festival 2027",
-      "url": "https://www.songkick.com/festivals/1874504-hills-of-rock/id/43454028-hills-of-rock-festival-2027?utm_medium=organic&utm_source=microformat",
-      "image": "https://images.sk-static.com/images/media/profile_images/events/43454028/huge_avatar?series_id=1874504",
-      "description": "Hills Of Rock Festival 2027 at Plovdiv Rowing Canal at 2027-07-23",
-      "source": "Songkick"
+      "start": "2027-07-16T14:00:00.000Z",
+      "end": "2027-07-18T20:59:00.000Z",
+      "venue": "Гребна база",
+      "price": "от 66 €",
+      "url": "https://ticketstation.bg/bg/e24962-phillgood-2027",
+      "image": "https://d3u845fx6txnqz.cloudfront.net/places/j145-festivals-PhillGood-Festival-2027.jpg",
+      "source": "Ticketstation"
+    },
+    {
+      "id": "ts-24750",
+      "title": "Lang Lang in Concert",
+      "category": "concert",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-07-20T17:00:00.000Z",
+      "end": "2027-07-20T20:00:00.000Z",
+      "venue": "Античен театър Пловдив",
+      "price": "от 120 €",
+      "url": "https://ticketstation.bg/bg/e24750-lang-lang-2027",
+      "image": "https://d3u845fx6txnqz.cloudfront.net/places/0678-concerts-Lang-Lang-in-Concert.jpg",
+      "source": "Ticketstation"
+    },
+    {
+      "id": "ts-25547",
+      "title": "Hills of Rock 2027",
+      "category": "festival",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-07-23T14:00:00.000Z",
+      "end": "2027-07-25T20:59:00.000Z",
+      "venue": "Гребна база",
+      "price": "от 66 €",
+      "url": "https://ticketstation.bg/bg/e25547-hills-of-rock-2027",
+      "image": "https://d3u845fx6txnqz.cloudfront.net/places/K182-festivals-Hills-of-Rock-2027.jpg",
+      "source": "Ticketstation"
     },
     {
       "id": "kb-natsionalen_shampionat_po_shoseini_biaganiia-20270731",

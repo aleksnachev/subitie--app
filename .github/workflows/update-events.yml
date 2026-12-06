@@ -20,6 +20,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+      - name: Инсталирай Playwright (браузър за JavaScript сайтове като Ticketstation)
+        working-directory: scripts
+        run: npm ci --no-fund --no-audit
+      - name: Кеширай браузъра
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ hashFiles('scripts/package-lock.json') }}
+      - name: Изтегли Chromium
+        working-directory: scripts
+        run: npx playwright install --with-deps chromium
       - name: Събери събитията
         run: node scripts/build-events.mjs
         env:
@@ -33,5 +46,7 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add data/events.json
             git commit -m "Обновени събития $(date -u +%Y-%m-%d)"
+            # Ако междувременно някой е качил промени, събитията от този пуск са най-новите
+            git pull --no-rebase -X ours --no-edit
             git push
           fi
