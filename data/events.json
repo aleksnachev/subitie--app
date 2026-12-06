@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T13:02:25.021Z",
+  "generatedAt": "2026-12-06T17:35:17.040Z",
   "demo": false,
-  "count": 107,
+  "count": 108,
   "events": [
     {
       "id": "vp-16102",
@@ -269,6 +269,23 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "spk-8590",
+      "title": "IX КРЪГ ОТ НАЦИОНАЛНА ВЕРИГА ПО БАДМИНТОН",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-04T08:00:00.000Z",
+      "end": "2026-12-06T01:00:00.000Z",
+      "venue": "Спортна зала \"Иван Вазов\"  Спортна зала \"Берое\", Пловдив",
+      "address": "Общинска спортна зала, ул. &quot;Генерал Гурко&quot; 102 Стара Загора България, Стара Загора",
+      "organizer": "СК &quot;Бадминтон Стара Загора&quot;, Община Стара Загора",
+      "url": "https://sportenkalendar.bg/sybitie/ix-kr-g-ot-nacionalna-veriga-po-badminton-8590",
+      "image": "https://sportenkalendar.bg//uploads/events/natsionalna-veriga-6b11725d5d7f3005780943.jpg",
+      "description": "От 04 до 06 декември Стара Загора ще бъде домакин на едно от най-големите събития в бадминтона за България. В спортните зали \"Берое\" и \"Иван Вазов\" ще се проведе Деветият последен кръг от Националната верига по бадминтон. Събитието привлича около 250 участници от цялата страна, както и състезатели от Румъния, Гърция и Молдова.\n\n04.12.2026г. от 10.00 часа в спортна зала \"Иван Вазов\" - единично\n\n05.12.2026г. от 09.30 часа в спортна зала \"Иван Вазов\" и спортна зала \"Берое\" - двойки\n\n06.12.2026г. от 09.30 часа в спортна зала \"Иван Вазов\" - смесени двойки",
+      "source": "Спортен календар"
+    },
+    {
       "id": "vp-16113-6",
       "title": "Ръкомахане в Спокáн",
       "category": "theatre",
@@ -297,22 +314,6 @@
       "address": "ул.&quot;Найчо Цанов&quot; 678 Пловдив България, Пловдив",
       "organizer": "СК Севън Стормс Пловдив",
       "url": "https://sportenkalendar.bg/sybitie/nacionalna-kupa-po-cirliding-p-rform-ns-cir-i-mazoretni-disciplini-8554",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-7727",
-      "title": "RACKET SPEED TOUR 2026 – КРЪГ 6 / ФИНАЛ",
-      "category": "tour",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-06T08:00:00.000Z",
-      "end": "2026-12-06T11:00:00.000Z",
-      "venue": "Пловдив",
-      "organizer": "БАДМИНТОН КЛУБ &quot;РАКЕТ СПИЙД&quot;",
-      "url": "https://sportenkalendar.bg/sybitie/racket-speed-tour-2026-kr-g-6-final-7727",
-      "image": "https://sportenkalendar.bg//uploads/events/00109-z62-8746-69776cc07c3f3176732158.jpg",
-      "description": "НАРЕДБА И УСЛОВИЯ ЗА УЧАСТИЕ RACKET SPEED TOUR 2026 – КРЪГ 6 / ФИНАЛ Дата на провеждане: 6 декември 2026 г.\nОрганизатор: Бадминтон клуб „Ракет Спийд“\n\nI. Място на провеждане Турнирът ще се проведе в една от залите на БК „Ракет Спийд“ в гр. София – Спортен комплекс „Академик“ или Спортен център „Челопечене“.\nКонкретната зала ще бъде обявена допълнително.\n\nII. Право на участие Могат да участват момчета и момичета под 11, под 13 и юноши и девойки от 14 до 17 години.\n\nIII. Дисциплини Единично\n\nДвойки – дете + родител (по желание)\n\nIV. Ранглиста и финално класиране Кръг 6 е финален турнир от веригата Racket Speed Tour 2026.\nСлед приключването му ще бъде оформена окончателната годишна ранглиста, въз основа на всички проведени кръгове.\n\nV. Такси за участие Единично: 15 евро\n\nДвойки (дете + родител): 20 евро\n\nVI. Система на провеждане Турнирът се провежда в един ден\n\nСистемата на игра се определ",
       "source": "Спортен календар"
     },
     {
@@ -491,6 +492,23 @@
       "source": "Опознай Пловдив"
     },
     {
+      "id": "spk-7964",
+      "title": "Традиционен регионален пешеходен поход по случай 149 години от Освобождението на Плевен от турско робство",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-10T07:00:00.000Z",
+      "end": "2026-12-10T10:00:00.000Z",
+      "venue": "от моста на Осман паша, с. Ясен до Параклис-мавзолей „Св. Георги Победоносец\" - Плевен, Пловдив",
+      "address": "от моста на Осман паша, с. Ясен до Параклис-мавзолей „Св. Георги Победоносец&quot; - Плевен",
+      "organizer": "Пешеходен клуб към ТД „Кайлъшка долина&quot;",
+      "url": "https://sportenkalendar.bg/sybitie/tradicionen-regionalen-pesehoden-pohod-po-slucaj-149-godini-ot-osvobozdenieto-na-pleven-ot-tursko-robstvo-7964",
+      "image": "https://sportenkalendar.bg//uploads/events/pexels-saikat-ghosh-914128-6b12d19414d7f851185725.jpg",
+      "description": "Традиционен регионален пешеходен поход по случай 149 години от Освобождението на Плевен от турско робство.",
+      "source": "Спортен календар"
+    },
+    {
       "id": "pp-17-202612101800",
       "title": "Супер Снежко и Коледния дух",
       "category": "puppet",
@@ -586,21 +604,6 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/a30fd3485d1e307f3bfda6547961793b05fe39b4f94da4c3dd03b466d8bc7f52.png&w=1500",
       "description": "Калман — Царицата на чардаша\nОперета · Премиера",
       "source": "Опера Пловдив"
-    },
-    {
-      "id": "spk-8556",
-      "title": "Шампионат по гребен ергометър \"Пловдив-Заедно 2026",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-12T07:00:00.000Z",
-      "end": "2026-12-12T09:00:00.000Z",
-      "venue": "макс про тенис и падел база -  Гребна база Пловдив, Пловдив",
-      "address": "макс про тенис и падел база -  Гребна база Пловдив",
-      "url": "https://sportenkalendar.bg/sybitie/sampionat-po-greben-ergomet-r-plovdiv-zaedno-2026-8556",
-      "image": "https://sportenkalendar.bg//uploads/events/ergo-2026-6b00005d1fe3f265774293.jpg",
-      "source": "Спортен календар"
     },
     {
       "id": "pp-40-202612121030",
@@ -1329,6 +1332,24 @@
       "source": "Songkick"
     },
     {
+      "id": "bilet-9394",
+      "title": "12.02 | ABYSMATIC + THIS BURNING DAY @ Bee Bop Cafe, Plovdiv",
+      "category": "festival",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-12T18:00:00.000Z",
+      "end": "2027-02-12T21:30:00.000Z",
+      "venue": "Bee Bop Café",
+      "address": "ул. „Гладстон“ №1, Пловдив, България., Пловдив",
+      "price": "10 EUR",
+      "organizer": "Денис Руменов Ников",
+      "url": "https://bilet.bg/bg/events/1202-abysmatic-this-burning-day-at-bee-bop-cafe-plovdiv-9394",
+      "image": "https://panel.bilet.bg/media/events/774b5deae1c3cc734ebe3c973d07d7b7.png",
+      "description": "ABYSMATIC и THIS BURNING DAY се завръщат в Пловдив за един съвместен концерт в BEE BOP CAFE в сърцето на месеца на любовта. ABYSMATIC е индъстриъл метъл група, която вече включва в състава си китаристката Радостина Желязова (ex-GWENDYDD) и наскоро издаде новия си сингъл \"Страшни неща живеят в нощта\" - трети сингъл от предстоящия им нов албум \"Rave Metal\". THIS BURNING DAY е метълкор и джент банда, която това лято подгрява големите братя CAVALERA и неотдавна издаде официално лайв видео от събитието към песента \"This Is Our Time\", включващo специалното дръм шоу, с участието на барабанисти от други големи българска метъл банди, което превърна вечерта в истински метъл празник. Двете групи от София се събират заедно за да представят авангарда на българския модерен метъл в града под тепетата за пореден път след като и двете групи имат участия на фестивалите Hills Of Rock и Kapana Fest и в не м",
+      "source": "bilet.bg"
+    },
+    {
       "id": "kolodrum-medi-koncert-v-kolodrum-plovdiv-13-fevruari-2027",
       "title": "Историята продължава… Този път в зала \"Колодрум\" Пловдив",
       "category": "sport-other",
@@ -1378,18 +1399,23 @@
       "source": "Songkick"
     },
     {
-      "id": "rc-1337",
-      "title": "Шосейни Бягания Пловдив",
+      "id": "end-shoseyni-byaganiya-plovdiv",
+      "title": "Шосейни бягания Пловдив 2027",
       "category": "running",
       "ages": [
         "all"
       ],
-      "start": "2027-03-06T07:00:00.000Z",
-      "end": "2027-03-07T21:59:00.000Z",
-      "venue": "Пловдив ",
-      "url": "https://skactive2013.com/",
-      "description": "Терен: Шосе",
-      "source": "RaceCalendar.bg"
+      "start": "2027-03-05T22:00:00.000Z",
+      "end": "2027-03-06T22:00:00.000Z",
+      "allDay": true,
+      "venue": "Пловдив",
+      "address": "Пловдив",
+      "price": "от 15 €",
+      "organizer": "СК „Актив 2013“",
+      "url": "https://endurance.bg/races/shoseyni-byaganiya-plovdiv",
+      "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/shoseyni-byaganiya-plovdiv.webp?v=95e7f746",
+      "description": "Вид: Шосейно бягане\nДистанции: 10 км, 5 км, 1,6 км\nДвудневен международен турнир по шосейни бягания на Гребната база в Пловдив с дистанции 1 миля, 5 км и 10 км по сертифицирани равни трасета. Отворен е и за любители, а резултатите се зачитат за световната ранглиста.",
+      "source": "Endurance.bg"
     },
     {
       "id": "bilet-8276",
@@ -1410,23 +1436,28 @@
       "source": "bilet.bg"
     },
     {
-      "id": "rc-1324",
-      "title": "Plovdiv Hills in Markovo",
+      "id": "end-plovdiv-hills-in-markovo",
+      "title": "Plovdiv Hills in Markovo 2027",
       "category": "running",
       "ages": [
         "all"
       ],
-      "start": "2027-03-27T07:00:00.000Z",
-      "end": "2027-03-27T10:00:00.000Z",
-      "venue": "Марково, Пловдив",
-      "url": "https://tracksport.live/e/plovdiv-hills-in-markovo-3",
-      "description": "Дистанции: 700 м, 8 км, 12 км, 22 км, 44 км\nТерен: Трейл",
-      "source": "RaceCalendar.bg"
+      "start": "2027-03-26T22:00:00.000Z",
+      "end": "2027-03-26T22:00:00.000Z",
+      "allDay": true,
+      "venue": "Марково, Родопи",
+      "address": "Марково",
+      "price": "от 30 €",
+      "organizer": "СК за планинско бягане и туризъм „Пловдив и Родопите“",
+      "url": "https://endurance.bg/races/plovdiv-hills-in-markovo",
+      "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/plovdiv-hills-in-markovo.webp?v=fa93caa2",
+      "description": "Вид: Планинско бягане\nДистанции: 44 км, 22 км, 12 км, 8 км\nПланинско бягане по родопските хълмове над с. Марково край Пловдив, четвърто издание през 2027 г. Трасетата са четири – от 8 до 44 км, плюс детска обиколка в центъра на селото.",
+      "source": "Endurance.bg"
     },
     {
       "id": "bilet-7915",
       "title": "ЖИВИ ДИНОЗАВРИ - В търсене на яйцето - Пловдив",
-      "category": "cycling",
+      "category": "kids",
       "ages": [
         "all"
       ],
@@ -1442,35 +1473,23 @@
       "source": "bilet.bg"
     },
     {
-      "id": "rc-1319",
-      "title": "Plovdiv Run",
+      "id": "end-plovdiv-run",
+      "title": "Пловдив Рън 2027",
       "category": "running",
       "ages": [
         "all"
       ],
       "start": "2027-04-16T21:00:00.000Z",
-      "end": "2027-04-18T20:59:00.000Z",
+      "end": "2027-04-17T21:00:00.000Z",
       "allDay": true,
       "venue": "Пловдив",
-      "url": "https://plovdiv.run",
-      "description": "Дистанции: 5 км, 10 км, 21.1 км, 42.2 км",
-      "source": "RaceCalendar.bg"
-    },
-    {
-      "id": "kb-plovdiv_maraton_uikend-20270417",
-      "title": "Пловдив маратон уикенд",
-      "category": "running",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-04-16T21:00:00.000Z",
-      "end": "2027-04-17T20:59:00.000Z",
-      "allDay": true,
-      "venue": "Гребна база, Пловдив",
-      "organizer": "ВИВЕНТА ГРУП ООД",
-      "url": "https://plovdiv.run/bg",
-      "description": "Вид: Шосейно бягане\nДистанции: Маратон, Полумаратон, 10 km, 5 km, 1.25 km",
-      "source": "Календар Бягане"
+      "address": "Пловдив",
+      "price": "от 20 €",
+      "organizer": "Вивента Груп ООД; по календара на БФЛА – СК „Актив 2013“",
+      "url": "https://endurance.bg/races/plovdiv-run",
+      "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/plovdiv-run.webp?v=bc6902de",
+      "description": "Вид: Шосейно бягане\nДистанции: 42,2 км, 21,1 км, 10 км, 5 км\nМаратонски уикенд на Гребната база в Пловдив: в събота са 5 км, корпоративната щафета и детското бягане, а в неделя – 10 км, полумаратон и маратон. Трасетата на 10 км, полумаратона и маратона са сертифицирани по стандартите на World Athletics и AIMS.",
+      "source": "Endurance.bg"
     },
     {
       "id": "kb-natsionalen_shampionat_10_000m_pista-20270424",
@@ -1503,6 +1522,25 @@
       "url": "https://tracksport.live/e/asenovgradski-bairi-2026",
       "description": "Вид: Трейл\nДистанции: 80 km, 70 km, 60 km, 47 km, 42.5 km, 30 km, 18 km, 12 km, 11.43 km, 7 km",
       "source": "Календар Бягане"
+    },
+    {
+      "id": "end-asenovgradski-bairi",
+      "title": "Асеновградски баири 2027",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-05-07T21:00:00.000Z",
+      "end": "2027-05-07T21:00:00.000Z",
+      "allDay": true,
+      "venue": "Асеновград, Родопи",
+      "address": "Асеновград",
+      "price": "от 15 €",
+      "organizer": "Сдружение „Асеновградски баири“",
+      "url": "https://endurance.bg/races/asenovgradski-bairi",
+      "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/asenovgradski-bairi.webp?v=4e637ae8",
+      "description": "Вид: Планинско бягане\nДистанции: 71 км, 42 км, 30 км, 12 км, +1\nПролетен планински фестивал в Асеновград с бягане в първия ден и колоездене във втория. Беговите трасета по родопските ридове над града са от 12 до 80 км.",
+      "source": "Endurance.bg"
     },
     {
       "id": "op-16285",
@@ -1704,21 +1742,23 @@
       "source": "Календар Бягане"
     },
     {
-      "id": "kb-balkaniada-20271002",
-      "title": "Balkaniada",
+      "id": "end-balkaniada-sky-race",
+      "title": "Балканиада Скай Рейс 2027",
       "category": "running",
       "ages": [
         "all"
       ],
       "start": "2027-10-01T21:00:00.000Z",
-      "end": "2027-10-02T20:59:00.000Z",
+      "end": "2027-10-02T21:00:00.000Z",
       "allDay": true,
-      "tentative": true,
-      "venue": "Карлово",
-      "organizer": "Спортен клуб \"Балканиада\"",
-      "url": "https://balkaniada.bg/",
-      "description": "Вид: Друго\nДистанции: 44 km, 27 km, 12 km, 3.8 km\n⚠ Ориентировъчна дата (по миналогодишното издание) — проверете при организатора.",
-      "source": "Календар Бягане"
+      "venue": "Карлово, Стара планина",
+      "address": "Карлово",
+      "price": "от 35 €",
+      "organizer": "Спортен клуб „Балканиада“",
+      "url": "https://endurance.bg/races/balkaniada-sky-race",
+      "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/balkaniada-sky-race.webp?v=eb1026bb",
+      "description": "Вид: Планинско бягане\nДистанции: 44 км, 27 км, 12 км, 3,8 км\nСкайрънинг състезание по южните склонове на Централен Балкан над Карлово и Сопот, провеждано от 2020 г. През 2025 г. беше домакин на световното първенство по скайрънинг за ветерани.",
+      "source": "Endurance.bg"
     },
     {
       "id": "kb-voaiazh_blagotvoritelen_kros_sreshchu_raka-20271002",

@@ -10,6 +10,7 @@ const AGE_IDS = new Set(["all", "under18", "18-40", "40plus"]);
 // Ако източникът не дава категория — познаваме по ключови думи в заглавието/описанието.
 const KEYWORDS = [
   // По-специфичните спортове са преди футбола („Ботев“ има и баскетболен, и волейболен отбор)
+  ["kids", /динозавр|детско шоу|за цялото семейство|за най-малките/i],
   ["basketball", /баскетбол|basketball|нбл/i],
   ["volleyball", /волейбол|volleyball/i],
   ["football", /футбол|football|efbet лига|първа лига/i],
@@ -125,7 +126,21 @@ export function dedupe(events) {
   for (let i = 0; i < list.length; i++) {
     for (let j = i + 1; j < list.length; j++) {
       const a = list[i], b = list[j];
-      if (drop.has(a) || drop.has(b) || a.source === b.source || day(a.start) !== day(b.start)) continue;
+      if (drop.has(a) || drop.has(b) || a.source === b.source) continue;
+      const wa0 = words(a.title), wb0 = words(b.title);
+      const same = [...wa0].filter((w) => wb0.has(w)).length;
+      // Ориентировъчна дата + потвърдена дата на същото състезание (до 60 дни разлика) → пазим потвърдената
+      if (!!a.tentative !== !!b.tentative && a.category === b.category && same >= 1 && Math.abs(new Date(a.start) - new Date(b.start)) < 60 * 86400000) {
+        drop.add(a.tentative ? a : b); continue;
+      }
+      if (day(a.start) !== day(b.start)) continue;
+      // Бягания/колоездене в един и същи ден в Пловдив от различни сайтове = едно състезание
+      // („Plovdiv Run“ = „Пловдив Рън“ = „Пловдив маратон уикенд“)
+      const sport = (x) => ["running", "cycling"].includes(x.category);
+      const inCity = (x) => /Пловдив|Plovdiv/i.test(`${x.venue || ""} ${x.title}`) && !/Карлово|Хисаря|Асеновград|Марково/i.test(x.venue || "");
+      if (sport(a) && sport(b) && a.category === b.category && inCity(a) && inCity(b) && (same >= 1 || /run|рън|маратон/i.test(a.title + b.title))) {
+        drop.add(score(a) >= score(b) ? b : a); continue;
+      }
       // Сутрешно и вечерно представление на едно заглавие са различни събития
       if (!a.allDay && !b.allDay && Math.abs(new Date(a.start) - new Date(b.start)) > 90 * 60000) continue;
       const wa = words(a.title), wb = words(b.title);
