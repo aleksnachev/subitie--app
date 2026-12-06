@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T18:22:51.763Z",
+  "generatedAt": "2026-12-06T18:43:01.826Z",
   "demo": false,
-  "count": 110,
+  "count": 128,
   "events": [
     {
       "id": "vp-16102",
@@ -285,23 +285,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "spk-5644",
-      "title": "Международен турнир по борба \" ОСВОБОЖДЕНИЕ\"",
-      "category": "martial",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-05T10:00:00.000Z",
-      "end": "2026-12-06T02:00:00.000Z",
-      "venue": "Зала по борба, Плевен, Пловдив",
-      "address": "ул. &quot;Цар смуил&quot; 24 Плевен България, Плевен",
-      "organizer": "Спортен клуб по Борба - Плевен",
-      "url": "https://sportenkalendar.bg/sybitie/mezdunaroden-turnir-po-borba-osvobozdenie-5644",
-      "image": "https://sportenkalendar.bg//uploads/events/borba-turnir-67234e461bf15407133317.jpg",
-      "description": "От 5-и до 6-и декември 2026 г. в гр. Плевен ще се проведе Международен турнир по борба „Освобождение“.\n\nСъстезанията ще се състоят в залата по борба в Плевен, официалното откриване на турнира ще бъде на 5 декември от 12:00 ч.",
-      "source": "Спортен календар"
-    },
-    {
       "id": "spk-8554",
       "title": "Национална купа по чирлидинг, пърформънс чир и мажоретни дисциплини",
       "category": "sport-other",
@@ -314,6 +297,22 @@
       "address": "ул.&quot;Найчо Цанов&quot; 678 Пловдив България, Пловдив",
       "organizer": "СК Севън Стормс Пловдив",
       "url": "https://sportenkalendar.bg/sybitie/nacionalna-kupa-po-cirliding-p-rform-ns-cir-i-mazoretni-disciplini-8554",
+      "source": "Спортен календар"
+    },
+    {
+      "id": "spk-7727",
+      "title": "RACKET SPEED TOUR 2026 – КРЪГ 6 / ФИНАЛ",
+      "category": "tour",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-06T08:00:00.000Z",
+      "end": "2026-12-06T11:00:00.000Z",
+      "venue": "Пловдив",
+      "organizer": "БАДМИНТОН КЛУБ &quot;РАКЕТ СПИЙД&quot;",
+      "url": "https://sportenkalendar.bg/sybitie/racket-speed-tour-2026-kr-g-6-final-7727",
+      "image": "https://sportenkalendar.bg//uploads/events/00109-z62-8746-69776cc07c3f3176732158.jpg",
+      "description": "НАРЕДБА И УСЛОВИЯ ЗА УЧАСТИЕ RACKET SPEED TOUR 2026 – КРЪГ 6 / ФИНАЛ Дата на провеждане: 6 декември 2026 г.\nОрганизатор: Бадминтон клуб „Ракет Спийд“\n\nI. Място на провеждане Турнирът ще се проведе в една от залите на БК „Ракет Спийд“ в гр. София – Спортен комплекс „Академик“ или Спортен център „Челопечене“.\nКонкретната зала ще бъде обявена допълнително.\n\nII. Право на участие Могат да участват момчета и момичета под 11, под 13 и юноши и девойки от 14 до 17 години.\n\nIII. Дисциплини Единично\n\nДвойки – дете + родител (по желание)\n\nIV. Ранглиста и финално класиране Кръг 6 е финален турнир от веригата Racket Speed Tour 2026.\nСлед приключването му ще бъде оформена окончателната годишна ранглиста, въз основа на всички проведени кръгове.\n\nV. Такси за участие Единично: 15 евро\n\nДвойки (дете + родител): 20 евро\n\nVI. Система на провеждане Турнирът се провежда в един ден\n\nСистемата на игра се определ",
       "source": "Спортен календар"
     },
     {
@@ -492,7 +491,7 @@
       "source": "Опознай Пловдив"
     },
     {
-      "id": "pp-17-202612101800",
+      "id": "entase-6afd7d8bf9aa9d9dbd07f85e",
       "title": "Супер Снежко и Коледния дух",
       "category": "puppet",
       "ages": [
@@ -500,13 +499,14 @@
         "under18"
       ],
       "start": "2026-12-10T16:00:00.000Z",
-      "end": "2026-12-10T19:00:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/17-%D1%81%D1%83%D0%BF%D0%B5%D1%80-%D1%81%D0%BD%D0%B5%D0%B6%D0%BA%D0%BE-%D0%B8-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%BD%D0%B8%D1%8F-%D0%B4%D1%83%D1%85",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_17/small_list.jpg?f=59248",
-      "description": "Подходящо за 3+ г.\nСпектакълът „Супер Снежко и Коледния дух” е за силата на сърцето и доброто, което се крие в него!",
-      "source": "Куклен театър Пловдив"
+      "end": "2026-12-10T16:40:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c99c30cf1fb2d0b063990",
+      "image": "https://img.entase.com/store/photos/0638/673c99bd23d2e2273e0c25f5/673c99bd23d2e2273e0c25f5_dPDr_371x519.jpg?v=1732024765",
+      "description": "С участието на: КукленСпектакъл ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Кьосовска Веселин Бойдев Крум Крумов Наталия Василева Велизар Евтимов ЛЮБОВ ЖЕЛЕВА\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16113-13",
@@ -606,7 +606,25 @@
       "source": "Опера Пловдив"
     },
     {
-      "id": "pp-40-202612121030",
+      "id": "entase-6b05598eb516426d740d4e51",
+      "title": "Няма Угодия",
+      "category": "theatre",
+      "ages": [
+        "18-40",
+        "40plus"
+      ],
+      "start": "2026-12-11T17:30:00.000Z",
+      "end": "2026-12-11T19:10:00.000Z",
+      "venue": "ELUM",
+      "address": "бул. „Христо Ботев“ 82",
+      "price": "от 19 €",
+      "url": "https://www.entase.com/@kutiata/productions/6b0559553ed611a37a011949",
+      "image": "https://img.entase.com/store/photos/3949/6b05580d13c026a492095135/6b05580d13c026a492095135_N8Yk_480x673.jpg?v=1795512333",
+      "description": "С участието на: Драго Симеонов\nВъзраст: 16+\nПродължителност: 100 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6afd8db7cf3d3aedea0a15d5",
       "title": "Звездичка за Коледа",
       "category": "puppet",
       "ages": [
@@ -614,16 +632,17 @@
         "under18"
       ],
       "start": "2026-12-12T08:30:00.000Z",
-      "end": "2026-12-12T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
-      "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
-      "source": "Куклен театър Пловдив"
+      "end": "2026-12-12T09:10:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9ac49cafba182a010921",
+      "image": "https://img.entase.com/store/photos/5918/673c9abf23d2e2273e0c25f6/673c9abf23d2e2273e0c25f6_MRU3_371x519.jpg?v=1732025023",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Виржиния Евдокия Димитър Мария\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
-      "id": "pp-40-202612121145",
+      "id": "entase-6afd8db93b165cf62606d3e6",
       "title": "Звездичка за Коледа",
       "category": "puppet",
       "ages": [
@@ -631,13 +650,49 @@
         "under18"
       ],
       "start": "2026-12-12T09:45:00.000Z",
-      "end": "2026-12-12T12:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
-      "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
-      "source": "Куклен театър Пловдив"
+      "end": "2026-12-12T10:25:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9ac49cafba182a010921",
+      "image": "https://img.entase.com/store/photos/5918/673c9abf23d2e2273e0c25f6/673c9abf23d2e2273e0c25f6_MRU3_371x519.jpg?v=1732025023",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Виржиния Евдокия Димитър Мария\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6afe2eb2a0758533e805fc20",
+      "title": "Работилничка за писма до Дядо Коледа",
+      "category": "workshop",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-12T17:00:00.000Z",
+      "end": "2026-12-12T18:30:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 5 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6afe2e1ccb1b5e1fbe0b8ca7",
+      "image": "https://img.entase.com/store/photos/3712/6afe2cafd39f9eb4600f6c01/6afe2cafd39f9eb4600f6c01_1WPK_480x673.jpg?v=1795042479",
+      "description": "С участието на: коледа Коледно ДетскаТворческаРаботилница ЗаДеца веселазимазадецата ЗаДецата КоледноТворчество\nПродължителност: 90 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6b052d0719fe8cbee8051c3f",
+      "title": "Коледни вълшебства",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-12T17:00:00.000Z",
+      "end": "2026-12-12T17:40:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6b052cd419fe8cbee8051c37",
+      "image": "https://img.entase.com/store/photos/3836/6b052c60ccb322e8ea03ba5a/6b052c60ccb322e8ea03ba5a_0SgK_480x673.jpg?v=1795501152",
+      "description": "С участието на: Христа Петкова Ивелина Деведжиева Коледна КоледноТворчество куклен КоледенСпектакълЗаДеца КУКЛЕНТЕАТЪР кукленспекткъл детскопредставление ТеатърЗаДеца Семеен ПиесаЗаДеца семейство СемеенСпектакъл ДЕЦА ЗаДеца ПРЕДСТАВЛЕНИЕ ПредставлениеЗаДеца\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
       "id": "bilet-8485",
@@ -676,7 +731,24 @@
       "source": "bilet.bg"
     },
     {
-      "id": "pp-409-202612131030",
+      "id": "spk-5641",
+      "title": "КОЛЕДЕН ТУРНИР ПО ПЛУВАНЕ КОМПЛЕКС \"АКВАЗАРД\"",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-13T07:00:00.000Z",
+      "end": "2026-12-13T10:00:00.000Z",
+      "venue": "Комплекс \"Аквазард\", Пловдив",
+      "address": "ул. &quot;Иван Вазов&quot; 46 Плевен България, Плевен",
+      "organizer": "СПОРТЕН КЛУБ ПО ПЛУВАНЕ-АКВАЗАРД",
+      "url": "https://sportenkalendar.bg/sybitie/koleden-turnir-po-pluvane-kompleks-akvazard-5641",
+      "image": "https://sportenkalendar.bg//uploads/events/306487001-757590995629373-8381231213319806424-n-6723431f4a05b049468960.png",
+      "description": "На 13 декември 2026 г. ще се проведе Коледен турнир по плуване с предварително записване. Събитието е част от Спортния календар на Община Плевен за 2026 г. и ще се състои в плувен комплекс на улица \"Иван Вазов\" 46.",
+      "source": "Спортен календар"
+    },
+    {
+      "id": "entase-6afd7ed7cf7d12bb7f00646b",
       "title": "Дядо Коледа, къде си?",
       "category": "puppet",
       "ages": [
@@ -684,33 +756,35 @@
         "under18"
       ],
       "start": "2026-12-13T08:30:00.000Z",
-      "end": "2026-12-13T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/409-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D1%8A%D0%B4%D0%B5-%D1%81%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_409/small_grid-dqdo-koleda.jpg?f=76582",
-      "description": "Подходящо за 3+ г.\nЗабавна коледна приказка, в която джуджетата имат „малък“ проблем.",
-      "source": "Куклен театър Пловдив"
+      "end": "2026-12-13T09:05:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9c20032186f606081c4b",
+      "image": "https://img.entase.com/store/photos/9544/673c9c1423d2e2273e0c25f7/673c9c1423d2e2273e0c25f7_m69R_371x519.jpg?v=1732025364",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Кьосовска Веселин БойдевСценограф Виржиния Петкова Нели Лазарова Стайко Стайков Мария Йорданова Вилиана Димитрова\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
     },
     {
-      "id": "spk-8592",
-      "title": "КОЛЕДЕН ТУРНИР ПО КАРАТЕ КИОКИШИН",
-      "category": "martial",
+      "id": "entase-6af1d123eb1e2fe1530bd91a",
+      "title": "Какво е Коледа?",
+      "category": "puppet",
       "ages": [
-        "all"
+        "all",
+        "under18"
       ],
       "start": "2026-12-13T09:00:00.000Z",
-      "end": "2026-12-13T12:00:00.000Z",
-      "venue": "Спортна зала \"Иван Вазов\", Пловдив",
-      "address": "Общинска спортна зала, ул. &quot;Генерал Гурко&quot; 102 Стара Загора България, Стара Загора",
-      "organizer": "СККК &quot;АСКЕН&quot;, БККФ, Община Стара Загора",
-      "url": "https://sportenkalendar.bg/sybitie/koleden-turnir-po-karate-kiokisin-8592",
-      "image": "https://sportenkalendar.bg//uploads/events/img-5394-6b117cfa68f13331546740.jpeg",
-      "description": "Ежегоден Коледен турнир по карате киокушин ще се проведе в Стара Загора на 13 декември /неделя/. Състезанието е за деца до 8 и до 10 години и ще се проведе в спортна зала \"Иван Вазов\". Тазгодишното издание на формата очаква да събере около 150 състезатели. Всички желаещи да се насладят на уменията на малките каратисти са добре дошли.",
-      "source": "Спортен календар"
+      "end": "2026-12-13T09:35:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6af1c0465172762b200b2223",
+      "image": "https://img.entase.com/store/photos/9921/6af1bd36bb1e9bb8ac0a4db9/6af1bd36bb1e9bb8ac0a4db9_3Htl_480x673.jpg?v=1794227510",
+      "description": "С участието на: муминтроли коледа детскопредставление Куклено КУКЛЕНТЕАТЪР кукленспекткъл ТеатърЗаДеца СпектакълЗаДеца СемеенСпектакъл ПредставлениеЗаДеца ДядоКоледа веселазимазадецата\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
     },
     {
-      "id": "pp-409-202612131145",
+      "id": "entase-6afd7ed889a02a8d0509a087",
       "title": "Дядо Коледа, къде си?",
       "category": "puppet",
       "ages": [
@@ -718,13 +792,14 @@
         "under18"
       ],
       "start": "2026-12-13T09:45:00.000Z",
-      "end": "2026-12-13T12:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/409-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D1%8A%D0%B4%D0%B5-%D1%81%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_409/small_grid-dqdo-koleda.jpg?f=76582",
-      "description": "Подходящо за 3+ г.\nЗабавна коледна приказка, в която джуджетата имат „малък“ проблем.",
-      "source": "Куклен театър Пловдив"
+      "end": "2026-12-13T10:20:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9c20032186f606081c4b",
+      "image": "https://img.entase.com/store/photos/9544/673c9c1423d2e2273e0c25f7/673c9c1423d2e2273e0c25f7_m69R_371x519.jpg?v=1732025364",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Кьосовска Веселин БойдевСценограф Виржиния Петкова Нели Лазарова Стайко Стайков Мария Йорданова Вилиана Димитрова\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
     },
     {
       "id": "op-19418",
@@ -869,7 +944,7 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "pp-510-202612171800",
+      "id": "entase-6afd7cf122ccec291e09df4b",
       "title": "Коледата на Пин и Поли",
       "category": "puppet",
       "ages": [
@@ -877,13 +952,14 @@
         "under18"
       ],
       "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
-      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
-      "source": "Куклен театър Пловдив"
+      "end": "2026-12-17T16:35:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9d370cf1fb2d0b0639b4",
+      "image": "https://img.entase.com/store/photos/3259/674ddb9fbe136997190ce22f/674ddb9fbe136997190ce22f_QV50_371x519.jpg?v=1733155743",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Кьосовска Виржиния Петкова Пламен Мирчев-Мирона Андрей Иванов Ламбрети Колев Елин Стоянова\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16113-20",
@@ -916,6 +992,23 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/lovemagicvol2.jpg",
       "description": "\r\n\r\nЕпископската базилика на Филипопол ще се превърне в сцена на любовта, страстта и красивата музика с концерта „Любовна магия 2“ на Симфониета – Видин.\n\r\nПод диригентската палка на Петър Димитров музикантите ще поведат публиката на вълнуващо музикално пътешествие, посветено на любовта и нейната непреходна сила да вдъхновява, да докосва сърцата и да създава незабравими емоции.\n\r\n„Любовна магия 2“ е покана да се потопим в магията на музиката и да споделим емоцията на една вечер, посветена на най-красивото човешко чувство – любовта.",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "entase-6afd55ab6ed8e5f3300b836e",
+      "title": "Щастливият принц",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-18T16:00:00.000Z",
+      "end": "2026-12-18T16:35:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "Безплатно",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6afd55756ed8e5f3300b8362",
+      "image": "https://img.entase.com/store/photos/1854/6afd552bd970bec53a037575/6afd552bd970bec53a037575_OhWs_480x673.jpg?v=1794987307",
+      "description": "С участието на: Оскар Уайлд Децата ЗаДеца задеца ТеатърЗаДеца\nПродължителност: 35 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16113-21",
@@ -984,7 +1077,7 @@
       "source": "bilet.bg"
     },
     {
-      "id": "pp-510-202612191030",
+      "id": "entase-6afd7c0e25b0b8bc6b0a3bd0",
       "title": "Коледата на Пин и Поли",
       "category": "puppet",
       "ages": [
@@ -992,13 +1085,67 @@
         "under18"
       ],
       "start": "2026-12-19T08:30:00.000Z",
+      "end": "2026-12-19T09:05:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9d370cf1fb2d0b0639b4",
+      "image": "https://img.entase.com/store/photos/3259/674ddb9fbe136997190ce22f/674ddb9fbe136997190ce22f_QV50_371x519.jpg?v=1733155743",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Кьосовска Виржиния Петкова Пламен Мирчев-Мирона Андрей Иванов Ламбрети Колев Елин Стоянова\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6af4bc6e4c7053393b045322",
+      "title": "Какво е Коледа?",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T09:35:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6af1c0465172762b200b2223",
+      "image": "https://img.entase.com/store/photos/9921/6af1bd36bb1e9bb8ac0a4db9/6af1bd36bb1e9bb8ac0a4db9_3Htl_480x673.jpg?v=1794227510",
+      "description": "С участието на: муминтроли коледа детскопредставление Куклено КУКЛЕНТЕАТЪР кукленспекткъл ТеатърЗаДеца СпектакълЗаДеца СемеенСпектакъл ПредставлениеЗаДеца ДядоКоледа веселазимазадецата\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6afd7c0fdb390e4eff0b0f05",
+      "title": "Коледата на Пин и Поли",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-19T09:45:00.000Z",
+      "end": "2026-12-19T10:20:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9d370cf1fb2d0b0639b4",
+      "image": "https://img.entase.com/store/photos/3259/674ddb9fbe136997190ce22f/674ddb9fbe136997190ce22f_QV50_371x519.jpg?v=1733155743",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Кьосовска Виржиния Петкова Пламен Мирчев-Мирона Андрей Иванов Ламбрети Колев Елин Стоянова\nВъзраст: 3+\nПродължителност: 35 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6afe97574c73fd781a077fe4",
+      "title": "Работилничка за Коледни играчки от естествени материали",
+      "category": "puppet",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-19T10:00:00.000Z",
       "end": "2026-12-19T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
-      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
-      "source": "Куклен театър Пловдив"
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 5 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6afe9721fefb58e9a0040989",
+      "image": "https://img.entase.com/store/photos/8720/6afe96acd970bec53a037691/6afe96acd970bec53a037691_wcBh_480x673.jpg?v=1795069612",
+      "description": "С участието на: коледа играчки ДетскаТворческаРаботилница ДЕЦА ЗаДеца Куклено\nПродължителност: 90 мин.",
+      "source": "Entase"
     },
     {
       "id": "opera-514-2026121917",
@@ -1050,6 +1197,74 @@
       "image": "https://panel.bilet.bg/media/events/f81c3ec2790ab535ebdcd1e5b39edce7.png",
       "description": "ЧАЙ ЗА ДВАМА Двама актьори. Една неповторима история. Нито една предварително написана реплика. 📅 Дата & Час 19 ДЕКЕМВРИ | 19:00 ч. 🎭 Локация СТУДИО 1 на БНР Пловдив ✨ Формат ИМПРОВИЗАЦИОНЕН ТЕАТЪР Какво ако тази вечер гледаш пиеса, която все още не съществува? Георги и Захарина излизат на сцената без сценарий, без подготвени роли и без представа какво ще се случи. Ти, зрителят, подаваш първите щрихи на представлението, а след това двамата актьори поемат по пътя на неизвестното и създават цяла история пред очите ти. С много доверие, смелост и свободата да не знаят какво следва, заедно откриват свят, който до този момент не е съществувал. На сцената оживяват истински хора със своите желания, страхове, странности, противоречия и малки тайни. Може да се смееш неудържимо. Може да се чудиш как е възможно всичко това да се случва на момента. Може в някакъв миг да откриеш, че историята пред т",
       "source": "bilet.bg"
+    },
+    {
+      "id": "fever-349884",
+      "title": "Candlelight: Четирите сезона на Vivaldi",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-19T17:00:00.000Z",
+      "end": "2026-12-19T20:00:00.000Z",
+      "sessions": 2,
+      "venue": "Военен клуб - Пловдив",
+      "price": "от 36 €",
+      "url": "https://feverup.com/m/349884",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/a6458ad6-1ab5-11f0-ae39-428e7df71db3.jpg",
+      "description": "Няколко дати: 19 дек - 16 яну. Виж всички дати във Fever.",
+      "source": "Fever"
+    },
+    {
+      "id": "fever-625832",
+      "title": "Candlelight: Коледна класика",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-19T19:00:00.000Z",
+      "end": "2026-12-19T22:00:00.000Z",
+      "venue": "Военен клуб - Пловдив",
+      "price": "от 45 €",
+      "url": "https://feverup.com/m/625832",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/fe5444ee-3f93-11f0-a5a4-6ee326aa2bcb.jpg",
+      "source": "Fever"
+    },
+    {
+      "id": "entase-6afd8ea9cdd597c5800cc154",
+      "title": "Звездичка за Коледа",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-20T08:30:00.000Z",
+      "end": "2026-12-20T09:10:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9ac49cafba182a010921",
+      "image": "https://img.entase.com/store/photos/5918/673c9abf23d2e2273e0c25f6/673c9abf23d2e2273e0c25f6_MRU3_371x519.jpg?v=1732025023",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Виржиния Евдокия Димитър Мария\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6afd8eab150b8e54cc01537e",
+      "title": "Звездичка за Коледа",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2026-12-20T09:45:00.000Z",
+      "end": "2026-12-20T10:25:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/673c9ac49cafba182a010921",
+      "image": "https://img.entase.com/store/photos/5918/673c9abf23d2e2273e0c25f6/673c9abf23d2e2273e0c25f6_MRU3_371x519.jpg?v=1732025023",
+      "description": "С участието на: КукленСпектакъл ЗаДецата ДетскиСпектакъл КУКЛЕНТЕАТЪР СпектакълЗаДеца Евелина Виржиния Евдокия Димитър Мария\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16113-24",
@@ -1216,6 +1431,23 @@
       "source": "Опера Пловдив"
     },
     {
+      "id": "entase-6b129e67c3350c1bb700f5b9",
+      "title": "Малко се отплеснахме",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-13T17:00:00.000Z",
+      "end": "2027-01-13T18:30:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "address": "ул. „Гладстон“ 15",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dkthaskovo/productions/6aec8e3fffa10bcebc053833",
+      "image": "https://img.entase.com/store/photos/5185/6afc28e5d970bec53a03746d/6afc28e5d970bec53a03746d_r4pT_480x673.jpg?v=1794910437",
+      "description": "С участието на: МаяБежанска Тончо Токмакчиев Елин Рахнев Фънки Стелиян Николов Добриела Попова Николета Малчева Мария Банкова\nПродължителност: 90 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "opera-198-202711519",
       "title": "Евита",
       "category": "theatre",
@@ -1230,6 +1462,24 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/4699afdd8c41e619336314ed0feddee6ca0f63bfb9dc1e3d1223a7c1478b162d.jpeg&w=1500",
       "description": "Андрю Лойд Уебър и Тим Райс — Евита\nМюзикъл",
       "source": "Опера Пловдив"
+    },
+    {
+      "id": "entase-6af594679b47a2c3d4026c20",
+      "title": "Професия Кралица",
+      "category": "theatre",
+      "ages": [
+        "18-40",
+        "40plus"
+      ],
+      "start": "2027-01-15T18:00:00.000Z",
+      "end": "2027-01-15T19:20:00.000Z",
+      "venue": "Театър Хенд",
+      "address": "бул. „Руски“ 18",
+      "price": "от 15 €",
+      "url": "https://www.entase.com/@handtheatre/productions/6af593d8f5c6a2746203b323",
+      "image": "https://img.entase.com/store/photos/3792/6af593b3167596428e029f40/6af593b3167596428e029f40_KWqv_480x673.jpg?v=1794479027",
+      "description": "С участието на: Pixxie Dust драг шоу\nВъзраст: 18+\nПродължителност: 80 мин.",
+      "source": "Entase"
     },
     {
       "id": "opera-514-202711619",
@@ -1247,6 +1497,21 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/eeb9c945ca334e36ff09119e3513b78b4c4225e10a3a8a8f848ec6f7373f0645.jpeg&w=1500",
       "description": "Мюзикъл · За деца",
       "source": "Опера Пловдив"
+    },
+    {
+      "id": "fever-552619",
+      "title": "Candlelight: Coldplay и Imagine Dragons",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-16T19:00:00.000Z",
+      "end": "2027-01-16T22:00:00.000Z",
+      "venue": "Военен клуб - Пловдив",
+      "price": "от 36 €",
+      "url": "https://feverup.com/m/552619",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/b0bd3282-1157-11f0-a19a-36be44f7de17.jpg",
+      "source": "Fever"
     },
     {
       "id": "opera-511-202712219",
@@ -1401,6 +1666,21 @@
       "source": "Songkick"
     },
     {
+      "id": "fever-437223",
+      "title": "Candlelight: Най-добрите творби на Hans Zimmer",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-20T19:00:00.000Z",
+      "end": "2027-02-20T22:00:00.000Z",
+      "venue": "Военен клуб - Пловдив",
+      "price": "от 35 €",
+      "url": "https://feverup.com/m/437223",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/b2a5d1a8-1396-11f0-9f4b-e25e224a365e.jpg",
+      "source": "Fever"
+    },
+    {
       "id": "end-shoseyni-byaganiya-plovdiv",
       "title": "Шосейни бягания Пловдив 2027",
       "category": "running",
@@ -1418,6 +1698,21 @@
       "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/shoseyni-byaganiya-plovdiv.webp?v=95e7f746",
       "description": "Вид: Шосейно бягане\nДистанции: 10 км, 5 км, 1,6 км\nДвудневен международен турнир по шосейни бягания на Гребната база в Пловдив с дистанции 1 миля, 5 км и 10 км по сертифицирани равни трасета. Отворен е и за любители, а резултатите се зачитат за световната ранглиста.",
       "source": "Endurance.bg"
+    },
+    {
+      "id": "fever-859804",
+      "title": "Candlelight: Почит към Michael Jackson",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-03-20T17:00:00.000Z",
+      "end": "2027-03-20T20:00:00.000Z",
+      "venue": "Военен клуб - Пловдив",
+      "price": "от 32 €",
+      "url": "https://feverup.com/m/859804",
+      "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/c218cc6c-b342-11ef-9b4c-baabd750eadf.jpg",
+      "source": "Fever"
     },
     {
       "id": "bilet-8276",

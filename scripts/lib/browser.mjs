@@ -32,9 +32,11 @@ export async function closeBrowser() {
  * Отваря страница като посетител и събира JSON отговорите, които самата страница зарежда.
  * @param {string} url
  * @param {(responseUrl: string) => boolean} want – кои отговори ни интересуват
- * @returns {{ html: string, json: Array<{url: string, data: any}> } | null}
+ * @param {{ waitMs?: number, evaluate?: Function }} opts – evaluate: функция, която се изпълнява
+ *        в страницата (напр. чете таблица) и резултатът ѝ се връща като `result`
+ * @returns {{ html: string, json: Array<{url: string, data: any}>, result?: any } | null}
  */
-export async function visit(url, want = () => false, { waitMs = 4000 } = {}) {
+export async function visit(url, want = () => false, { waitMs = 4000, evaluate } = {}) {
   const browser = await getBrowser();
   if (!browser) return null;
   const ctx = await browser.newContext({ userAgent: BOT_UA, locale: "bg-BG", timezoneId: "Europe/Sofia" });
@@ -49,10 +51,17 @@ export async function visit(url, want = () => false, { waitMs = 4000 } = {}) {
     const res = await page.goto(url, { waitUntil: "networkidle", timeout: 45000 });
     const status = res?.status() || 0;
     if (status === 403 || status === 429) throw new Error(`Сайтът отказа достъп (${status}) — не заобикаляме`);
-    const html = await page.content();
-    if (/cf-chl|challenge-platform|captcha/i.test(html)) throw new Error("Сайтът иска проверка „човек ли сте“ — не заобикаляме");
+    // Истинска проверка „човек ли сте“ = страницата показва САМО нея (заглавие/текст/iframe на captcha).
+    // Само споменаване на captcha в кода (напр. ключ за reCAPTCHA или фонов скрипт на Cloudflare) не е проверка.
+    const gate = await page.evaluate(() => {
+      const t = (document.title + " " + (document.body?.innerText || "").slice(0, 2000)).toLowerCase();
+      const iframe = !!document.querySelector('iframe[src*="challenges.cloudflare.com"], iframe[src*="hcaptcha.com"], iframe[src*="recaptcha"][src*="anchor"]');
+      return iframe || /just a moment|attention required|verify you are human|checking your browser|проверка дали сте човек|потвърдете, че сте човек/.test(t);
+    });
+    if (gate) throw new Error("Сайтът иска проверка „човек ли сте“ — не заобикаляме");
     await page.waitForTimeout(waitMs);
-    return { html: await page.content(), json };
+    const result = evaluate ? await page.evaluate(evaluate) : undefined;
+    return { html: await page.content(), json, result };
   } finally {
     await ctx.close();
   }
