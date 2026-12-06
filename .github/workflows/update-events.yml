@@ -39,12 +39,12 @@ jobs:
           SHEET_CSV_URL: ${{ vars.SHEET_CSV_URL }}
       - name: Запиши, ако има промени
         run: |
-          if git diff --quiet data/events.json; then
+          if git diff --quiet data/events.json data/status.json; then
             echo "Няма промени."
           else
             git config user.name "subitie-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/events.json
+            git add data/events.json data/status.json
             git commit -m "Обновени събития $(date -u +%Y-%m-%d)"
             # Ако междувременно някой е качил промени, събитията от този пуск са най-новите
             git pull --no-rebase -X ours --no-edit

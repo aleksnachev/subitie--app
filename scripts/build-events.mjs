@@ -23,18 +23,31 @@ const sourcesDir = path.join(ROOT, "scripts", "sources");
 const files = (await readdir(sourcesDir)).filter((f) => f.endsWith(".mjs")).sort();
 
 const all = [];
+const status = {}; // data/status.json — кой източник колко събития е дал и какви грешки е имал
 for (const file of files) {
   const mod = await import(pathToFileURL(path.join(sourcesDir, file)).href);
-  if (mod.enabled === false) { console.log(`⏭  ${file} (изключен)`); continue; }
+  const name = file.replace(/\.mjs$/, "");
+  if (mod.enabled === false) { console.log(`⏭  ${file} (изключен)`); status[name] = { status: "изключен" }; continue; }
+  // Събираме предупрежденията на източника (напр. „страница X не се отвори“)
+  const warnings = [];
+  const origWarn = console.warn;
+  console.warn = (...a) => { warnings.push(a.join(" ").trim().slice(0, 200)); origWarn(...a); };
+  const t0 = Date.now();
   try {
     const raw = await mod.default();
     const ok = raw.map((r) => normalize(r, mod.sourceName || file)).filter(Boolean);
     console.log(`✓  ${file}: ${ok.length} събития`);
     all.push(...ok);
+    status[name] = { status: "ok", events: ok.length };
   } catch (e) {
     // Един счупен източник не трябва да спира останалите
     console.warn(`✗  ${file}: ${e.message}`);
+    status[name] = { status: "грешка", error: e.message.slice(0, 300) };
+  } finally {
+    console.warn = origWarn;
   }
+  if (warnings.length) status[name].warnings = warnings.slice(0, 5);
+  console.log(`   (${Math.round((Date.now() - t0) / 1000)} сек.)`);
 }
 
 // Затваряме браузъра (ако някой източник го е ползвал), иначе процесът не приключва
@@ -52,4 +65,5 @@ const out = {
   events,
 };
 await writeFile(OUT, JSON.stringify(out, null, 2) + "\n");
+await writeFile(path.join(ROOT, "data", "status.json"), JSON.stringify({ generatedAt: out.generatedAt, sources: status }, null, 2) + "\n");
 console.log(`\n→ data/events.json: ${events.length} събития`);

@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-12-06T18:50:50.695Z",
+  "sources": {
+    "01-manual": {
+      "status": "ok",
+      "events": 0
+    },
+    "02-google-sheet": {
+      "status": "изключен"
+    },
+    "10-example-site": {
+      "status": "изключен"
+    },
+    "20-visitplovdiv": {
+      "status": "ok",
+      "events": 97
+    },
+    "21-eventim": {
+      "status": "изключен"
+    },
+    "22-opoznaiplovdiv": {
+      "status": "ok",
+      "events": 34
+    },
+    "23-operaplovdiv": {
+      "status": "ok",
+      "events": 13
+    },
+    "24-pptheatre": {
+      "status": "ok",
+      "events": 8
+    },
+    "25-bilet": {
+      "status": "ok",
+      "events": 10
+    },
+    "26-songkick": {
+      "status": "ok",
+      "events": 5
+    },
+    "27-ticketstation": {
+      "status": "ok",
+      "events": 5
+    },
+    "28-fever": {
+      "status": "ok",
+      "events": 6
+    },
+    "29-entase": {
+      "status": "ok",
+      "events": 19
+    },
+    "30-racecalendar": {
+      "status": "ok",
+      "events": 3
+    },
+    "31-kalendarbyagane": {
+      "status": "ok",
+      "events": 16
+    },
+    "32-sportenkalendar": {
+      "status": "ok",
+      "events": 6
+    },
+    "33-kolodrum": {
+      "status": "ok",
+      "events": 5
+    },
+    "34-veloezdach": {
+      "status": "ok",
+      "events": 0
+    },
+    "35-endurance": {
+      "status": "ok",
+      "events": 5
+    },
+    "36-interactive-tennis": {
+      "status": "ok",
+      "events": 0
+    },
+    "37-rowing": {
+      "status": "ok",
+      "events": 0
+    },
+    "38-volleyball": {
+      "status": "ok",
+      "events": 0
+    }
+  }
+}
