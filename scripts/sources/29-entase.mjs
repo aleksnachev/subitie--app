@@ -15,7 +15,7 @@ export default async function () {
   if (!list) { console.log("   (Playwright не е инсталиран — пропускам)"); return []; }
   const allProductions = list.json.flatMap((j) => j.data?.productions || []);
   const productions = allProductions
-    .filter((p) => p.upcomingEvents?.some((e) => /Пловдив/.test(e.location?.cityName || "")));
+    .filter((p) => p.upcomingEvents?.some((e) => /Пловдив|Plovdiv/i.test(`${e.location?.cityName} ${e.location?.stateName}`)));
   if (!productions.length) console.warn(`   entase: ${list.json.length} отговора, ${allProductions.length} постановки, 0 в Пловдив`);
   let empty = 0;
 
@@ -24,7 +24,7 @@ export default async function () {
     try {
       const page = await visit(BASE + p.url, (u) => /\/api\/embed\/getevents/.test(u), { waitMs: 2000 });
       const events = page.json.flatMap((j) => j.data?.events || [])
-        .filter((e) => e.production?.id === p.id && /Пловдив/.test(e.location?.cityName || ""));
+        .filter((e) => e.production?.id === p.id && /Пловдив|Plovdiv/i.test(`${e.location?.cityName} ${e.location?.stateName}`));
       if (!events.length && ++empty === 1) console.warn(`   entase: ${p.url} — ${page.json.length} отговора с дати, 0 събития`);
       const tags = (p.tagRefs || []).map((t) => t.alias).join(" ");
       const cat = guessCategory(`${p.title} ${tags}`);
@@ -40,7 +40,7 @@ export default async function () {
           start,
           // Продължителността е известна → точен край (за баджовете „На живо“/„Приключило“)
           end: p.length ? new Date(new Date(start).getTime() + p.length * 60000).toISOString() : undefined,
-          venue: e.location?.placeName && !/^Пловдив,/.test(e.location.placeName) ? e.location.placeName : e.location?.address,
+          venue: e.location?.placeName && !/^(Пловдив|Plovdiv),/i.test(e.location.placeName) ? e.location.placeName : e.location?.address,
           address: e.location?.address,
           price: e.isFree ? "Безплатно" : e.priceRange?.min ? `от ${e.priceRange.min} €` : undefined,
           url: BASE + p.url,

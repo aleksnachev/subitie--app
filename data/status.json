@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:53:44.969Z",
+  "generatedAt": "2026-12-06T19:02:18.280Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -48,7 +48,7 @@
     },
     "29-entase": {
       "status": "ok",
-      "events": 0
+      "events": 19
     },
     "30-racecalendar": {
       "status": "ok",
@@ -75,11 +75,8 @@
       "events": 5
     },
     "36-interactive-tennis": {
-      "status": "грешка",
-      "error": "Сайтът отказа достъп (403) — не заобикаляме",
-      "warnings": [
-        "✗  36-interactive-tennis.mjs: Сайтът отказа достъп (403) — не заобикаляме"
-      ]
+      "status": "ok",
+      "events": 0
     },
     "37-rowing": {
       "status": "ok",
