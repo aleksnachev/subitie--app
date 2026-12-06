@@ -13,8 +13,11 @@ const BASE = "https://www.entase.com";
 export default async function () {
   const list = await visit(`${BASE}/explore/bg/plovdiv`, (u) => /\/api\/upcoming\/productions/.test(u));
   if (!list) { console.log("   (Playwright не е инсталиран — пропускам)"); return []; }
-  const productions = list.json.flatMap((j) => j.data?.productions || [])
+  const allProductions = list.json.flatMap((j) => j.data?.productions || []);
+  const productions = allProductions
     .filter((p) => p.upcomingEvents?.some((e) => /Пловдив/.test(e.location?.cityName || "")));
+  if (!productions.length) console.warn(`   entase: ${list.json.length} отговора, ${allProductions.length} постановки, 0 в Пловдив`);
+  let empty = 0;
 
   const out = [];
   for (const p of productions.slice(0, 40)) {
@@ -22,6 +25,7 @@ export default async function () {
       const page = await visit(BASE + p.url, (u) => /\/api\/embed\/getevents/.test(u), { waitMs: 2000 });
       const events = page.json.flatMap((j) => j.data?.events || [])
         .filter((e) => e.production?.id === p.id && /Пловдив/.test(e.location?.cityName || ""));
+      if (!events.length && ++empty === 1) console.warn(`   entase: ${p.url} — ${page.json.length} отговора с дати, 0 събития`);
       const tags = (p.tagRefs || []).map((t) => t.alias).join(" ");
       const cat = guessCategory(`${p.title} ${tags}`);
       for (const e of events) {
