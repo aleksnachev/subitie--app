@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:06:05.533Z",
+  "generatedAt": "2026-12-07T14:56:24.388Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -36,7 +36,7 @@
     },
     "26-songkick": {
       "status": "ok",
-      "events": 5
+      "events": 6
     },
     "27-ticketstation": {
       "status": "ok",
@@ -60,7 +60,7 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 5
+      "events": 10
     },
     "33-kolodrum": {
       "status": "ok",
