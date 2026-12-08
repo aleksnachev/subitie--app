@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T14:56:24.388Z",
+  "generatedAt": "2026-12-08T15:37:53.172Z",
   "demo": false,
-  "count": 138,
+  "count": 137,
   "events": [
     {
       "id": "vp-16102",
@@ -36,38 +36,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16109",
       "image": "https://www.visitplovdiv.com/sites/default/files/897547145_2007404134206193_2156149651951537907_n_0.jpg",
       "description": "\r\nЗа контакт във връзка поставяне на преместваеми обекти:\n\r\nОбявление: https://www.plovdiv.bg/wp-content/uploads/2026/10/ObyavlenieKoleda2.pdf\n\r\nСхема: https://www.plovdiv.bg/wp-content/uploads/2026/10/ShemaKoleda.pdf",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16082-31",
-      "title": "Уют",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-30T17:00:00.000Z",
-      "end": "2026-11-30T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/uyut",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "Авторски спектакъл на Камен Донев",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16082-32",
-      "title": "Нирвана",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-30T17:00:00.000Z",
-      "end": "2026-11-30T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/nirvana",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-15%20141407.png",
-      "description": "от Константин Илиев",
       "source": "Visit Plovdiv"
     },
     {
@@ -252,37 +220,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "spk-8554",
-      "title": "Национална купа по чирлидинг, пърформънс чир и мажоретни дисциплини",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-06T08:00:00.000Z",
-      "end": "2026-12-07T10:00:00.000Z",
-      "venue": "Спортна зала \"Колодрум\", Пловдив",
-      "address": "ул.&quot;Найчо Цанов&quot; 678 Пловдив България, Пловдив",
-      "organizer": "СК Севън Стормс Пловдив",
-      "url": "https://sportenkalendar.bg/sybitie/nacionalna-kupa-po-cirliding-p-rform-ns-cir-i-mazoretni-disciplini-8554",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-8231",
-      "title": "Национална купа по чирлидинг, пърформънс чир и мажоретни дисциплини",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-06T10:00:00.000Z",
-      "end": "2026-12-07T10:00:00.000Z",
-      "venue": "Спортна зала \"Колодрум\", Пловдив",
-      "address": "ул.&quot;Найчо Цанов&quot; 678 Пловдив България, Пловдив",
-      "url": "https://sportenkalendar.bg/sybitie/nacionalna-kupa-po-cirliding-p-rform-ns-cir-i-mazoretni-disciplini-8231",
-      "image": "https://sportenkalendar.bg//uploads/events/pexels-cottonbro-studio-7322785-6b0185f2f179b018717630.jpg",
-      "description": "Национална купа по чирлидинг, пърформънс чир и мажоретни дисциплини.",
-      "source": "Спортен календар"
-    },
-    {
       "id": "vp-16113-7",
       "title": "Бариерата",
       "category": "theatre",
@@ -441,21 +378,21 @@
       "source": "Опознай Пловдив"
     },
     {
-      "id": "spk-7964",
-      "title": "Традиционен регионален пешеходен поход по случай 149 години от Освобождението на Плевен от турско робство",
-      "category": "classical",
+      "id": "vp-16132",
+      "title": "Годишна изложба на ДПХ 2026",
+      "category": "exhibition",
       "ages": [
         "all"
       ],
-      "start": "2026-12-10T07:00:00.000Z",
-      "end": "2026-12-10T10:00:00.000Z",
-      "venue": "от моста на Осман паша, с. Ясен до Параклис-мавзолей „Св. Георги Победоносец\" - Плевен, Пловдив",
-      "address": "от моста на Осман паша, с. Ясен до Параклис-мавзолей „Св. Георги Победоносец&quot; - Плевен",
-      "organizer": "Пешеходен клуб към ТД „Кайлъшка долина&quot;",
-      "url": "https://sportenkalendar.bg/sybitie/tradicionen-regionalen-pesehoden-pohod-po-slucaj-149-godini-ot-osvobozdenieto-na-pleven-ot-tursko-robstvo-7964",
-      "image": "https://sportenkalendar.bg//uploads/events/pexels-saikat-ghosh-914128-6b12d19414d7f851185725.jpg",
-      "description": "Традиционен регионален пешеходен поход по случай 149 години от Освобождението на Плевен от турско робство.",
-      "source": "Спортен календар"
+      "start": "2026-12-09T22:00:00.000Z",
+      "end": "2027-01-13T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Изложбена зала „2019“",
+      "organizer": "Дружество на пловдивските художници",
+      "url": "https://www.visitplovdiv.com/bg/node/16132",
+      "image": "https://www.visitplovdiv.com/sites/default/files/%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0.jpeg",
+      "description": "\r\n\r\nНа 10 декември от 18:00 часа ще бъде открита традиционната Годишна изложба на Дружеството на пловдивските художници (ДПХ) – едно от най-значимите събития в културния календар на града. Експозицията ще представи творчеството на около 100 автори с близо 140 произведения в различни жанрове и техники – живопис, графика, скулптура, рисунки и N-форми.\n\r\nИзложбата предлага многолик поглед към съвременното визуално изкуство в Пловдив и творческите търсения на местната художествена общност.\n\r\nВ рамките на официалното откриване ще бъдат връчени традиционните годишни награди на ДПХ в различни категории, наградата на Кмета на Пловдив, както и специалната материална награда, осигурена от „Маестро Пан“.\n\n\r\n\r\nИзложбата се реализира с подкрепата на Община Пловдив и е част от Културния календар на града за 2026 г.",
+      "source": "Visit Plovdiv"
     },
     {
       "id": "pp-17-202612101800",
@@ -656,20 +593,22 @@
       "source": "Entase"
     },
     {
-      "id": "spk-7",
-      "title": "Национален университетски шампионат по РЪГБИ 7",
-      "category": "sport-other",
+      "id": "entase-6b052d0719fe8cbee8051c3f",
+      "title": "Christmas Magic",
+      "category": "theatre",
       "ages": [
-        "all"
+        "all",
+        "under18"
       ],
       "start": "2026-12-12T09:00:00.000Z",
-      "end": "2026-12-12T12:00:00.000Z",
-      "venue": "ВТУ „Тодор Каблешков“ – ЗСС, гр. София, Пловдив",
-      "address": "ВТУ „Тодор Каблешков“ – ЗСС, гр. София",
-      "url": "https://sportenkalendar.bg/sybitie/nacionalen-universitetski-sampionat-po-r-gbi-7",
-      "image": "https://sportenkalendar.bg//uploads/events/70b5181d-f2c5-413a-8798-a4c6732ca0ed-6b109ddaaa4cd617444807.png",
-      "description": "Национален университетски шампионат по РЪГБИ 7\n\nНа 12 декември 2026 г. (събота) София ще бъде домакин на Националния университетски шампионат по Ръгби 7. Надпреварата се организира от АУС „Академик“ със съдействието на Българската федерация по ръгби, а домакин е ВТУ „Тодор Каблешков“.\n\nОчаква ни динамичен състезателен ден с участие на мъжки и женски университетски отбори, много емоции и оспорвани двубои в битката за шампионските титли!\n\nПрограма:\n\n11:00 ч. – Мачове от груповата фаза (мъже и жени).\n\n14:00 ч. – Финали (мъже и жени).\n\nМясто: ВТУ „Тодор Каблешков“ – ЗСС, гр. София.\n\nЗаповядайте да подкрепим университетския спорт и участниците в битката за титлата!",
-      "source": "Спортен календар"
+      "end": "2026-12-12T09:40:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6b052cd419fe8cbee8051c37",
+      "image": "https://img.entase.com/store/photos/3836/6b052c60ccb322e8ea03ba5a/6b052c60ccb322e8ea03ba5a_0SgK_480x673.jpg?v=1795501152",
+      "description": "С участието на: Hrista Petkova Ivelina Devedzhieva Koledna KolednoTvorchestvo kuklen KoledenSpektakalZaDetsa KUKLENTEATaR kuklenspektkal detskopredstavlenie TeatarZaDetsa Semeen PiesaZaDetsa semeystvo SemeenSpektakal DETSA ZaDetsa PREDSTAVLENIE PredstavlenieZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
       "id": "pp-40-202612121145",
@@ -707,32 +646,14 @@
       "source": "Entase"
     },
     {
-      "id": "entase-6b052d0719fe8cbee8051c3f",
-      "title": "Christmas Magic",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-12T17:00:00.000Z",
-      "end": "2026-12-12T17:40:00.000Z",
-      "venue": "ул. „Екзарх Йосиф“ 16",
-      "address": "ул. „Екзарх Йосиф“ 16",
-      "price": "от 7 €",
-      "url": "https://www.entase.com/@theaterchameleon/productions/6b052cd419fe8cbee8051c37",
-      "image": "https://img.entase.com/store/photos/3836/6b052c60ccb322e8ea03ba5a/6b052c60ccb322e8ea03ba5a_0SgK_480x673.jpg?v=1795501152",
-      "description": "С участието на: Hrista Petkova Ivelina Devedzhieva Koledna KolednoTvorchestvo kuklen KoledenSpektakalZaDetsa KUKLENTEATaR kuklenspektkal detskopredstavlenie TeatarZaDetsa Semeen PiesaZaDetsa semeystvo SemeenSpektakal DETSA ZaDetsa PREDSTAVLENIE PredstavlenieZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "entase-6afe2eb2a0758533e805fc20",
       "title": "Letter-Writing Workshop for Santa",
       "category": "workshop",
       "ages": [
         "all"
       ],
-      "start": "2026-12-12T17:00:00.000Z",
-      "end": "2026-12-12T18:30:00.000Z",
+      "start": "2026-12-12T10:00:00.000Z",
+      "end": "2026-12-12T11:30:00.000Z",
       "venue": "ул. „Екзарх Йосиф“ 16",
       "address": "ул. „Екзарх Йосиф“ 16",
       "price": "от 5 €",
@@ -778,18 +699,20 @@
       "source": "bilet.bg"
     },
     {
-      "id": "spk-8492",
-      "title": "ХК \"Спортист Кремиковци 2018\" София - ХК \"Академик-ПУ\" Пловдив",
+      "id": "spk-5641",
+      "title": "КОЛЕДЕН ТУРНИР ПО ПЛУВАНЕ КОМПЛЕКС \"АКВАЗАРД\"",
       "category": "sport-other",
       "ages": [
         "all"
       ],
-      "start": "2026-12-13T01:00:00.000Z",
-      "end": "2026-12-13T03:00:00.000Z",
-      "venue": "Спортен център \"Челопечене\", Пловдив",
-      "address": "ул. „Ангел Маджаров“ 58, 1853 кв. Челопечене София България, София",
-      "url": "https://sportenkalendar.bg/sybitie/hk-sportist-kremikovci-2018-sofia-hk-akademik-pu-plovdiv-8492",
-      "description": "Среща от пети кръг на \"А\" Републиканска хандбална група Жени през спортно състезателната 2026/2027.",
+      "start": "2026-12-13T07:00:00.000Z",
+      "end": "2026-12-13T10:00:00.000Z",
+      "venue": "Комплекс \"Аквазард\", Пловдив",
+      "address": "ул. &quot;Иван Вазов&quot; 46 Плевен България, Плевен",
+      "organizer": "СПОРТЕН КЛУБ ПО ПЛУВАНЕ-АКВАЗАРД",
+      "url": "https://sportenkalendar.bg/sybitie/koleden-turnir-po-pluvane-kompleks-akvazard-5641",
+      "image": "https://sportenkalendar.bg//uploads/events/306487001-757590995629373-8381231213319806424-n-6723431f4a05b049468960.png",
+      "description": "На 13 декември 2026 г. ще се проведе Коледен турнир по плуване с предварително записване. Събитието е част от Спортния календар на Община Плевен за 2026 г. и ще се състои в плувен комплекс на улица \"Иван Вазов\" 46.",
       "source": "Спортен календар"
     },
     {
@@ -844,6 +767,22 @@
       "image": "https://img.entase.com/store/photos/9921/6af1bd36bb1e9bb8ac0a4db9/6af1bd36bb1e9bb8ac0a4db9_3Htl_480x673.jpg?v=1794227510",
       "description": "С участието на: mumintroli koleda detskopredstavlenie Kukleno KUKLENTEATaR kuklenspektkal TeatarZaDetsa SpektakalZaDetsa SemeenSpektakal PredstavlenieZaDetsa DyadoKoleda veselazimazadetsata\nВъзраст: 3+\nПродължителност: 35 мин.",
       "source": "Entase"
+    },
+    {
+      "id": "spk-/sybitie/the-christmas-run-26-final-t-na-sezona",
+      "title": "The Christmas Run'26 – финалът на сезона!",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-13T09:00:00.000Z",
+      "end": "2026-12-13T12:00:00.000Z",
+      "venue": "град Банкя, Пловдив",
+      "address": "град Банкя",
+      "url": "https://sportenkalendar.bg/sybitie/the-christmas-run-26-final-t-na-sezona",
+      "image": "https://sportenkalendar.bg//uploads/events/901943229-1790435939753751-4507051149874109630-n-6b17b6cebc0ff285354928.jpg",
+      "description": "На 13 декември (неделя) от 11:00 ч. се събираме на Пътеката на здравето в Банкя за последното състезание от Trail Series за 2026 г.! След него ще обявим топ 10 при мъжете и жените в годишния ранкинг.\n\nТрадицията е ясна: бягаме маскирани! Дядо Коледа, Снежанка, джуджета, Рудолф – колкото по-шантаво, толкова по-добре. Най-добрите маскировки получават награди.\n\nДистанции: 5,5 км | 11 км | 15,5 км по горски пътеки и алеи\nСтартови номера: 09:00–10:30 ч. | Старт: 11:00 ч. | Награждаване: 13:30 ч. на Коледния базар в Банкя\n\nТакси:\n\n15 &euro; с регистрация в drace.bg до 12 декември\n13 &euro; за студенти, учащи, пенсионери и медицински лица\n20 &euro; на място (13 декември)",
+      "source": "Спортен календар"
     },
     {
       "id": "pp-409-202612131145",
@@ -957,6 +896,22 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "от Стефан Цанев",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "spk-7409",
+      "title": "Национален университетски шампионат по футзал",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-15T03:30:00.000Z",
+      "end": "2026-12-16T06:00:00.000Z",
+      "venue": "Спортен комплекс Бонсист, Пловдив",
+      "address": "ул. &quot;8-ми декември&quot; 2, Студентски град София България, София",
+      "url": "https://sportenkalendar.bg/sybitie/nacionalen-universitetski-sampionat-po-futzal-7409",
+      "image": "https://sportenkalendar.bg//uploads/events/programa-zheni-2-1-6b00018ae9888698656840.png",
+      "description": "Студентски футболни емоции в София!\n\nНа 15 и 16 декември 2026 г. зала „Бонсист“ ще бъде домакин на Националния университетски шампионат по футзал за жени – есен 2026!\n\nЗа отличията ще се борят пет университетски отбора – НСА „Васил Левски“, УНСС, Пловдивският университет, Русенският университет и Софийският университет.\n\nТурнирът ще се проведе по системата „всеки срещу всеки“, а шампионът ще бъде определен след десет оспорвани двубоя.\n\nНачало на срещите: 17:30 ч.\n\nОчакват ни два дни динамичен футзал, красиви голове и силни студентски емоции!",
+      "source": "Спортен календар"
     },
     {
       "id": "vp-16113-16",
@@ -1540,6 +1495,22 @@
       "source": "Опера Пловдив"
     },
     {
+      "id": "vp-16130",
+      "title": "Солов клавирен концерт на Николай Кузнецов",
+      "category": "concert",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-08T18:00:00.000Z",
+      "end": "2027-01-08T21:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Балканик Интернешънъл ЕООД",
+      "url": "https://www.visitplovdiv.com/bg/node/16130",
+      "image": "https://www.visitplovdiv.com/sites/default/files/%D0%BF%D0%BB%D0%B0%D0%BA%D0%B0%D1%82_2.jpeg",
+      "description": "\r\n\r\nСветовноизвестният пианист Николай Кузнецов, носител на Grand Prix от престижния конкурс Monte Carlo Piano Masters, ще представи два тържествени концерта в България в началото на следващата година.\n\r\nОтличието Grand Prix му бе връчено лично от принц Албер II на сцената на Опера „Гарние“ в Монте Карло. Пианистът получи и наградата „Принц Рение III“, а по покана на Филхармонията на Монте Карло изнесе специален рецитал в памет на покойния принц.\n\r\nБиографията на Кузнецов включва редица международни отличия, сред които първа награда от конкурса „Рикардо Винес“ в Испания, отличието Wandering Music Stars в Тел Авив и стипендия на PricewaterhouseCoopers. Изпълненията му се отличават с виртуозност, драматизъм и богат музикален изказ.\n\r\nЗа българската публика пианистът е подготвил програма в две части. Първата ще бъде посветена на монументалния цикъл „Картини от една изложба“ от Модест Мусорг",
+      "source": "Visit Plovdiv"
+    },
+    {
       "id": "opera-558-20271911",
       "title": "Лешникотрошачката - съкратена версия за деца",
       "category": "kids",
@@ -1657,6 +1628,22 @@
       "source": "Fever"
     },
     {
+      "id": "opera-560-202712019",
+      "title": "¡VIVA LA САРСУЕЛА!",
+      "category": "classical",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-20T17:00:00.000Z",
+      "end": "2027-01-20T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=560",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/ee348f1039f9f1a2c55a2c1e9943ba57800d6203fe0b01dea7a3b9eeefd77ee9.png&w=1500",
+      "description": "Концерт",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "opera-511-202712219",
       "title": "Вълшебната флейта",
       "category": "opera",
@@ -1716,7 +1703,7 @@
       "end": "2027-02-04T20:00:00.000Z",
       "venue": "Bee Bop Café",
       "address": "ул. „Гладстон“ №1, Пловдив, България., Пловдив",
-      "price": "10 EUR",
+      "price": "12 EUR",
       "organizer": "ЕКИПАЖ ООД",
       "url": "https://bilet.bg/bg/events/hubris-live-in-plovdiv-9213",
       "image": "https://panel.bilet.bg/media/events/6e9c3d596db4d80292380ee293aba7bb.png",
