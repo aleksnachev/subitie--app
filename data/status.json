@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:48:43.529Z",
+  "generatedAt": "2026-12-10T19:26:30.212Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -13,18 +13,18 @@
     },
     "20-visitplovdiv": {
       "status": "ok",
-      "events": 131
+      "events": 139
     },
     "21-eventim": {
       "status": "изключен"
     },
     "22-opoznaiplovdiv": {
       "status": "ok",
-      "events": 28
+      "events": 27
     },
     "23-operaplovdiv": {
       "status": "ok",
-      "events": 14
+      "events": 13
     },
     "24-pptheatre": {
       "status": "ok",
@@ -36,7 +36,7 @@
     },
     "26-songkick": {
       "status": "ok",
-      "events": 6
+      "events": 7
     },
     "27-ticketstation": {
       "status": "ok",
@@ -44,15 +44,15 @@
     },
     "28-fever": {
       "status": "ok",
-      "events": 6
+      "events": 7
     },
     "29-entase": {
       "status": "ok",
-      "events": 22
+      "events": 21
     },
     "30-racecalendar": {
       "status": "ok",
-      "events": 3
+      "events": 4
     },
     "31-kalendarbyagane": {
       "status": "ok",
@@ -60,7 +60,7 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 9
+      "events": 8
     },
     "33-kolodrum": {
       "status": "ok",
@@ -68,11 +68,14 @@
     },
     "34-veloezdach": {
       "status": "ok",
-      "events": 0
+      "events": 2
     },
     "35-endurance": {
-      "status": "ok",
-      "events": 5
+      "status": "грешка",
+      "error": "fetch failed",
+      "warnings": [
+        "✗  35-endurance.mjs: fetch failed"
+      ]
     },
     "36-interactive-tennis": {
       "status": "грешка",
