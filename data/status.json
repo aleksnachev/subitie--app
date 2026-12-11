@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:26:30.212Z",
+  "generatedAt": "2026-12-11T20:39:52.178Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -20,11 +20,11 @@
     },
     "22-opoznaiplovdiv": {
       "status": "ok",
-      "events": 27
+      "events": 26
     },
     "23-operaplovdiv": {
       "status": "ok",
-      "events": 13
+      "events": 12
     },
     "24-pptheatre": {
       "status": "ok",
@@ -44,11 +44,11 @@
     },
     "28-fever": {
       "status": "ok",
-      "events": 7
+      "events": 6
     },
     "29-entase": {
       "status": "ok",
-      "events": 21
+      "events": 20
     },
     "30-racecalendar": {
       "status": "ok",
@@ -60,22 +60,19 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 8
+      "events": 9
     },
     "33-kolodrum": {
       "status": "ok",
-      "events": 5
+      "events": 4
     },
     "34-veloezdach": {
       "status": "ok",
       "events": 2
     },
     "35-endurance": {
-      "status": "грешка",
-      "error": "fetch failed",
-      "warnings": [
-        "✗  35-endurance.mjs: fetch failed"
-      ]
+      "status": "ok",
+      "events": 5
     },
     "36-interactive-tennis": {
       "status": "грешка",
