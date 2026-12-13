@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T19:27:43.113Z",
+  "generatedAt": "2026-12-13T18:58:42.978Z",
   "demo": false,
-  "count": 150,
+  "count": 138,
   "events": [
     {
       "id": "vp-16109",
@@ -188,21 +188,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "op-19553",
-      "title": "Събития на АМТИИ \"Проф. Асен Диамандиев\"",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-09T22:00:00.000Z",
-      "end": "2026-12-13T21:59:00.000Z",
-      "allDay": true,
-      "venue": "ул. „Тодор Самодумов“ 2",
-      "url": "https://opoznaiplovdiv.bg/listing/sabitiya-na-amtii-prof-asen-diamandiev-plovdiv-vhod-svoboden-4/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/listing-uploads/logo/2026/12/07.12-768x1086.jpg",
-      "source": "Опознай Пловдив"
-    },
-    {
       "id": "vp-16113-13",
       "title": "Капан за самотен мъж",
       "category": "theatre",
@@ -235,38 +220,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "op-19414",
-      "title": "Коледен базар „Душата на Коледа“ в Капана",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-10T22:00:00.000Z",
-      "end": "2026-12-13T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Капана",
-      "url": "https://opoznaiplovdiv.bg/listing/koleden-bazar-dushata-na-koleda-v-kapana-4-12-27-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-bazar-„dushata-na-koleda-v-kapana-4.12-27.12.2026-768x432.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
-      "id": "spk-5645",
-      "title": "ДЕТСКИ ФУТБОЛЕН ТУРНИР ЗА КУПА „ОСВОБОЖДЕНИЕТО НА ПЛЕВЕН“",
-      "category": "football",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-11T07:00:00.000Z",
-      "end": "2026-12-12T03:00:00.000Z",
-      "venue": "Спортна зала УСШ, Пловдив",
-      "address": "жк.&quot;Сторгозия&quot;,5802 Плевен България, Плевен",
-      "organizer": "Община Плевен",
-      "url": "https://sportenkalendar.bg/sybitie/detski-futbolen-turnir-za-kupa-osvobozdenieto-na-pleven-5645",
-      "image": "https://sportenkalendar.bg//uploads/events/zala-696x522-672355bfb3fae634986429.jpg",
-      "description": "Детски футболен турнир за деца родени след 01.01.2015 г. за купа „Освобождението на Плевен” ще се проведе на 11-ти и 12-ти декември в Ученическа спортна школа в град Плевен. Турнирът е част от Спортния календар на Община Плевен за 2026 г.",
-      "source": "Спортен календар"
-    },
-    {
       "id": "vp-16112-5",
       "title": "Царицата на чардаша",
       "category": "opera",
@@ -283,204 +236,21 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "spk-8611",
-      "title": "Локомотив Пловдив – Миньор 2015 | НБЛ / баскетбол",
-      "category": "basketball",
+      "id": "spk-8592",
+      "title": "КОЛЕДЕН ТУРНИР ПО КАРАТЕ КИОКИШИН",
+      "category": "martial",
       "ages": [
         "all"
-      ],
-      "start": "2026-12-12T04:00:00.000Z",
-      "end": "2026-12-12T06:00:00.000Z",
-      "venue": "Спортна зала \"Сила\", Пловдив",
-      "address": "улица &quot;Тракия&quot; № 50 Пловдив България, Пловдив",
-      "organizer": "БК Локомотив Пловдив",
-      "url": "https://sportenkalendar.bg/sybitie/lokomotiv-plovdiv-min-or-2015-nbl-basketbol-8611",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-8610",
-      "title": "GRAND PRIX Пловдив 2026",
-      "category": "dance",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-12T08:00:00.000Z",
-      "end": "2026-12-12T11:00:00.000Z",
-      "venue": "хотел SPS, Пловдив",
-      "address": "кв.Тракия, бул. &quot;Освобождение&quot;3 Пловдив България, Пловдив",
-      "url": "https://sportenkalendar.bg/sybitie/grand-prix-plovdiv-2026-8610",
-      "description": "Международен турнир по спортни танци организатор СК Фен -2011 Пловдив с подкрепата на Община Пловдив",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "bilet-8485",
-      "title": "Tool Tribute band H at Download",
-      "category": "concert",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-12T19:00:00.000Z",
-      "end": "2026-12-12T22:00:00.000Z",
-      "venue": "Rock Bar Download",
-      "address": "ул. \"Лейди Странгфорд\" 5, 4000 Пловдив, 4000 Пловдив, Пловдив",
-      "organizer": "Радула 24 ЕООД",
-      "url": "https://bilet.bg/bg/events/tool-tribute-band-h-at-download-8485",
-      "image": "https://panel.bilet.bg/media/events/ed0c839f176b92079a37823d95b35a7b.png",
-      "description": "Tool Tribute Band H са: Иван Андреев - Барабани Радослав Гергов - Вокал Димитър Атанасов - Китара Бонимир Пенчев - Бас Благодарим на Вселената, че има толкова много хора в България, които слушат нашата любима банда за всички времена!!! Врати: 20:00 часа Старт 21:00 часа Лица под 16 годишна възраст могат да бъдат допускани с само декларация от родител, която може да бъде свалена от сайта на BIlet.bg .",
-      "source": "bilet.bg"
-    },
-    {
-      "id": "bilet-9356",
-      "title": "GRAND THEFT AUTO Vice City Y2K Dopamine × Dragos",
-      "category": "party",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-12T20:30:00.000Z",
-      "end": "2026-12-13T02:30:00.000Z",
-      "venue": "Plovdiv Event Center",
-      "address": "Източни казарми, бул. \"Санкт Петербург\" 131, 4017 Пловдив, Пловдив",
-      "price": "21.99 EUR",
-      "organizer": "Ауто-Граф Детайлинг България ООД",
-      "url": "https://bilet.bg/bg/events/grand-theft-auto-vice-city-y2k-dopamine-dragos-9356",
-      "image": "https://panel.bilet.bg/media/events/503009a11b55552be153d601caf2b435.png",
-      "description": "GRAND THEFT AUTO PARTY | PLOVDIV На 12 декември пренасяме атмосферата на Grand Theft Auto в Plovdiv Event Center — с неонови цветове, Y2K визия и музиката на 2000-те. 🌴💿 Зад пулта застават DOPAMINE и DRAGOS с хип-хоп, R&B и поп хитове, които разпознаваш още от първите секунди. Очаквай тежки бийтове, любими припеви и много поводи да останеш на дансинга. Събери компанията и влез в настроение. Широки дънки, малки очила, розови акценти и сребърни аксесоари — Y2K визията е добре дошла, но не е задължителна. 🕶️ 📅 12 декември 2026 г. 📍 Plovdiv Event Center 🕙 Вратите отварят в 22:00 ч. 🎧 DOPAMINE &times; DRAGOS Следи @fat_gang034 в Instagram за новини и изненади около събитието. Твоята компания. Любимите ти парчета. Една нощ в света на GTA.",
-      "source": "bilet.bg"
-    },
-    {
-      "id": "op-19412",
-      "title": "Светлина и надежда",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-12T22:00:00.000Z",
-      "end": "2026-12-13T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Стария град",
-      "address": "Стария град",
-      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
-      "id": "pp-409-202612131030",
-      "title": "Дядо Коледа, къде си?",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-13T08:30:00.000Z",
-      "end": "2026-12-13T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/409-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D1%8A%D0%B4%D0%B5-%D1%81%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_409/small_grid-dqdo-koleda.jpg?f=76582",
-      "description": "Подходящо за 3+ г.\nЗабавна коледна приказка, в която джуджетата имат „малък“ проблем.",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "entase-6afd7ed7cf7d12bb7f00646b",
-      "title": "Santa Claus, Where Are You?",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-13T08:30:00.000Z",
-      "end": "2026-12-13T09:05:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 7 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/673c9c20032186f606081c4b",
-      "image": "https://img.entase.com/store/photos/9544/673c9c1423d2e2273e0c25f7/673c9c1423d2e2273e0c25f7_m69R_371x519.jpg?v=1732025364",
-      "description": "С участието на: KuklenSpektakal ZaDetsata DetskiSpektakal KUKLENTEATaR SpektakalZaDetsa Evelina Kyosovska Veselin BoydevStsenograf Virzhiniya Petkova Neli Lazarova Stayko Staykov Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 35 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "entase-6af1d123eb1e2fe1530bd91a",
-      "title": "What Is Christmas?",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
       ],
       "start": "2026-12-13T09:00:00.000Z",
-      "end": "2026-12-13T09:35:00.000Z",
-      "venue": "ул. „Екзарх Йосиф“ 16",
-      "address": "ул. „Екзарх Йосиф“ 16",
-      "price": "от 7 €",
-      "url": "https://www.entase.com/@theaterchameleon/productions/6af1c0465172762b200b2223",
-      "image": "https://img.entase.com/store/photos/9921/6af1bd36bb1e9bb8ac0a4db9/6af1bd36bb1e9bb8ac0a4db9_3Htl_480x673.jpg?v=1794227510",
-      "description": "С участието на: mumintroli koleda detskopredstavlenie Kukleno KUKLENTEATaR kuklenspektkal TeatarZaDetsa SpektakalZaDetsa SemeenSpektakal PredstavlenieZaDetsa DyadoKoleda veselazimazadetsata\nВъзраст: 3+\nПродължителност: 35 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "pp-409-202612131145",
-      "title": "Дядо Коледа, къде си?",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-13T09:45:00.000Z",
-      "end": "2026-12-13T12:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/409-%D0%B4%D1%8F%D0%B4%D0%BE-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0-%D0%BA%D1%8A%D0%B4%D0%B5-%D1%81%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_409/small_grid-dqdo-koleda.jpg?f=76582",
-      "description": "Подходящо за 3+ г.\nЗабавна коледна приказка, в която джуджетата имат „малък“ проблем.",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "entase-6afd7ed889a02a8d0509a087",
-      "title": "Santa Claus, Where Are You?",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-13T09:45:00.000Z",
-      "end": "2026-12-13T10:20:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 7 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/673c9c20032186f606081c4b",
-      "image": "https://img.entase.com/store/photos/9544/673c9c1423d2e2273e0c25f7/673c9c1423d2e2273e0c25f7_m69R_371x519.jpg?v=1732025364",
-      "description": "С участието на: KuklenSpektakal ZaDetsata DetskiSpektakal KUKLENTEATaR SpektakalZaDetsa Evelina Kyosovska Veselin BoydevStsenograf Virzhiniya Petkova Neli Lazarova Stayko Staykov Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 35 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "entase-6afe2eb2a0758533e805fc20",
-      "title": "Letter-Writing Workshop for Santa",
-      "category": "workshop",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-13T10:00:00.000Z",
-      "end": "2026-12-13T11:30:00.000Z",
-      "venue": "ул. „Екзарх Йосиф“ 16",
-      "address": "ул. „Екзарх Йосиф“ 16",
-      "price": "от 5 €",
-      "url": "https://www.entase.com/@theaterchameleon/productions/6afe2e1ccb1b5e1fbe0b8ca7",
-      "image": "https://img.entase.com/store/photos/3712/6afe2cafd39f9eb4600f6c01/6afe2cafd39f9eb4600f6c01_1WPK_480x673.jpg?v=1795042479",
-      "description": "С участието на: koleda Koledno DetskaTvorcheskaRabotilnitsa ZaDetsa veselazimazadetsata ZaDetsata KolednoTvorchestvo\nПродължителност: 90 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "op-19418",
-      "title": "Дядо Коледа се среща с децата на площад „Централен“",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-13T14:00:00.000Z",
-      "end": "2026-12-13T17:00:00.000Z",
-      "venue": "Център",
-      "url": "https://opoznaiplovdiv.bg/listing/dyado-koleda-se-srestha-s-deczata-na-plosthad-czentralen-13-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/dyado-koleda-se-srestha-s-deczata-na-plosthad-„czentralen-13.12.2026-768x576.jpg",
-      "source": "Опознай Пловдив"
+      "end": "2026-12-13T12:00:00.000Z",
+      "venue": "Спортна зала \"Иван Вазов\", Пловдив",
+      "address": "Общинска спортна зала, ул. &quot;Генерал Гурко&quot; 102 Стара Загора България, Стара Загора",
+      "organizer": "СККК &quot;АСКЕН&quot;, БККФ, Община Стара Загора",
+      "url": "https://sportenkalendar.bg/sybitie/koleden-turnir-po-karate-kiokisin-8592",
+      "image": "https://sportenkalendar.bg//uploads/events/asken-6b1abc9016132963782833.jpg",
+      "description": "Ежегоден Коледен турнир по карате киокушин ще се проведе в Стара Загора на 13 декември /неделя/. Състезанието е за деца до 8 и до 10 години и ще се проведе в спортна зала \"Иван Вазов\". Тазгодишното издание на формата очаква да събере около 150 състезатели. Всички желаещи да се насладят на уменията на малките каратисти са добре дошли.",
+      "source": "Спортен календар"
     },
     {
       "id": "vp-16096",
@@ -547,6 +317,22 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "spk-/sybitie/sportist-na-blagoevgrad",
+      "title": "Спортист на Благоевград",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-15T04:30:00.000Z",
+      "end": "2026-12-15T06:00:00.000Z",
+      "venue": "Зала \"Пейо Яворов\", Пловдив",
+      "address": "център, Американски университет Благоевград България, Благоевград",
+      "url": "https://sportenkalendar.bg/sybitie/sportist-na-blagoevgrad",
+      "image": "https://sportenkalendar.bg//uploads/events/ab883be0eacd8ae83dcbb4268761f379-6b1addb2cb9c2178665334.webp",
+      "description": "„Спортист на годината“ 2026 г. на община Благоевград,\n\nНа церемонията ще бъдат отличени състезатели, треньори и отбори за постиженията им през годината.\nОбщо 76 номинации подадоха спортните клубове в десетте категории за едно от най-очакваните спортни събития в Благоевград през 2026 г. Номинациите бяха определени от 27 президенти на спортни клубове и трима спортни журналисти.\nОтличията ще бъдат връчени в категориите: „Десетте най-добри спортисти на Благоевград – мъже и жени“, „Десетте най-добри спортисти – юноши и девойки до 18 години“, „Спортисти в неравностойно положение“, „Феърплей“, „Заслужили спортни деятели и посланици на спорта в Благоевград по света“, „Деца до 14 години – шампиони на България“, „Треньор на годината“, „Отбор на годината“, „Спортист на годината – Любим спортист на Благоевград“ и „Спорт с кауза“.",
+      "source": "Спортен календар"
+    },
+    {
       "id": "vp-16113-16",
       "title": "Укротяване на опърничавата",
       "category": "theatre",
@@ -577,6 +363,22 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "автор и режисьор Камен Донев",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "op-19412",
+      "title": "Светлина и надежда",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-15T22:00:00.000Z",
+      "end": "2026-12-16T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Стария град",
+      "address": "Стария град",
+      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
+      "source": "Опознай Пловдив"
     },
     {
       "id": "spk-/sybitie/sportist-na-plovdiv-za-2026-godina",
@@ -639,6 +441,21 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "по мотиви от творбата на Захари Стоянов",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "op-19414",
+      "title": "Коледен базар „Душата на Коледа“ в Капана",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-16T22:00:00.000Z",
+      "end": "2026-12-27T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Капана",
+      "url": "https://opoznaiplovdiv.bg/listing/koleden-bazar-dushata-na-koleda-v-kapana-4-12-27-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-bazar-„dushata-na-koleda-v-kapana-4.12-27.12.2026-768x432.webp",
+      "source": "Опознай Пловдив"
     },
     {
       "id": "pp-510-202612171800",
@@ -773,23 +590,6 @@
       "image": "https://panel.bilet.bg/media/events/3c4a8cee1c3471a123ca0b25aff3a71d.png",
       "description": "NO MORE MANY MORE е българска алтернативна рок група, създадена през 2013 г. Стилът на бандата съчетава алтернативен рок, хип-хоп и съвременно звучене, а характерните вокали преминават от мелодично пеене и речитатив до мощни, агресивни партии. Текстовете на български език са пряко отражение на реалния живот, личните избори и света около нас. След повече от десетилетие на сцена NO MORE MANY MORE продължава да развива собствен разпознаваем звук, без да се ограничава в рамките на един жанр. NO MORE MANY MORE са: Методи Кръстев - вокал, китара Радослав Гергов - вокал Камен Александров - китара Гриша Георгиев - бас Владимир Иванов - барабани За да осигурите своето място ви препоръчваме предварителна покупка на билети тъй като местата са ограничени ! Деца под 18 годишна възраст ще се допускат само с декларации!",
       "source": "bilet.bg"
-    },
-    {
-      "id": "spk-8591",
-      "title": "ДЕТСКИ КОЛЕДЕН ПРАЗНИК ПО БАДМИНТОН",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T08:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "venue": "Спортна зала \"Берое\", Пловдив",
-      "address": "Градска спортна зала , ул.&quot;Цар Иван Шишман&quot; № 60 Стара Загора България, Стара Загора",
-      "organizer": "СК &quot;Бадминтон Стара Загора&quot;, Община Стара Загора",
-      "url": "https://sportenkalendar.bg/sybitie/detski-koleden-praznik-po-badminton-8591",
-      "image": "https://sportenkalendar.bg//uploads/events/img-0046-6b11732619d70516127295.jpg",
-      "description": "На 19 декември /събота/ ще се проведе ежегоден Коледен детски празник по бадминтон. На него умения ще покажат близо 60 малки състезатели на възраст от 5 до 12 години. Състезателната част ще премине под формата на забавни игри, които целят да приобщят децата към спорта.",
-      "source": "Спортен календар"
     },
     {
       "id": "pp-510-202612191030",
