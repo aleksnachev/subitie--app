@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T20:38:17.929Z",
+  "generatedAt": "2026-12-16T00:11:43.249Z",
   "demo": false,
-  "count": 156,
+  "count": 160,
   "events": [
     {
       "id": "vp-16109",
@@ -72,38 +72,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16122",
       "image": "https://www.visitplovdiv.com/sites/default/files/%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D0%B8%D0%BD%D0%B0%20%D0%B8%20%D0%BD%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0%20%D0%B2%20%D1%81%D1%82%D0%B0%D1%80%D0%B8%D1%8F%20%D0%B3%D1%80%D0%B0%D0%B4%202026%20(2).png",
       "description": "\r\n\r\nЗа първи път културните институции в Стария град представят съвместно празничните си инициативи, за да поканят жителите и гостите на града на едно споделено културно преживяване в сърцето на Трихълмието.\n\r\nИзложби, концерти, литературни премиери, творчески работилници и специални събития за малки и големи ще превърнат Трихълмието в обща празнична сцена. Защото празникът е по-красив, когато го създаваме и преживяваме заедно!\n\n\r\n\r\nПразнична програма:\n\r\n2 декември (сряда)\n\r\n17:30 ч. | Церемония по запалване на светлините на празничното дърво и начало на „Светлина и надежда в Стария град“\n\r\n18:00 ч. | „Вкусовете на Трихълмието“ с Мария Жекова и дигитална изложба „Щрихи от духа на Пловдив“\n\n\r\n\r\n4 декември (петък)\n\r\n18:00 ч. | Откриване на изложбата „Дядо Коледа и приятели“\n\n\r\n\r\n5 декември (събота)\n\r\n11:00 ч. | Представяне на двуезичната монография за Борис Димовски от Красимир Илиев\n\r\n16:",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-9",
-      "title": "Без кръв",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/bez-kruv",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "по Алесандро Барико, авторска адаптация на Александър Секулов",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-10",
-      "title": "Нирвана",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-08T17:00:00.000Z",
-      "end": "2026-12-08T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/nirvana",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Константин Илиев",
       "source": "Visit Plovdiv"
     },
     {
@@ -220,22 +188,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "spk-2026",
-      "title": "Спортист на годината на Разград 2026",
-      "category": "classical",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-14T03:30:00.000Z",
-      "end": "2026-12-14T05:00:00.000Z",
-      "venue": "площад \"Независимост\", Пловдив",
-      "address": "център Разград България, Разград",
-      "url": "https://sportenkalendar.bg/sybitie/sportist-na-godinata-na-razgrad-2026",
-      "image": "https://sportenkalendar.bg//uploads/events/sport-1-6b1ae162ea34c122724357.jpg",
-      "description": "Церемонията по награждаването за всички категории ще се проведе на 14 декември от 17,30 ч. на празничната сцена до Градската коледна елха.\n\n21-годишният колоездач от СКК“Спринт“-Разград Павел Николов е победител в класацията „Спортист на годината 2026“.\n\nТова стана ясно след заседанието днес на назначена със Заповед на Кмета Добрин Добрев шестчленна комисия, председателствана от заместник-кмета Елка Неделчева.\n\nКласацията се извършва в четири категории, като се прилагат предварително обявени Правила за определяне на носителите на отличията „Спортист на годината“ 2026“. Номинациите се правят от спортните клубове в общината.",
-      "source": "Спортен календар"
-    },
-    {
       "id": "op-19626",
       "title": "Събития на АМТИИ \"Проф. Асен Диамандиев\"",
       "category": "other",
@@ -282,35 +234,19 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "spk-7409",
-      "title": "Национален университетски шампионат по футзал",
+      "id": "spk-8115",
+      "title": "ШОРТТРЕК – Европейска купа юноши „София оупън”",
       "category": "sport-other",
       "ages": [
         "all"
       ],
-      "start": "2026-12-15T03:30:00.000Z",
-      "end": "2026-12-16T06:00:00.000Z",
-      "venue": "Спортен комплекс Бонсист, Пловдив",
-      "address": "ул. &quot;8-ми декември&quot; 2, Студентски град София България, София",
-      "url": "https://sportenkalendar.bg/sybitie/nacionalen-universitetski-sampionat-po-futzal-7409",
-      "image": "https://sportenkalendar.bg//uploads/events/programa-zheni-2-1-6b00018ae9888698656840.png",
-      "description": "Студентски футболни емоции в София!\n\nНа 15 и 16 декември 2026 г. зала „Бонсист“ ще бъде домакин на Националния университетски шампионат по футзал за жени – есен 2026!\n\nЗа отличията ще се борят пет университетски отбора – НСА „Васил Левски“, УНСС, Пловдивският университет, Русенският университет и Софийският университет.\n\nТурнирът ще се проведе по системата „всеки срещу всеки“, а шампионът ще бъде определен след десет оспорвани двубоя.\n\nНачало на срещите: 17:30 ч.\n\nОчакват ни два дни динамичен футзал, красиви голове и силни студентски емоции!",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-/sybitie/sportist-na-blagoevgrad",
-      "title": "Спортист на Благоевград",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-15T04:30:00.000Z",
-      "end": "2026-12-15T06:00:00.000Z",
-      "venue": "Зала \"Пейо Яворов\", Пловдив",
-      "address": "център, Американски университет Благоевград България, Благоевград",
-      "url": "https://sportenkalendar.bg/sybitie/sportist-na-blagoevgrad",
-      "image": "https://sportenkalendar.bg//uploads/events/ab883be0eacd8ae83dcbb4268761f379-6b1addb2cb9c2178665334.webp",
-      "description": "„Спортист на годината“ 2026 г. на община Благоевград,\n\nНа церемонията ще бъдат отличени състезатели, треньори и отбори за постиженията им през годината.\nОбщо 76 номинации подадоха спортните клубове в десетте категории за едно от най-очакваните спортни събития в Благоевград през 2026 г. Номинациите бяха определени от 27 президенти на спортни клубове и трима спортни журналисти.\nОтличията ще бъдат връчени в категориите: „Десетте най-добри спортисти на Благоевград – мъже и жени“, „Десетте най-добри спортисти – юноши и девойки до 18 години“, „Спортисти в неравностойно положение“, „Феърплей“, „Заслужили спортни деятели и посланици на спорта в Благоевград по света“, „Деца до 14 години – шампиони на България“, „Треньор на годината“, „Отбор на годината“, „Спортист на годината – Любим спортист на Благоевград“ и „Спорт с кауза“.",
+      "start": "2026-12-15T07:00:00.000Z",
+      "end": "2026-12-16T04:00:00.000Z",
+      "venue": "Зимен дворец на спорта, Пловдив",
+      "address": "кв.Студентски град, ул. &quot;Акад. Борис Стефанов&quot; София България, София",
+      "url": "https://sportenkalendar.bg/sybitie/sorttrek-evropejska-kupa-unosi-sofia-oup-n-8115",
+      "image": "https://sportenkalendar.bg//uploads/events/katrin-manoilova-676e780ba7466612150058-69c5559da2dc0245387363.jpg",
+      "description": "Шорттрек – Европейска купа юноши „София оупън”",
       "source": "Спортен календар"
     },
     {
@@ -346,20 +282,20 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "op-19412",
-      "title": "Светлина и надежда",
-      "category": "other",
+      "id": "kolodrum-maritsa-plovdiv-sreshtu-vandovr-nansi-cev-kupa",
+      "title": "Марица (Пловдив) посреща Вандьовр Нанси в турнира за Купата на ЦЕВ",
+      "category": "sport-other",
       "ages": [
         "all"
       ],
       "start": "2026-12-15T22:00:00.000Z",
       "end": "2026-12-16T21:59:00.000Z",
       "allDay": true,
-      "venue": "Стария град",
-      "address": "Стария град",
-      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
-      "source": "Опознай Пловдив"
+      "venue": "Зала „Колодрум“",
+      "address": "ул. „Асеновградско шосе“ 8, Пловдив",
+      "url": "https://kolodrumplovdiv.com/bg/sybitia/maritsa-plovdiv-sreshtu-vandovr-nansi-cev-kupa",
+      "image": "https://kolodrumplovdiv.com/uploads/6b21374f37ef5_972e408a-bd9a-4f3a-a2b7-1741aae04867.png",
+      "source": "Колодрум Пловдив"
     },
     {
       "id": "spk-/sybitie/sportist-na-plovdiv-za-2026-godina",
@@ -436,6 +372,22 @@
       "venue": "Капана",
       "url": "https://opoznaiplovdiv.bg/listing/koleden-bazar-dushata-na-koleda-v-kapana-4-12-27-12-2026/",
       "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-bazar-„dushata-na-koleda-v-kapana-4.12-27.12.2026-768x432.webp",
+      "source": "Опознай Пловдив"
+    },
+    {
+      "id": "op-19412",
+      "title": "Светлина и надежда",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-16T22:00:00.000Z",
+      "end": "2026-12-17T21:59:00.000Z",
+      "allDay": true,
+      "venue": "Стария град",
+      "address": "Стария град",
+      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
       "source": "Опознай Пловдив"
     },
     {
@@ -553,6 +505,23 @@
       "image": "https://panel.bilet.bg/media/events/3c4a8cee1c3471a123ca0b25aff3a71d.png",
       "description": "NO MORE MANY MORE е българска алтернативна рок група, създадена през 2013 г. Стилът на бандата съчетава алтернативен рок, хип-хоп и съвременно звучене, а характерните вокали преминават от мелодично пеене и речитатив до мощни, агресивни партии. Текстовете на български език са пряко отражение на реалния живот, личните избори и света около нас. След повече от десетилетие на сцена NO MORE MANY MORE продължава да развива собствен разпознаваем звук, без да се ограничава в рамките на един жанр. NO MORE MANY MORE са: Методи Кръстев - вокал, китара Радослав Гергов - вокал Камен Александров - китара Гриша Георгиев - бас Владимир Иванов - барабани За да осигурите своето място ви препоръчваме предварителна покупка на билети тъй като местата са ограничени ! Деца под 18 годишна възраст ще се допускат само с декларации!",
       "source": "bilet.bg"
+    },
+    {
+      "id": "spk-8591",
+      "title": "ДЕТСКИ КОЛЕДЕН ПРАЗНИК ПО БАДМИНТОН",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-19T08:00:00.000Z",
+      "end": "2026-12-19T10:00:00.000Z",
+      "venue": "Спортна зала \"Берое\", Пловдив",
+      "address": "Градска спортна зала , ул.&quot;Цар Иван Шишман&quot; № 60 Стара Загора България, Стара Загора",
+      "organizer": "СК &quot;Бадминтон Стара Загора&quot;, Община Стара Загора",
+      "url": "https://sportenkalendar.bg/sybitie/detski-koleden-praznik-po-badminton-8591",
+      "image": "https://sportenkalendar.bg//uploads/events/img-0046-6b11732619d70516127295.jpg",
+      "description": "На 19 декември /събота/ ще се проведе ежегоден Коледен детски празник по бадминтон. На него умения ще покажат близо 60 малки състезатели на възраст от 5 до 12 години. Състезателната част ще премине под формата на забавни игри, които целят да приобщят децата към спорта.",
+      "source": "Спортен календар"
     },
     {
       "id": "pp-510-202612191030",
@@ -1248,23 +1217,6 @@
       "source": "Куклен театър Пловдив"
     },
     {
-      "id": "entase-6b1fa94b139e2f8dfe0e5822",
-      "title": "The Queen of Spades",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-01-14T17:00:00.000Z",
-      "end": "2027-01-14T18:10:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 10 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a516ae3daea58e740f9cef",
-      "image": "https://img.entase.com/store/photos/4271/65a51694fe118ed58306e979/65a51694fe118ed58306e979_RL5p_371x519.jpg?v=1705318036",
-      "description": "С участието на: shtastie lyubov vlast IGRA zhelaniyata strast SpektakalZaVazrastni KuklenSpektakal Nagradi Pushkin Ina Bozhidarova Veselka Kuncheva Marieta Golomehova Hristo Namliev Stefan Vitanov Plamen Dimov Poli Hristova Mariya Pavlova Elin Stoyanova ZHivko Dzhuranov Velizar Evtimov Nataliya Vasileva Evdokiya Encheva Andrey Ivanov Eva Danailova/  Aleksandar Karamanov Viliana Dimitrova\nВъзраст: 14+\nПродължителност: 70 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "vp-16138-3",
       "title": "Евита",
       "category": "opera",
@@ -1332,6 +1284,24 @@
       "source": "Куклен театър Пловдив"
     },
     {
+      "id": "entase-6b1fad78dad584b0d0011503",
+      "title": "Grandpa’s Mitten",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-16T08:30:00.000Z",
+      "end": "2027-01-16T09:10:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
+      "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "pp-42-20271161145",
       "title": "Дядовата ръкавичка",
       "category": "puppet",
@@ -1347,6 +1317,24 @@
       "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_42/small_Untitled%20design(9).jpg?f=80338",
       "description": "Подходящо за 3+ г.\nЛюбимите актьори разказват любимата приказка за животните, които намират дом в една... ръкавичка!",
       "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "entase-6b1fad794bdef7221905e11f",
+      "title": "Grandpa’s Mitten",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-16T09:45:00.000Z",
+      "end": "2027-01-16T10:25:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
+      "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16138-4",
@@ -1845,6 +1833,22 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "opera-561-202712619",
+      "title": "Хорови оперни шедьоври",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-26T17:00:00.000Z",
+      "end": "2027-01-26T20:00:00.000Z",
+      "venue": "Епископската базилика на Филипопол",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=561",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/161f3cb2ab3dea444ea47d6470455df60f1adbef3077d8defa7d4e018f64a5cc.jpeg&w=1500",
+      "description": "Камерен концерт",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "vp-16136-24",
       "title": "Уют",
       "category": "theatre",
@@ -1943,39 +1947,21 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "entase-6b1fb16eaf4c10ca5606cb72",
-      "title": "Winnie-the-Pooh",
+      "id": "entase-6b210190727cb5b99f0fe5dd",
+      "title": "Cinderella",
       "category": "theatre",
       "ages": [
         "all",
         "under18"
       ],
-      "start": "2027-01-30T08:30:00.000Z",
-      "end": "2027-01-30T09:15:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a52f833daea58e740f9d6b",
-      "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
-      "description": "С участието на: KuklenSpektakal SpektakalZaDetsa SemeenSpektakal Anna-Valeriya GostanyanStsenografiya Nataliya Gocheva Plamen Petkov Stayko Staykov Mariya Yordanova Dimitar Nikolov - SHablata Velizar Evtimov\nВъзраст: 5+\nПродължителност: 45 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "entase-6b1fb16e005a3cd828053ccb",
-      "title": "Winnie-the-Pooh",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-30T09:45:00.000Z",
-      "end": "2027-01-30T10:30:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a52f833daea58e740f9d6b",
-      "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
-      "description": "С участието на: KuklenSpektakal SpektakalZaDetsa SemeenSpektakal Anna-Valeriya GostanyanStsenografiya Nataliya Gocheva Plamen Petkov Stayko Staykov Mariya Yordanova Dimitar Nikolov - SHablata Velizar Evtimov\nВъзраст: 5+\nПродължителност: 45 мин.",
+      "start": "2027-01-30T09:00:00.000Z",
+      "end": "2027-01-30T09:40:00.000Z",
+      "venue": "ул. „Екзарх Йосиф“ 16",
+      "address": "ул. „Екзарх Йосиф“ 16",
+      "price": "от 7 €",
+      "url": "https://www.entase.com/@theaterchameleon/productions/6b21012aa71a05069a0df5cc",
+      "image": "https://img.entase.com/store/photos/3286/6b2100bb798911c82b08e6d9/6b2100bb798911c82b08e6d9_o2gr_480x673.jpg?v=1797324987",
+      "description": "С участието на: SHarl Pero Prikazka prikazki KUKLENTEATaR KuklenaPostanovka KuklenSpektakal kuklenteatarzadetsa ZaDetsa semeystvo SpekakalZaDetsa TeatarZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
@@ -2067,6 +2053,23 @@
       "source": "Entase"
     },
     {
+      "id": "opera-545-20272617",
+      "title": "Синът на маймуните",
+      "category": "kids",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-02-06T15:00:00.000Z",
+      "end": "2027-02-06T18:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=545",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/5a4a25624fa0f84dc7f043ed9821b8b7e2387ce07d55d71252767a36237f1576.jpeg&w=1500",
+      "description": "Балет · За деца",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "sk-43567100",
       "title": "Tamikrest",
       "category": "concert",
@@ -2083,6 +2086,22 @@
       "image": "https://images.sk-static.com/images/media/profile_images/artists/1950330/huge_avatar",
       "description": "Tamikrest at BeeBop Cafe at 2027-02-11",
       "source": "Songkick"
+    },
+    {
+      "id": "opera-562-202721119",
+      "title": "Симфоничен концерт",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-11T17:00:00.000Z",
+      "end": "2027-02-11T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=562",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/bca72520fe816ea9f7bcb433ae1ee1ed917195f6d4e02fe64c355e89d70c6925.jpeg&w=1500",
+      "description": "Симфоничен концерт",
+      "source": "Опера Пловдив"
     },
     {
       "id": "entase-6b1fde2bd12ae8ed390c8355",
@@ -2155,6 +2174,22 @@
       "source": "Колодрум Пловдив"
     },
     {
+      "id": "opera-553-202721319",
+      "title": "Царицата на чардаша",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-13T17:00:00.000Z",
+      "end": "2027-02-13T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=553",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/a30fd3485d1e307f3bfda6547961793b05fe39b4f94da4c3dd03b466d8bc7f52.png&w=1500",
+      "description": "Калман — Царицата на чардаша\nОперета",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "kolodrum-medi-vtora-data-koncert-kolodrum-plovdiv-14-fevruari-2027",
       "title": "MEDI с втора концертна дата в Колодрум Пловдив – 14 февруари 2027 г.",
       "category": "concert",
@@ -2169,6 +2204,22 @@
       "url": "https://kolodrumplovdiv.com/bg/sybitia/medi-vtora-data-koncert-kolodrum-plovdiv-14-fevruari-2027",
       "image": "https://kolodrumplovdiv.com/uploads/6b09afe80dc7e_928060996_1748442256638471_7242590076617014884_n.jpg",
       "source": "Колодрум Пловдив"
+    },
+    {
+      "id": "opera-198-202721619",
+      "title": "Евита",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-16T17:00:00.000Z",
+      "end": "2027-02-16T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=198",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/4699afdd8c41e619336314ed0feddee6ca0f63bfb9dc1e3d1223a7c1478b162d.jpeg&w=1500",
+      "description": "Андрю Лойд Уебър и Тим Райс — Евита\nМюзикъл",
+      "source": "Опера Пловдив"
     },
     {
       "id": "entase-6b1fde6305115cf75b0e6b45",
@@ -2187,6 +2238,22 @@
       "image": "https://img.entase.com/store/photos/9515/65a5341aeea78c034d07c0bd/65a5341aeea78c034d07c0bd_wdMy_371x519.jpg?v=1705325594",
       "description": "С участието на: Stoyan Doychev ZHivko Dzhuranov Viliana Dimitrova Nataliya Vasileva SemeenSpektakal KUKLENTEATaR Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
       "source": "Entase"
+    },
+    {
+      "id": "opera-559-202721919",
+      "title": "Пепеляшка",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-19T17:00:00.000Z",
+      "end": "2027-02-19T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=559",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/0193d833e7709a4f83ba4845873e50f6ce3acc024a1f3b22798e5c61dcfc67f6.jpeg&w=1500",
+      "description": "Росини — Пепеляшка\nОпера · Премиера",
+      "source": "Опера Пловдив"
     },
     {
       "id": "fever-473296",
@@ -2547,7 +2614,6 @@
       "start": "2027-07-22T14:00:00.000Z",
       "end": "2027-07-25T20:59:00.000Z",
       "venue": "Гребна база",
-      "price": "от 88 €",
       "url": "https://ticketstation.bg/bg/e25547-hills-of-rock-2027",
       "image": "https://d3u845fx6txnqz.cloudfront.net/places/d789-festivals-Hills-of-Rock-2027.jpg",
       "source": "Ticketstation"
