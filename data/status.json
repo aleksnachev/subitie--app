@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:11:43.249Z",
+  "generatedAt": "2026-12-16T15:14:25.205Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -12,8 +12,11 @@
       "status": "изключен"
     },
     "20-visitplovdiv": {
-      "status": "ok",
-      "events": 139
+      "status": "грешка",
+      "error": "HTTP 421 за https://www.visitplovdiv.com/bg/events?page=0",
+      "warnings": [
+        "✗  20-visitplovdiv.mjs: HTTP 421 за https://www.visitplovdiv.com/bg/events?page=0"
+      ]
     },
     "21-eventim": {
       "status": "изключен"
@@ -60,7 +63,7 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 5
+      "events": 6
     },
     "33-kolodrum": {
       "status": "ok",
