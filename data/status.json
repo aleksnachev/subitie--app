@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:14:25.205Z",
+  "generatedAt": "2026-12-17T10:54:40.978Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -12,18 +12,15 @@
       "status": "изключен"
     },
     "20-visitplovdiv": {
-      "status": "грешка",
-      "error": "HTTP 421 за https://www.visitplovdiv.com/bg/events?page=0",
-      "warnings": [
-        "✗  20-visitplovdiv.mjs: HTTP 421 за https://www.visitplovdiv.com/bg/events?page=0"
-      ]
+      "status": "ok",
+      "events": 139
     },
     "21-eventim": {
       "status": "изключен"
     },
     "22-opoznaiplovdiv": {
       "status": "ok",
-      "events": 20
+      "events": 18
     },
     "23-operaplovdiv": {
       "status": "ok",
@@ -51,7 +48,7 @@
     },
     "29-entase": {
       "status": "ok",
-      "events": 27
+      "events": 24
     },
     "30-racecalendar": {
       "status": "ok",
@@ -63,11 +60,11 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 6
+      "events": 3
     },
     "33-kolodrum": {
       "status": "ok",
-      "events": 4
+      "events": 3
     },
     "34-veloezdach": {
       "status": "ok",
