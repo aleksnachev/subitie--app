@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T10:54:40.978Z",
+  "generatedAt": "2026-12-18T10:28:34.572Z",
   "demo": false,
-  "count": 152,
+  "count": 153,
   "events": [
     {
       "id": "vp-16109",
@@ -89,38 +89,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16132",
       "image": "https://www.visitplovdiv.com/sites/default/files/%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0.jpeg",
       "description": "\r\n\r\nНа 10 декември от 18:00 часа ще бъде открита традиционната Годишна изложба на Дружеството на пловдивските художници (ДПХ) – едно от най-значимите събития в културния календар на града. Експозицията ще представи творчеството на около 100 автори с близо 140 произведения в различни жанрове и техники – живопис, графика, скулптура, рисунки и N-форми.\n\r\nИзложбата предлага многолик поглед към съвременното визуално изкуство в Пловдив и творческите търсения на местната художествена общност.\n\r\nВ рамките на официалното откриване ще бъдат връчени традиционните годишни награди на ДПХ в различни категории, наградата на Кмета на Пловдив, както и специалната материална награда, осигурена от „Маестро Пан“.\n\n\r\n\r\nИзложбата се реализира с подкрепата на Община Пловдив и е част от Културния календар на града за 2026 г.",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-13",
-      "title": "Капан за самотен мъж",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-10T17:00:00.000Z",
-      "end": "2026-12-10T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/kapan-samoten-maj",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Робер Тома",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16112-4",
-      "title": "Първите десет",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-10T17:00:00.000Z",
-      "end": "2026-12-10T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=557",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Концерт за деца",
       "source": "Visit Plovdiv"
     },
     {
@@ -279,23 +247,6 @@
       "url": "https://opoznaiplovdiv.bg/listing/koleden-bazar-dushata-na-koleda-v-kapana-4-12-27-12-2026/",
       "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-bazar-„dushata-na-koleda-v-kapana-4.12-27.12.2026-768x432.webp",
       "source": "Опознай Пловдив"
-    },
-    {
-      "id": "pp-510-202612171800",
-      "title": "Коледата на Пин и Поли",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
-      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
-      "source": "Куклен театър Пловдив"
     },
     {
       "id": "vp-16113-20",
@@ -1101,23 +1052,6 @@
       "source": "Куклен театър Пловдив"
     },
     {
-      "id": "entase-6b1fa94b139e2f8dfe0e5822",
-      "title": "The Queen of Spades",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-01-14T17:00:00.000Z",
-      "end": "2027-01-14T18:10:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 10 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a516ae3daea58e740f9cef",
-      "image": "https://img.entase.com/store/photos/4271/65a51694fe118ed58306e979/65a51694fe118ed58306e979_RL5p_371x519.jpg?v=1705318036",
-      "description": "С участието на: shtastie lyubov vlast IGRA zhelaniyata strast SpektakalZaVazrastni KuklenSpektakal Nagradi Pushkin Ina Bozhidarova Veselka Kuncheva Marieta Golomehova Hristo Namliev Stefan Vitanov Plamen Dimov Poli Hristova Mariya Pavlova Elin Stoyanova ZHivko Dzhuranov Velizar Evtimov Nataliya Vasileva Evdokiya Encheva Andrey Ivanov Eva Danailova/  Aleksandar Karamanov Viliana Dimitrova\nВъзраст: 14+\nПродължителност: 70 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "vp-16138-3",
       "title": "Евита",
       "category": "opera",
@@ -1250,6 +1184,24 @@
       "source": "Куклен театър Пловдив"
     },
     {
+      "id": "entase-6b1faee5f8fd658c6c0b2d5c",
+      "title": "The Princess and the Pea",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-17T08:30:00.000Z",
+      "end": "2027-01-17T09:15:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/6af435b074cc42e8a0085025",
+      "image": "https://img.entase.com/store/photos/0023/6af434638f60e991de077b2b/6af434638f60e991de077b2b_iVIK_480x673.jpg?v=1794389091",
+      "description": "С участието на: H. K. Andersen Elitsa Mateva Ana-Mariya Plamenova Andrey Ivanov Lambreti Kolev Mariya Pavlova\nВъзраст: 3+\nПродължителност: 45 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "entase-6b1921f4847a2447d60d4cb9",
       "title": "The Emperor’s New Clothes",
       "category": "theatre",
@@ -1265,6 +1217,41 @@
       "url": "https://www.entase.com/@theaterchameleon/productions/6ad22fed15292ea5d80e9469",
       "image": "https://img.entase.com/store/photos/3363/6ad22fa02169d448d102200b/6ad22fa02169d448d102200b_2LaX_480x673.jpg?v=1792159648",
       "description": "С участието на: Hans Kristian Andersen Yohan Sebastian Bah Prikazka MuzikalnaPrikazka kukli KUKLENTEATaR PREDSTAVLENIE PredstavlenieZaDetsa kuklenteatarzadetsa Semeen PredstavelenieZaMalkiIGolemi SemeenSpektakal TeatarHameleon ZaDetsa KuklenaPostanovka\nВъзраст: 4+\nПродължителност: 40 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "pp-691-20271171145",
+      "title": "Принцесата и граховото зърно",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-17T09:45:00.000Z",
+      "end": "2027-01-17T12:45:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/691-princesata-i-grahovoto-zyrno",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_691/small_960x639.jpg?f=310796",
+      "description": "Подходящо за 3+ г.\nЕдна приказна история за мечтите, любовта и смелостта да следваш сърцето си – с много въображение, хумор и щипка звезден прах.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "entase-6b1faee622fc29fd870c166a",
+      "title": "The Princess and the Pea",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-17T09:45:00.000Z",
+      "end": "2027-01-17T10:30:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/6af435b074cc42e8a0085025",
+      "image": "https://img.entase.com/store/photos/0023/6af434638f60e991de077b2b/6af434638f60e991de077b2b_iVIK_480x673.jpg?v=1794389091",
+      "description": "С участието на: H. K. Andersen Elitsa Mateva Ana-Mariya Plamenova Andrey Ivanov Lambreti Kolev Mariya Pavlova\nВъзраст: 3+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
@@ -1412,6 +1399,41 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "pp-34-20271211900",
+      "title": "Малкият принц",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-21T17:00:00.000Z",
+      "end": "2027-01-21T20:00:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/34-%D0%BC%D0%B0%D0%BB%D0%BA%D0%B8%D1%8F%D1%82-%D0%BF%D1%80%D0%B8%D0%BD%D1%86",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_34/small_Untitled%20design.jpg?f=64712",
+      "description": "Подходящо за 6+ г.\nСпектакъл за възрастни с деца.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "entase-6b1faf921c6383486b02f3f6",
+      "title": "The Little Prince",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-21T17:00:00.000Z",
+      "end": "2027-01-21T18:00:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/65a5343d744104fd990e7b22",
+      "image": "https://img.entase.com/store/photos/9515/65a5341aeea78c034d07c0bd/65a5341aeea78c034d07c0bd_wdMy_371x519.jpg?v=1705325594",
+      "description": "С участието на: Stoyan Doychev ZHivko Dzhuranov Viliana Dimitrova Nataliya Vasileva SemeenSpektakal KUKLENTEATaR Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "vp-16138-6",
       "title": "Вълшебната флейта",
       "category": "opera",
@@ -1460,24 +1482,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "entase-6b1fafe6ecad9f7f820c9a0b",
-      "title": "Doctor Dolittle",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-23T08:30:00.000Z",
-      "end": "2027-01-23T09:15:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/678e0ff7ca5f9b03e7039d9c",
-      "image": "https://img.entase.com/store/photos/2783/6798c95aff3855b86b00a32b/6798c95aff3855b86b00a32b_sMec_371x519.jpg?v=1738066266",
-      "description": "С участието на: DetskiSpektakal ZaDetsata KuklenSpektakal SemeenSpektakal Velizar Evtimov Elin Stoyanova Andrey Ivanov Lambreti Kolev Evdokiya Encheva\nВъзраст: 6+\nПродължителност: 45 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "entase-6b2302cc067a99e0ea0911d9",
       "title": "Sly Lisanka the Fox",
       "category": "theatre",
@@ -1493,24 +1497,6 @@
       "url": "https://www.entase.com/@theaterchameleon/productions/6b23029d5d2880d4ed010737",
       "image": "https://img.entase.com/store/photos/8099/6b23023cfbcd1da6380f3ee9/6b23023cfbcd1da6380f3ee9_AE8H_480x673.jpg?v=1797456444",
       "description": "С участието на: narodni prikazki TEATaR kuklen KuklenaPostanovka KuklenSpektakal KUKLENTEATaR kuklenteatarzadetsa DetskiTeatar kuklenspektkal TeatarHameleon TeatarZaDetsa\nВъзраст: 3+\nПродължителност: 45 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "entase-6b1fafe61c6383486b02f3fc",
-      "title": "Doctor Dolittle",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-23T09:45:00.000Z",
-      "end": "2027-01-23T10:30:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/678e0ff7ca5f9b03e7039d9c",
-      "image": "https://img.entase.com/store/photos/2783/6798c95aff3855b86b00a32b/6798c95aff3855b86b00a32b_sMec_371x519.jpg?v=1738066266",
-      "description": "С участието на: DetskiSpektakal ZaDetsata KuklenSpektakal SemeenSpektakal Velizar Evtimov Elin Stoyanova Andrey Ivanov Lambreti Kolev Evdokiya Encheva\nВъзраст: 6+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
@@ -2105,6 +2091,24 @@
       "source": "Опера Пловдив"
     },
     {
+      "id": "entase-6b1fde6305115cf75b0e6b45",
+      "title": "The Little Prince",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-02-18T17:00:00.000Z",
+      "end": "2027-02-18T18:00:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/65a5343d744104fd990e7b22",
+      "image": "https://img.entase.com/store/photos/9515/65a5341aeea78c034d07c0bd/65a5341aeea78c034d07c0bd_wdMy_371x519.jpg?v=1705325594",
+      "description": "С участието на: Stoyan Doychev ZHivko Dzhuranov Viliana Dimitrova Nataliya Vasileva SemeenSpektakal KUKLENTEATaR Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "opera-559-202721919",
       "title": "Пепеляшка",
       "category": "opera",
@@ -2253,6 +2257,24 @@
       "url": "https://bilet.bg/bg/events/chris-norman-live-plovdiv-8276",
       "image": "https://panel.bilet.bg/media/events/d97e37e81c12083d3d54251920f3d93b.png",
       "description": "🎸 ЛЕГЕНДАРНИЯТ ГЛАС НА SMOKIE &bull; ТУРНЕ БЪЛГАРИЯ 2027 КРИС НОРМАН София &bull; Варна &bull; Пловдив | На живо с феноменалната си лайв банда 📅 Дати и градове от турнето в България (Март 2027) 🏛️ СОФИЯ 19.03.2027 г. НДК, Зала 1 🌊 ВАРНА 21.03.2027 г. Дворец на културата и спорта 🏟️ ПЛОВДИВ 23.03.2027 г. Зала „Колодрума“ 🎤 Британската рок икона отново на българска сцена Британската рок икона Крис Норман — оригиналният вокалист на легендарната група Smokie — се завръща в България през 2027 г. за три мащабни концерта в София, Варна и Пловдив . Подкрепен от феноменалната си лайв банда, той ще поднесе на българската публика емоционална вечер, изпълнена с неповторимия си тембър, рок енергия и вечни мелодии. 🎶 Вечните класики на Smokie & соловите шедьоври На живо ще прозвучат най-обичаните песни, оглавявали световните класации: 🎵 „Living Next Door to Alice“ 🎵 „Lay Back in the Arms of S",
+      "source": "bilet.bg"
+    },
+    {
+      "id": "bilet-9486",
+      "title": "Asia MOTOR SHOW PLOVDIV 2027",
+      "category": "concert",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-03-26T08:00:00.000Z",
+      "end": "2027-03-29T10:00:00.000Z",
+      "venue": "Международен панаир Пловдив",
+      "address": "Международен Панаир Северен, бул. бул. \"Цар Борис III Обединител\" 37, Пловдив",
+      "price": "6 EUR",
+      "organizer": "ЕКСПО-ТЙМ ООД",
+      "url": "https://bilet.bg/bg/events/asia-motor-show-plovdiv-2027-9486",
+      "image": "https://panel.bilet.bg/media/events/538cb8cf717046e699dd59a3e3b0c374.png",
+      "description": "ASIA MOTOR SHOW PLOVDIV 2027 АЗИЯ ДИКТУВА БЪДЕЩЕТО НА МОБИЛНОСТТА! 26–29 март 2027 г. Международен панаир Пловдив | Палата 13 Близо 6 000 кв.м изложбена площ ЗА СЪБИТИЕТО След грандиозния успех на ASIA MOTOR SHOW SOFIA 2026, което привлече над 25 000 посетители, представи над 20 автомобилни марки и над 70 автомобила за тест драйв, ASIA MOTOR SHOW идва за първи път в Пловдив! От 26 до 29 март 2027 г. Палата 13 на Международен панаир Пловдив ще се превърне в център на азиатската автомобилна индустрия, събирайки водещи производители, вносители и дилъри на едно място. СВЕТОВНИ АВТОМОБИЛНИ МАРКИ Сред потвърдилите участие марки са KGM/SsangYong, SUBARU, KIA, MG, MAXUS, OMODA & JAECOO, JAC, FOTON, LEAPMOTOR, GEELY, LYNK & CO, BYD, HYUNDAI, DONGFENG, HONGQI, MAZDA, MHERO, Zeeker и други. КАКВО ТЕ ОЧАКВА?  Най-новите автомобилни модели и премиери.  Тест драйв зона с над 100 автомобила  Електри",
       "source": "bilet.bg"
     },
     {
