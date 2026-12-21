@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:02:43.313Z",
+  "generatedAt": "2026-12-21T11:41:08.200Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -13,7 +13,7 @@
     },
     "20-visitplovdiv": {
       "status": "ok",
-      "events": 139
+      "events": 130
     },
     "21-eventim": {
       "status": "изключен"
@@ -48,11 +48,11 @@
     },
     "29-entase": {
       "status": "ok",
-      "events": 27
+      "events": 26
     },
     "30-racecalendar": {
       "status": "ok",
-      "events": 5
+      "events": 4
     },
     "31-kalendarbyagane": {
       "status": "ok",
@@ -60,7 +60,7 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 3
+      "events": 1
     },
     "33-kolodrum": {
       "status": "ok",

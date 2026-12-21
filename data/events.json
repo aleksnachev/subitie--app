@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T10:02:43.313Z",
+  "generatedAt": "2026-12-21T11:41:08.200Z",
   "demo": false,
-  "count": 149,
+  "count": 144,
   "events": [
     {
       "id": "vp-16109",
@@ -89,22 +89,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16132",
       "image": "https://www.visitplovdiv.com/sites/default/files/%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0.jpeg",
       "description": "\r\n\r\nНа 10 декември от 18:00 часа ще бъде открита традиционната Годишна изложба на Дружеството на пловдивските художници (ДПХ) – едно от най-значимите събития в културния календар на града. Експозицията ще представи творчеството на около 100 автори с близо 140 произведения в различни жанрове и техники – живопис, графика, скулптура, рисунки и N-форми.\n\r\nИзложбата предлага многолик поглед към съвременното визуално изкуство в Пловдив и творческите търсения на местната художествена общност.\n\r\nВ рамките на официалното откриване ще бъдат връчени традиционните годишни награди на ДПХ в различни категории, наградата на Кмета на Пловдив, както и специалната материална награда, осигурена от „Маестро Пан“.\n\n\r\n\r\nИзложбата се реализира с подкрепата на Община Пловдив и е част от Културния календар на града за 2026 г.",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16096",
-      "title": "Най- добрия мъж",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-13T17:00:00.000Z",
-      "end": "2026-12-13T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Виа Арс ЕООД",
-      "url": "https://www.visitplovdiv.com/bg/node/16096",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-10-20%20101328.png",
-      "description": "\r\n\r\nЕдно лято, един мъж и една… свобода? Когато рутината удари брачната врата, \"Най-добрият мъж\" решава да я изрита с шут. Комедия за любовта, брака и всички онези малки и големи недоразумения, които ни карат да се смеем и … да бягаме! Но колкото повече бяга, толкова по-смешно и по-невъзможно му става да се измъкне. Защото най-добрият мъж е… може би някой друг?\n\r\nУчастват: Пепа Николова, Никола Парашкевов, Навид Афзали",
       "source": "Visit Plovdiv"
     },
     {
@@ -267,38 +251,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "vp-16112-6",
-      "title": "Семирамида",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=552",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Опера – премиера",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16112-7",
-      "title": "Лепило за брада",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T15:00:00.000Z",
-      "end": "2026-12-19T18:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=514",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Мюзикъл за деца",
-      "source": "Visit Plovdiv"
-    },
-    {
       "id": "vp-16113-23",
       "title": "Коприна",
       "category": "theatre",
@@ -313,72 +265,6 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "по Алесандро Барико",
       "source": "Visit Plovdiv"
-    },
-    {
-      "id": "spk-8614",
-      "title": "Турнир скокове в зала",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-20T07:00:00.000Z",
-      "end": "2026-12-20T10:00:00.000Z",
-      "venue": "Гребна база зала на СКЛА Ботев Пловдив, Пловдив",
-      "address": "Гребна база Пловдив България, зала на СКЛА Ботев Пловдив",
-      "url": "https://sportenkalendar.bg/sybitie/turnir-skokove-v-zala-8614",
-      "description": "организатор СКЛА БОТЕВ\n\nтурнирът ще се проведе на закрито в спортната зала по лека атлетика на СКЛА Ботев Пловдив\n\nГребна база Пловдив",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-8626",
-      "title": "AVGUSTA OPEN 2026",
-      "category": "classical",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-20T08:00:00.000Z",
-      "end": "2026-12-20T11:00:00.000Z",
-      "venue": "Спортна зала \"Стара Загора\", Пловдив",
-      "address": "бул.&quot;Никола Петков&quot; №10 Стара Загора България, Стара Загора",
-      "organizer": "Таекуондо клуб “Августа”, Община Стара Загора",
-      "url": "https://sportenkalendar.bg/sybitie/avgusta-open-2026-8626",
-      "image": "https://sportenkalendar.bg//uploads/events/avgusta-6b22542a769a7251066187.jpeg",
-      "description": "Стара Загора отново става домакин на Детски коледен турнир по таекуондо Avgusta Open. Събитието ще се проведе на 20 декември /неделя/ в спортна зала \"Стара Загора\". Очакват се над 200 деца от цялата страна на възраст от 5 до 12 години. Всички желаещи да се насладят на уменията на състезателите са добре дошли. Началото е от 10.00 часа.",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "pp-40-202612201030",
-      "title": "Звездичка за Коледа",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-20T08:30:00.000Z",
-      "end": "2026-12-20T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
-      "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "pp-40-202612201145",
-      "title": "Звездичка за Коледа",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-20T09:45:00.000Z",
-      "end": "2026-12-20T12:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/40-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B8%D1%87%D0%BA%D0%B0-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_40/small_Untitled%20design(11).jpg?f=91556",
-      "description": "Подходящо за 4+ г.\nДвама Рошковци, една Коледна звездичка и ненадейно появилата се Баба Рошка в коледна суматоха - да, това вече означава много смях и забавление.",
-      "source": "Куклен театър Пловдив"
     },
     {
       "id": "vp-16113-24",
@@ -459,7 +345,7 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "vp-16112-8",
+      "id": "opera-398-2026122219",
       "title": "Лешникотрошачката",
       "category": "opera",
       "ages": [
@@ -467,12 +353,12 @@
       ],
       "start": "2026-12-22T17:00:00.000Z",
       "end": "2026-12-22T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
+      "venue": "Дом на културата \"Борис Христов\"",
       "organizer": "Държавна опера Пловдив",
       "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Балет",
-      "source": "Visit Plovdiv"
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/177d71dd1435f92d34bb45a1df26092184b201e477b98e4c0dbf4da8a12c655b.jpeg&w=1500",
+      "description": "Чайковски — Лешникотрошачката\nБалет",
+      "source": "Опера Пловдив"
     },
     {
       "id": "vp-16113-27",
@@ -532,7 +418,7 @@
       "end": "2026-12-26T00:00:00.000Z",
       "venue": "Plovdiv Event Center",
       "address": "Източни казарми, бул. \"Санкт Петербург\" 131, 4017 Пловдив, Пловдив",
-      "price": "15.75 EUR",
+      "price": "16.07 EUR",
       "organizer": "Фобия Мюзик Еоод",
       "url": "https://bilet.bg/bg/events/xmas-with-christian-craken-vasco-ug-chris-bau-plovdiv-event-center-9218",
       "image": "https://panel.bilet.bg/media/events/ae54df2ec2054906c623c4f42848933d.png",
@@ -555,20 +441,20 @@
       "source": "Спортен календар"
     },
     {
-      "id": "vp-16112-9",
-      "title": "Новогодишен концерт: Стефан Илчев и приятели",
-      "category": "opera",
+      "id": "opera-555-2026123019",
+      "title": "Новогодишна наздравица със Стефан Илчев",
+      "category": "classical",
       "ages": [
         "all"
       ],
       "start": "2026-12-30T17:00:00.000Z",
       "end": "2026-12-30T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
+      "venue": "Дом на културата \"Борис Христов\"",
       "organizer": "Държавна опера Пловдив",
       "url": "https://operaplovdiv.bg/bg/performance/details?id=555",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/a1e8f4453ecccd32161c8f72175e32a1bbbc9c29889b989030f27c3d713e03c5.png&w=1500",
       "description": "Концерт",
-      "source": "Visit Plovdiv"
+      "source": "Опера Пловдив"
     },
     {
       "id": "bilet-9424",
@@ -581,7 +467,7 @@
       "end": "2027-01-01T00:00:00.000Z",
       "venue": "Club CODE",
       "address": "бул. „Княгиня Мария Луиза“ 1\r\n4000 Център, Пловдив",
-      "price": "40 EUR",
+      "price": "40.8 EUR",
       "organizer": "Е-Букинг ООД",
       "url": "https://bilet.bg/bg/events/nye-pacho-pepo-and-friends-9424",
       "image": "https://panel.bilet.bg/media/events/545a0c50431c7ebc20b1557a3143a31e.png",
@@ -967,24 +853,6 @@
       "source": "Куклен театър Пловдив"
     },
     {
-      "id": "entase-6b1fad78dad584b0d0011503",
-      "title": "Grandpa’s Mitten",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-16T08:30:00.000Z",
-      "end": "2027-01-16T09:10:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
-      "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
-      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "pp-42-20271161145",
       "title": "Дядовата ръкавичка",
       "category": "puppet",
@@ -1000,24 +868,6 @@
       "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_42/small_Untitled%20design(9).jpg?f=80338",
       "description": "Подходящо за 3+ г.\nЛюбимите актьори разказват любимата приказка за животните, които намират дом в една... ръкавичка!",
       "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "entase-6b1fad794bdef7221905e11f",
-      "title": "Grandpa’s Mitten",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-16T09:45:00.000Z",
-      "end": "2027-01-16T10:25:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
-      "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
-      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
-      "source": "Entase"
     },
     {
       "id": "vp-16138-4",
@@ -1167,6 +1017,22 @@
       "url": "https://www.visitplovdiv.com/bg/node/16134",
       "image": "https://www.visitplovdiv.com/sites/default/files/ZapoznaiMeSVashite_Poster_Preview.jpg",
       "description": "\r\n\r\nБрилянтна британска коледия на обърканите идентичности, която разкрива как една малка лъжа може да предизвика лавина от недоразумения. Когато Грег решава изненадващо да посети родителите на приятелката си Джини, той попада в къща, където нищо не е такова, каквото изглежда. Всеки от героите има своя истина, но никой не знае цялата картина. Смях, подозрения, чехли с грешен номер и шоколади в чекмеджето – всичко това се вплита в сюжет, който ще ви държи в напрежение до последната реплика.\n\n\r\n\r\nРежисьор: Иван Урумов\n\r\nУчастват: Асен Блатечки, Мария Сапунджиева, Пепа Николова, Никола Парашкевов",
+      "source": "Visit Plovdiv"
+    },
+    {
+      "id": "vp-16146",
+      "title": "Милионерът",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-18T17:00:00.000Z",
+      "end": "2027-01-18T20:00:00.000Z",
+      "venue": "Дом на Културата „Борис Христов“",
+      "organizer": "Виа Арс ЕООД",
+      "url": "https://www.visitplovdiv.com/bg/node/16146",
+      "image": "https://www.visitplovdiv.com/sites/default/files/101710.png",
+      "description": "\r\n\r\nДТ „Невена Коканова“ – Ямбол представя „Милионерът“ от Йордан Йовков.\n\r\nВ една от най-ярките български комедии ще видите неповторимия Тончо Токмакчиев.\n\r\nТемите в българската класическа пиеса са подчинени на непрекъснатия стремеж към власт и богатство. Слухът за огромното наследство на доктора-ерген отваря врати към сбъдване на мечтата му да се ожени за любимата си. Родителите ѝ обаче също си имат мечта – да омъжат дъщеря си богато, а ветеринарният доктор не влиза в плановете им...\n\n\r\n\r\nРежисьор: Богдан Петканин\n\r\nУчастват: Тончо Токмакчиев, Цветелина Кънева, Деница Христова, Николай Ганчев, Димитър Димитров, Михаил Лазаров, Даниела Райчевска, Атанас Жеков-Кроко, Вилиян Гешев, Капка Валентинова, Ели Кирил Колева, Павлина Бинева, Славена Иванова.",
       "source": "Visit Plovdiv"
     },
     {
@@ -1434,6 +1300,23 @@
       "source": "Entase"
     },
     {
+      "id": "pp-513-20271231145",
+      "title": "Доктор Дулитъл",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-23T09:45:00.000Z",
+      "end": "2027-01-23T12:45:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/513-doctor-dolittle",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_513/small_grid-dulitul-a.jpg?f=94921",
+      "description": "Подходящо за 6+ г.\nПриключение, изпълнено с хумор, което напомня, че за да разберем другите, първо трябва да се научим да слушаме.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
       "id": "entase-6b1fafe61c6383486b02f3fc",
       "title": "Doctor Dolittle",
       "category": "theatre",
@@ -1482,6 +1365,23 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/656454768_1358600072969410_4959590982373355790_n.jpg",
       "description": "авторски спектакъл на Камен Донев",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "pp-432-20271241030",
+      "title": "Храбрият дървар",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-24T08:30:00.000Z",
+      "end": "2027-01-24T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/432-%D1%85%D1%80%D0%B0%D0%B1%D1%80%D0%B8%D1%8F%D1%82-%D0%B4%D1%8A%D1%80%D0%B2%D0%B0%D1%80",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_432/small_grid_durvar.jpg?f=101155",
+      "description": "Подходящо за 3+ г.\nСъвременна приказка с неочакван, храбър герой",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "entase-6b1fb06aecad9f7f820c9a30",
@@ -1662,6 +1562,24 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/656454768_1358600072969410_4959590982373355790_n.jpg",
       "description": "от Александър Секулов. Използвани са текстове от „Слепия градинар“ на Валери Стефанов",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "entase-6b1fb0cbecad9f7f820c9a43",
+      "title": "Puk by Valeri Petrov",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-28T17:00:00.000Z",
+      "end": "2027-01-28T18:00:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/692da53a806449a4a00460aa",
+      "image": "https://img.entase.com/store/photos/2475/692da412b8fe1ac33307063e/692da412b8fe1ac33307063e_INXu_371x519.jpg?v=1764598802",
+      "description": "С участието на: Puk ValeriPetrov\nВъзраст: 6+\nПродължителност: 60 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16138-8",
@@ -1871,6 +1789,22 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/5a4a25624fa0f84dc7f043ed9821b8b7e2387ce07d55d71252767a36237f1576.jpeg&w=1500",
       "description": "Балет · За деца",
       "source": "Опера Пловдив"
+    },
+    {
+      "id": "vp-16148",
+      "title": "Петата стъпка",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-08T17:00:00.000Z",
+      "end": "2027-02-08T20:00:00.000Z",
+      "venue": "Дом на Културата „Борис Христов“",
+      "organizer": "Квазар студио ЕООД",
+      "url": "https://www.visitplovdiv.com/bg/node/16148",
+      "image": "https://www.visitplovdiv.com/sites/default/files/931864401_1639463168223724_8304608761952940999_n.jpg",
+      "description": "\r\n\r\nСлед години в програмата на Анонимните алкохолици Джеймс става ментор на новодошлия Лука. Двамата постепенно изграждат близко приятелство, основано на споделен житейски опит. Но когато настъпва моментът за Петата стъпка – откровената изповед, наяве излизат опасни истини, които поставят доверието помежду им на изпитание.\n\r\nСмела, провокативна и изпълнена с черен хумор, пиесата на Дейвид Айрланд изследва границите на доверието, приятелството и човешките взаимоотношения в един напрегнат психологически сблъсък.\n\n\r\n\r\nАвтор: Дейвид Айрланд\n\r\nРежисьор: Весела Василева\n\r\nУчастват: Бойко Кръстанов, Юлиан Вергов",
+      "source": "Visit Plovdiv"
     },
     {
       "id": "sk-43567100",
@@ -2329,21 +2263,6 @@
       "url": "https://ticketstation.bg/bg/e26025-aura-mahmut-orhan-plovdiv-2027",
       "image": "https://d3u845fx6txnqz.cloudfront.net/places/O396-concerts-AURA-Festival-pres-Mahmut-Orhan.jpg",
       "source": "Ticketstation"
-    },
-    {
-      "id": "rc-1354",
-      "title": "KUKERA Backyard Ultra",
-      "category": "running",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-06-04T21:00:00.000Z",
-      "end": "2027-06-05T20:59:00.000Z",
-      "allDay": true,
-      "venue": "Пловдив",
-      "url": "https://kukerabackyard.com/bg/",
-      "description": "Дистанции: 6.7 км\nТерен: Трейл",
-      "source": "RaceCalendar.bg"
     },
     {
       "id": "rc-1351",
