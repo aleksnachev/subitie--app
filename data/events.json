@@ -1,26 +1,8 @@
 {
-  "generatedAt": "2026-12-21T11:41:08.200Z",
+  "generatedAt": "2026-12-22T11:14:11.334Z",
   "demo": false,
-  "count": 144,
+  "count": 147,
   "events": [
-    {
-      "id": "vp-16109",
-      "title": "Коледа в Пловдив",
-      "category": "festival",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-11-19T22:00:00.000Z",
-      "end": "2027-01-03T21:59:00.000Z",
-      "allDay": true,
-      "venue": "За контакт във връзка с културната програма: 0896674908 - Сребрена Григорова",
-      "price": "Безплатно",
-      "organizer": "Община Пловдив",
-      "url": "https://www.visitplovdiv.com/bg/node/16109",
-      "image": "https://www.visitplovdiv.com/sites/default/files/897547145_2007404134206193_2156149651951537907_n_0.jpg",
-      "description": "\r\nЗа контакт във връзка поставяне на преместваеми обекти:\n\r\nОбявление: https://www.plovdiv.bg/wp-content/uploads/2026/10/ObyavlenieKoleda2.pdf\n\r\nСхема: https://www.plovdiv.bg/wp-content/uploads/2026/10/ShemaKoleda.pdf",
-      "source": "Visit Plovdiv"
-    },
     {
       "id": "vp-16124",
       "title": "Коледни и Новогодишни празници в Пловдив 2026",
@@ -89,38 +71,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16132",
       "image": "https://www.visitplovdiv.com/sites/default/files/%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0.jpeg",
       "description": "\r\n\r\nНа 10 декември от 18:00 часа ще бъде открита традиционната Годишна изложба на Дружеството на пловдивските художници (ДПХ) – едно от най-значимите събития в културния календар на града. Експозицията ще представи творчеството на около 100 автори с близо 140 произведения в различни жанрове и техники – живопис, графика, скулптура, рисунки и N-форми.\n\r\nИзложбата предлага многолик поглед към съвременното визуално изкуство в Пловдив и творческите търсения на местната художествена общност.\n\r\nВ рамките на официалното откриване ще бъдат връчени традиционните годишни награди на ДПХ в различни категории, наградата на Кмета на Пловдив, както и специалната материална награда, осигурена от „Маестро Пан“.\n\n\r\n\r\nИзложбата се реализира с подкрепата на Община Пловдив и е част от Културния календар на града за 2026 г.",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-14",
-      "title": "Одисей",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-14T17:00:00.000Z",
-      "end": "2026-12-14T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/odisey",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "по Омир, автор Александър Секулов",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-15",
-      "title": "Цигуларката на Бога",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-14T17:00:00.000Z",
-      "end": "2026-12-14T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/cigularkata-na-boga",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Стефан Цанев",
       "source": "Visit Plovdiv"
     },
     {
@@ -219,6 +169,22 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "vp-16112-6",
+      "title": "Семирамида",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-18T17:00:00.000Z",
+      "end": "2026-12-18T20:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=552",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "description": "Опера – премиера",
+      "source": "Visit Plovdiv"
+    },
+    {
       "id": "vp-16113-21",
       "title": "Английски прозорец",
       "category": "theatre",
@@ -248,6 +214,22 @@
       "url": "https://dtp.bg/show/nirvana",
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "от Константин Илиев",
+      "source": "Visit Plovdiv"
+    },
+    {
+      "id": "vp-16112-7",
+      "title": "Лепило за брада",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-19T15:00:00.000Z",
+      "end": "2026-12-19T18:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=514",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "description": "Мюзикъл за деца",
       "source": "Visit Plovdiv"
     },
     {
@@ -283,20 +265,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "op-19344",
-      "title": "\"Семирамида\" на Опера Пловдив",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-21T17:00:00.000Z",
-      "end": "2026-12-21T20:00:00.000Z",
-      "venue": "ул. „Княз Александър I-ви“ 29",
-      "url": "https://opoznaiplovdiv.bg/listing/semiramida-na-opera-plovdiv-18-12-21-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/11/semiramida-na-opera-plovdiv-18.12-21.12.2026-768x512.jpeg",
-      "source": "Опознай Пловдив"
-    },
-    {
       "id": "vp-16113-25",
       "title": "Концерт-спектакълът „Коледна приказка“",
       "category": "theatre",
@@ -329,6 +297,22 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "vp-16112-8",
+      "title": "Лешникотрошачката",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-22T17:00:00.000Z",
+      "end": "2026-12-22T20:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "description": "Балет",
+      "source": "Visit Plovdiv"
+    },
+    {
       "id": "vp-16113-26",
       "title": "Арт",
       "category": "theatre",
@@ -343,22 +327,6 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "от Ясмина Реза",
       "source": "Visit Plovdiv"
-    },
-    {
-      "id": "opera-398-2026122219",
-      "title": "Лешникотрошачката",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-22T17:00:00.000Z",
-      "end": "2026-12-22T20:00:00.000Z",
-      "venue": "Дом на културата \"Борис Христов\"",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
-      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/177d71dd1435f92d34bb45a1df26092184b201e477b98e4c0dbf4da8a12c655b.jpeg&w=1500",
-      "description": "Чайковски — Лешникотрошачката\nБалет",
-      "source": "Опера Пловдив"
     },
     {
       "id": "vp-16113-27",
@@ -426,6 +394,20 @@
       "source": "bilet.bg"
     },
     {
+      "id": "op-19750",
+      "title": "Празнична среща и приказки в ШТЪРКЕЛЧЕ с Ваня Александрова",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-28T14:00:00.000Z",
+      "end": "2026-12-28T17:00:00.000Z",
+      "venue": "бул. „Академик Петър Динеков“ 1а",
+      "url": "https://opoznaiplovdiv.bg/listing/praznichna-srestha-i-prikazki-v-shtarkelche-s-vanya-aleksandrova-28-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/praznichna-srestha-i-prikazki-v-shtarkelche-s-vanya-aleksandrova-28.12.2026-768x1024.jpg",
+      "source": "Опознай Пловдив"
+    },
+    {
       "id": "spk-8613",
       "title": "Локомотив Пловдив – Левски | НБЛ / баскетбол",
       "category": "basketball",
@@ -441,20 +423,20 @@
       "source": "Спортен календар"
     },
     {
-      "id": "opera-555-2026123019",
-      "title": "Новогодишна наздравица със Стефан Илчев",
-      "category": "classical",
+      "id": "vp-16112-9",
+      "title": "Новогодишен концерт: Стефан Илчев и приятели",
+      "category": "opera",
       "ages": [
         "all"
       ],
       "start": "2026-12-30T17:00:00.000Z",
       "end": "2026-12-30T20:00:00.000Z",
-      "venue": "Дом на културата \"Борис Христов\"",
+      "venue": "Дом на културата „Борис Христов“",
       "organizer": "Държавна опера Пловдив",
       "url": "https://operaplovdiv.bg/bg/performance/details?id=555",
-      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/a1e8f4453ecccd32161c8f72175e32a1bbbc9c29889b989030f27c3d713e03c5.png&w=1500",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
       "description": "Концерт",
-      "source": "Опера Пловдив"
+      "source": "Visit Plovdiv"
     },
     {
       "id": "bilet-9424",
@@ -853,6 +835,24 @@
       "source": "Куклен театър Пловдив"
     },
     {
+      "id": "entase-6b1fad78dad584b0d0011503",
+      "title": "Grandpa’s Mitten",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-16T08:30:00.000Z",
+      "end": "2027-01-16T09:10:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
+      "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "pp-42-20271161145",
       "title": "Дядовата ръкавичка",
       "category": "puppet",
@@ -868,6 +868,24 @@
       "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_42/small_Untitled%20design(9).jpg?f=80338",
       "description": "Подходящо за 3+ г.\nЛюбимите актьори разказват любимата приказка за животните, които намират дом в една... ръкавичка!",
       "source": "Куклен театър Пловдив"
+    },
+    {
+      "id": "entase-6b1fad794bdef7221905e11f",
+      "title": "Grandpa’s Mitten",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-16T09:45:00.000Z",
+      "end": "2027-01-16T10:25:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
+      "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
     },
     {
       "id": "vp-16138-4",
@@ -895,7 +913,7 @@
       "start": "2027-01-16T17:00:00.000Z",
       "end": "2027-01-16T20:00:00.000Z",
       "venue": "Военен клуб - Пловдив",
-      "price": "от 37 €",
+      "price": "от 38 €",
       "url": "https://feverup.com/m/349884",
       "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/a6458ad6-1ab5-11f0-ae39-428e7df71db3.jpg",
       "source": "Fever"
@@ -1468,6 +1486,22 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "vp-16138-8",
+      "title": "Хорови оперни шедьоври",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-26T17:00:00.000Z",
+      "end": "2027-01-26T20:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=561",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "description": "Камерен концерт. Епископската базилика",
+      "source": "Visit Plovdiv"
+    },
+    {
       "id": "vp-16136-22",
       "title": "Цигуларката на Бога",
       "category": "theatre",
@@ -1498,22 +1532,6 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/656454768_1358600072969410_4959590982373355790_n.jpg",
       "description": "по мотиви от творбата на Захари Стоянов",
       "source": "Visit Plovdiv"
-    },
-    {
-      "id": "opera-561-202712619",
-      "title": "Хорови оперни шедьоври",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-01-26T17:00:00.000Z",
-      "end": "2027-01-26T20:00:00.000Z",
-      "venue": "Епископската базилика на Филипопол",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=561",
-      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/161f3cb2ab3dea444ea47d6470455df60f1adbef3077d8defa7d4e018f64a5cc.jpeg&w=1500",
-      "description": "Камерен концерт",
-      "source": "Опера Пловдив"
     },
     {
       "id": "vp-16136-24",
@@ -1582,7 +1600,7 @@
       "source": "Entase"
     },
     {
-      "id": "vp-16138-8",
+      "id": "vp-16138-9",
       "title": "Пепеляшка",
       "category": "opera",
       "ages": [
@@ -1666,6 +1684,22 @@
       "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
       "description": "С участието на: KuklenSpektakal SpektakalZaDetsa SemeenSpektakal Anna-Valeriya GostanyanStsenografiya Nataliya Gocheva Plamen Petkov Stayko Staykov Mariya Yordanova Dimitar Nikolov - SHablata Velizar Evtimov\nВъзраст: 5+\nПродължителност: 45 мин.",
       "source": "Entase"
+    },
+    {
+      "id": "vp-16150",
+      "title": "Помощ, жена ми е луда!",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-30T17:00:00.000Z",
+      "end": "2027-01-30T20:00:00.000Z",
+      "venue": "Дом на Културата „Борис Христов“",
+      "organizer": "Имидж Консулт ЕООД",
+      "url": "https://www.visitplovdiv.com/bg/node/16150",
+      "image": "https://www.visitplovdiv.com/sites/default/files/56.png",
+      "description": "\r\n\r\nТова е една от популярните комедии на съвременния френски драматург Жан Барбие, представена в за първи път в парижкия театър „Театр дьо Нувоте”, където много сезони се е играла. Семейните и служебни отношенияна на шеф на корпорация създават безкрайни комични положения, описани от автора в стила на изисканата френска комедия.\n\n\r\n\r\nПостановка: Орлин Дяков\n\r\nУчастват: Христо Гърбов, Петя Венелинова, Тихомир Благоев, Ясена Господинова, Йовко Кънев, Ивайло Спасимиров, Кристиана Ценкова",
+      "source": "Visit Plovdiv"
     },
     {
       "id": "entase-6b1fdd723bbada68510de3d8",
@@ -1839,24 +1873,6 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/bca72520fe816ea9f7bcb433ae1ee1ed917195f6d4e02fe64c355e89d70c6925.jpeg&w=1500",
       "description": "Симфоничен концерт",
       "source": "Опера Пловдив"
-    },
-    {
-      "id": "entase-6b1fde2bd12ae8ed390c8355",
-      "title": "Momo, or Life Ahead",
-      "category": "theatre",
-      "ages": [
-        "18-40",
-        "40plus"
-      ],
-      "start": "2027-02-11T17:00:00.000Z",
-      "end": "2027-02-11T18:10:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 10 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/678e1386bb1a475dcd01e3cd",
-      "image": "https://img.entase.com/store/photos/4864/67bee42c70c1f45e2b02ca53/67bee42c70c1f45e2b02ca53_LQLH_371x519.jpg?v=1740563500",
-      "description": "С участието на: Monospektakal SpektakalZaVazrastni Dimitar Nikolov - SHablata\nВъзраст: 18+\nПродължителност: 70 мин.",
-      "source": "Entase"
     },
     {
       "id": "sk-43554949",
@@ -2058,6 +2074,22 @@
       "source": "Entase"
     },
     {
+      "id": "opera-563-202722619",
+      "title": "Дон Кихот",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-26T17:00:00.000Z",
+      "end": "2027-02-26T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=563",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/0d452c91e5322caea16a2ae93bef8525a6cceeb7302f4bef5c1f5d23d5cad924.png&w=1500",
+      "description": "Минкус — Дон Кихот\nБалет · Премиера",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "end-shoseyni-byaganiya-plovdiv",
       "title": "Шосейни бягания Пловдив 2027",
       "category": "running",
@@ -2218,6 +2250,24 @@
       "url": "https://endurance.bg/races/asenovgradski-bairi",
       "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/asenovgradski-bairi.webp?v=4e637ae8",
       "description": "Вид: Планинско бягане\nДистанции: 71 км, 42 км, 30 км, 12 км, +1\nПролетен планински фестивал в Асеновград с бягане в първия ден и колоездене във втория. Беговите трасета по родопските ридове над града са от 12 до 80 км.",
+      "source": "Endurance.bg"
+    },
+    {
+      "id": "end-asenovgradski-bairi-mtb",
+      "title": "Асеновградски баири – колоездене 2027",
+      "category": "cycling",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-05-08T21:00:00.000Z",
+      "end": "2027-05-08T21:00:00.000Z",
+      "allDay": true,
+      "venue": "Асеновград, Родопи",
+      "address": "Асеновград",
+      "organizer": "Сдружение „Асеновградски баири“",
+      "url": "https://endurance.bg/races/asenovgradski-bairi-mtb",
+      "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/asenovgradski-bairi-mtb.webp?v=1e0ecf02",
+      "description": "Вид: Планинско колоездене\nДистанции: 43 км, 20 км, 18 км\nПланинското колоездене на „Асеновградски баири“, което се кара в неделя, ден след бяганията. Три трасета в Родопите над Асеновград – 18, 20 и 43 км, плюс безплатни детски стартове.",
       "source": "Endurance.bg"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:41:08.200Z",
+  "generatedAt": "2026-12-22T11:14:11.334Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -13,18 +13,18 @@
     },
     "20-visitplovdiv": {
       "status": "ok",
-      "events": 130
+      "events": 139
     },
     "21-eventim": {
       "status": "изключен"
     },
     "22-opoznaiplovdiv": {
       "status": "ok",
-      "events": 9
+      "events": 8
     },
     "23-operaplovdiv": {
       "status": "ok",
-      "events": 16
+      "events": 17
     },
     "24-pptheatre": {
       "status": "ok",
@@ -48,7 +48,7 @@
     },
     "29-entase": {
       "status": "ok",
-      "events": 26
+      "events": 27
     },
     "30-racecalendar": {
       "status": "ok",
@@ -72,7 +72,7 @@
     },
     "35-endurance": {
       "status": "ok",
-      "events": 5
+      "events": 7
     },
     "36-interactive-tennis": {
       "status": "грешка",
