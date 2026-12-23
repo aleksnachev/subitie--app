@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:14:11.334Z",
+  "generatedAt": "2026-12-23T11:19:38.639Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -20,11 +20,11 @@
     },
     "22-opoznaiplovdiv": {
       "status": "ok",
-      "events": 8
+      "events": 5
     },
     "23-operaplovdiv": {
       "status": "ok",
-      "events": 17
+      "events": 16
     },
     "24-pptheatre": {
       "status": "ok",
@@ -32,7 +32,7 @@
     },
     "25-bilet": {
       "status": "ok",
-      "events": 9
+      "events": 10
     },
     "26-songkick": {
       "status": "ok",
@@ -52,7 +52,7 @@
     },
     "30-racecalendar": {
       "status": "ok",
-      "events": 4
+      "events": 5
     },
     "31-kalendarbyagane": {
       "status": "ok",
@@ -60,7 +60,7 @@
     },
     "32-sportenkalendar": {
       "status": "ok",
-      "events": 1
+      "events": 3
     },
     "33-kolodrum": {
       "status": "ok",

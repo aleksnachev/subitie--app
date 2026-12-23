@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T11:14:11.334Z",
+  "generatedAt": "2026-12-23T11:19:38.639Z",
   "demo": false,
-  "count": 147,
+  "count": 148,
   "events": [
     {
       "id": "vp-16124",
@@ -74,38 +74,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "vp-16113-16",
-      "title": "Укротяване на опърничавата",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-15T17:00:00.000Z",
-      "end": "2026-12-15T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/ukrotyavane-na-oparnichavata",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Уилям Шекспир",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-17",
-      "title": "Мартин, Данчо и майка им",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-15T17:00:00.000Z",
-      "end": "2026-12-15T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/martin-dancho-i-mayka-im",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "автор и режисьор Камен Донев",
-      "source": "Visit Plovdiv"
-    },
-    {
       "id": "vp-16113-18",
       "title": "Дреднаути. Пиеса за женска публика.",
       "category": "theatre",
@@ -169,22 +137,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "vp-16112-6",
-      "title": "Семирамида",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=552",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Опера – премиера",
-      "source": "Visit Plovdiv"
-    },
-    {
       "id": "vp-16113-21",
       "title": "Английски прозорец",
       "category": "theatre",
@@ -214,6 +166,22 @@
       "url": "https://dtp.bg/show/nirvana",
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "от Константин Илиев",
+      "source": "Visit Plovdiv"
+    },
+    {
+      "id": "vp-16112-6",
+      "title": "Семирамида",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-18T17:00:00.000Z",
+      "end": "2026-12-18T20:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=552",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "description": "Опера – премиера",
       "source": "Visit Plovdiv"
     },
     {
@@ -297,22 +265,6 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "vp-16112-8",
-      "title": "Лешникотрошачката",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-22T17:00:00.000Z",
-      "end": "2026-12-22T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Балет",
-      "source": "Visit Plovdiv"
-    },
-    {
       "id": "vp-16113-26",
       "title": "Арт",
       "category": "theatre",
@@ -326,6 +278,22 @@
       "url": "https://dtp.bg/show/art",
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "от Ясмина Реза",
+      "source": "Visit Plovdiv"
+    },
+    {
+      "id": "vp-16112-8",
+      "title": "Лешникотрошачката",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-22T17:00:00.000Z",
+      "end": "2026-12-22T20:00:00.000Z",
+      "venue": "Дом на културата „Борис Христов“",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=398",
+      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
+      "description": "Балет",
       "source": "Visit Plovdiv"
     },
     {
@@ -343,20 +311,6 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
       "description": "Деси Тенекеджиева и Йордан Камджалов",
       "source": "Visit Plovdiv"
-    },
-    {
-      "id": "op-19559",
-      "title": "Срещи на бизнеса в BNI Пловдив",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-23T06:00:00.000Z",
-      "end": "2026-12-23T09:00:00.000Z",
-      "venue": "ул. „Съединение“ 2",
-      "url": "https://opoznaiplovdiv.bg/listing/srestha-na-biznesa-v-bni-plovdiv-16-12-30-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/novoto-partnorstvo_-opoznaj-plovdiv-i-bni-768x432.png",
-      "source": "Опознай Пловдив"
     },
     {
       "id": "velo-velo-koledni-gps-risunki-sofiya-varna-burgas-plovdiv",
@@ -408,6 +362,23 @@
       "source": "Опознай Пловдив"
     },
     {
+      "id": "spk-8628",
+      "title": "Церемония \"Спортист на годината\" на Община Банско",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-29T03:00:00.000Z",
+      "end": "2026-12-29T05:00:00.000Z",
+      "venue": "Банско НЧ \"Никола Вапцаров\", Пловдив",
+      "address": "Банско",
+      "organizer": "Община Банско",
+      "url": "https://sportenkalendar.bg/sybitie/ceremonia-sportist-na-godinata-na-obsina-bansko-8628",
+      "image": "https://sportenkalendar.bg//uploads/events/banskosportistnagodina-6b2b7c6d1fe4f663423591.png",
+      "description": "Официална церемония по връчване на наградите ,,Спортист на годината” на Община Банско за 2026 година.\n\nЦеремонията ще се проведе на 29.12.2026г.\n\n/вторник/, в 17:00 часа, в големия салон на НЧ ,,Никола Вапцаров-1894”.",
+      "source": "Спортен календар"
+    },
+    {
       "id": "spk-8613",
       "title": "Локомотив Пловдив – Левски | НБЛ / баскетбол",
       "category": "basketball",
@@ -421,6 +392,20 @@
       "organizer": "БК Локомотив Пловдив",
       "url": "https://sportenkalendar.bg/sybitie/lokomotiv-plovdiv-levski-nbl-basketbol-8613",
       "source": "Спортен календар"
+    },
+    {
+      "id": "op-19559",
+      "title": "Срещи на бизнеса в BNI Пловдив",
+      "category": "other",
+      "ages": [
+        "all"
+      ],
+      "start": "2026-12-30T06:00:00.000Z",
+      "end": "2026-12-30T09:00:00.000Z",
+      "venue": "ул. „Съединение“ 2",
+      "url": "https://opoznaiplovdiv.bg/listing/srestha-na-biznesa-v-bni-plovdiv-16-12-30-12-2026/",
+      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/novoto-partnorstvo_-opoznaj-plovdiv-i-bni-768x432.png",
+      "source": "Опознай Пловдив"
     },
     {
       "id": "vp-16112-9",
@@ -604,6 +589,23 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "spk-/sybitie/sofia-trofi-s-stezanie-po-figurno-p-rzalane",
+      "title": "\"София Трофи\" - състезание по фигурно пързаляне",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-12T08:00:00.000Z",
+      "end": "2027-01-17T04:00:00.000Z",
+      "venue": "Зимен дворец на спорта, Пловдив",
+      "address": "кв.Студентски град, ул. &quot;Акад. Борис Стефанов&quot; София България, София",
+      "organizer": "Фондация София - Европейска столица на спорта",
+      "url": "https://sportenkalendar.bg/sybitie/sofia-trofi-s-stezanie-po-figurno-p-rzalane",
+      "image": "https://sportenkalendar.bg//uploads/events/dvre2c58lqc3levciyln646oonft4cbha7ob-y289n-2tymlk84sz71-9pua4bk7ohsnouy9s9lukcx-9utglbnoqcg59xb5nr4d2-ko-bsjt9gldwnm3oeilymzmngd-v3y29khbqaojcke7ysbuemcy4ypf-o-l62xu-mnid3-x-vnujlog0vv71oqlil-6b2a44829f885813074005.jpg",
+      "description": "От 12 до 17 януари 2027 г. Зимният дворец на спорта ще бъде домакин на международния турнир по фигурно пързаляне Sofia Trophy 2027, част от европейската състезателна верига European Criterium за деца и юноши.\n\nВ рамките на шест дни на леда ще се изявят фигуристи от различни възрастови категории, включително мъже, жени, юноши, девойки и танцови двойки.\n\nПредварителна програма:\n\n? 12 януари – акредитация на участниците и подготовка.\n\n? 13 януари – състезания и награждаване на най-малките фигуристи.\n\n? 14 януари – състезания в детските категории и кратка програма при Advanced Novice.\n\n? 15 януари – волна програма при Advanced Novice и кратки програми при юношите и девойките.\n\n? 16 януари – ритмични танци, волна програма при девойките и кратки програми при мъжете и жените.\n\n? 17 януари – волни танци, волни програми при юношите, мъжете и жените и награждаване на победителите.\n\nОрганизатори на",
+      "source": "Спортен календар"
+    },
+    {
       "id": "vp-16136-5",
       "title": "Нирвана",
       "category": "theatre",
@@ -749,23 +751,6 @@
       "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_127/small_Untitled%20design.jpg?f=46289",
       "description": "Подходящо за 14+ г.\nИграта на карти или играта на съдбата. Играта, в която жадуваме да спечелим и да се домогнем до щастие, любов, реализация, власт..",
       "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "entase-6b1fa94b139e2f8dfe0e5822",
-      "title": "The Queen of Spades",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-01-14T17:00:00.000Z",
-      "end": "2027-01-14T18:10:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 10 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a516ae3daea58e740f9cef",
-      "image": "https://img.entase.com/store/photos/4271/65a51694fe118ed58306e979/65a51694fe118ed58306e979_RL5p_371x519.jpg?v=1705318036",
-      "description": "С участието на: shtastie lyubov vlast IGRA zhelaniyata strast SpektakalZaVazrastni KuklenSpektakal Nagradi Pushkin Ina Bozhidarova Veselka Kuncheva Marieta Golomehova Hristo Namliev Stefan Vitanov Plamen Dimov Poli Hristova Mariya Pavlova Elin Stoyanova ZHivko Dzhuranov Velizar Evtimov Nataliya Vasileva Evdokiya Encheva Andrey Ivanov Eva Danailova/  Aleksandar Karamanov Viliana Dimitrova\nВъзраст: 14+\nПродължителност: 70 мин.",
-      "source": "Entase"
     },
     {
       "id": "vp-16138-3",
@@ -1263,6 +1248,23 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/656454768_1358600072969410_4959590982373355790_n.jpg",
       "description": "от Патрик Марбър",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "bilet-9345",
+      "title": "ЧАЙ ЗА ДВАМА | 22.01.2027 - Пловдив",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-22T17:00:00.000Z",
+      "end": "2027-01-22T20:00:00.000Z",
+      "venue": "Театър “Хамелеон” - Център за изкуство и култура",
+      "address": "район Централен, ул. \"Екзарх Йосиф\" 16, Пловдив",
+      "organizer": "Ателие 47 ООД",
+      "url": "https://bilet.bg/bg/events/chay-za-dvama-22012027-plovdiv-9345",
+      "image": "https://panel.bilet.bg/media/events/1ea5b6a3228283496b1a6f14913f0731.png",
+      "description": "ЧАЙ ЗА ДВАМА Двама души, една среща и история, която все още не съществува. 📅 Дата & Час 22 ЯНУАРИ | 19:00 ч. 🎭 Локация ТЕАТЪР \"ХАМЕЛЕОН\", ПЛОВДИВ ✨ Формат ИМПРОВИЗАЦИОНЕН ТЕАТЪР В този спектакъл няма сценарий. Няма предварително написани реплики и подготвена режисурa. Има двама актьори и зрители. Между тях предстои да се роди една откровена история на момента. Вие задавате първите щрихи на техните персонажи. После актьорите ни отвеждат спонтанно там, където и те не са планирали да стигнат. Може да се смеем. Може да замълчим. Може и да плачем. Може да срещнем цяла вселена от образи в двама души. А може би, без да усетим, ще се припознаем в тях и ще се замислим дълбоко за собственото си съществуване. Нито една реплика не е написана предварително. Но и нито една среща не е случайна. Тази история ще се случи само веднъж. Заповядайте на чай. Останалото е импровизация. _____________________",
+      "source": "bilet.bg"
     },
     {
       "id": "pp-513-20271231030",
@@ -1873,6 +1875,24 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/bca72520fe816ea9f7bcb433ae1ee1ed917195f6d4e02fe64c355e89d70c6925.jpeg&w=1500",
       "description": "Симфоничен концерт",
       "source": "Опера Пловдив"
+    },
+    {
+      "id": "entase-6b1fde2bd12ae8ed390c8355",
+      "title": "Momo, or Life Ahead",
+      "category": "theatre",
+      "ages": [
+        "18-40",
+        "40plus"
+      ],
+      "start": "2027-02-11T17:00:00.000Z",
+      "end": "2027-02-11T18:10:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/678e1386bb1a475dcd01e3cd",
+      "image": "https://img.entase.com/store/photos/4864/67bee42c70c1f45e2b02ca53/67bee42c70c1f45e2b02ca53_LQLH_371x519.jpg?v=1740563500",
+      "description": "С участието на: Monospektakal SpektakalZaVazrastni Dimitar Nikolov - SHablata\nВъзраст: 18+\nПродължителност: 70 мин.",
+      "source": "Entase"
     },
     {
       "id": "sk-43554949",
