@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T11:19:38.639Z",
+  "generatedAt": "2026-12-24T11:19:02.345Z",
   "demo": false,
-  "count": 148,
+  "count": 146,
   "events": [
     {
       "id": "vp-16124",
@@ -71,38 +71,6 @@
       "url": "https://www.visitplovdiv.com/bg/node/16132",
       "image": "https://www.visitplovdiv.com/sites/default/files/%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%BD%D0%B0.jpeg",
       "description": "\r\n\r\nНа 10 декември от 18:00 часа ще бъде открита традиционната Годишна изложба на Дружеството на пловдивските художници (ДПХ) – едно от най-значимите събития в културния календар на града. Експозицията ще представи творчеството на около 100 автори с близо 140 произведения в различни жанрове и техники – живопис, графика, скулптура, рисунки и N-форми.\n\r\nИзложбата предлага многолик поглед към съвременното визуално изкуство в Пловдив и творческите търсения на местната художествена общност.\n\r\nВ рамките на официалното откриване ще бъдат връчени традиционните годишни награди на ДПХ в различни категории, наградата на Кмета на Пловдив, както и специалната материална награда, осигурена от „Маестро Пан“.\n\n\r\n\r\nИзложбата се реализира с подкрепата на Община Пловдив и е част от Културния календар на града за 2026 г.",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-18",
-      "title": "Дреднаути. Пиеса за женска публика.",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-16T17:00:00.000Z",
-      "end": "2026-12-16T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/drednauti",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Евгений Гришковец",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-19",
-      "title": "Записки по българските въстания",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-16T17:00:00.000Z",
-      "end": "2026-12-16T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/zapiski-po-bulgarskite-vuztaniq",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "по мотиви от творбата на Захари Стоянов",
       "source": "Visit Plovdiv"
     },
     {
@@ -340,7 +308,7 @@
       "end": "2026-12-26T00:00:00.000Z",
       "venue": "Plovdiv Event Center",
       "address": "Източни казарми, бул. \"Санкт Петербург\" 131, 4017 Пловдив, Пловдив",
-      "price": "16.07 EUR",
+      "price": "16.54 EUR",
       "organizer": "Фобия Мюзик Еоод",
       "url": "https://bilet.bg/bg/events/xmas-with-christian-craken-vasco-ug-chris-bau-plovdiv-event-center-9218",
       "image": "https://panel.bilet.bg/media/events/ae54df2ec2054906c623c4f42848933d.png",
