@@ -7,7 +7,7 @@
 ```
 GitHub (този repo) ──push──► Netlify ──► приложението на телефоните
        ▲
-       └── GitHub Actions всеки ден в 06:00: събира събитията → data/events.json → commit
+       └── GitHub Actions всяка неделя сутрин: събира събитията → data/events.json → commit
 ```
 
 - **Без база данни.** Профилът и любимите се пазят само на телефона на потребителя (localStorage).
@@ -26,7 +26,7 @@ GitHub (този repo) ──push──► Netlify ──► приложени�
 | `data/events.json` | **Генериран файл** — това чете приложението. Не го редактирайте на ръка. |
 | `scripts/build-events.mjs` | Събира всички източници → `events.json` |
 | `scripts/sources/` | Един файл = един източник: `20-visitplovdiv` (култура), `22-opoznaiplovdiv` (култура, бизнес), `30-racecalendar` и `31-kalendarbyagane` (бягане). `21-eventim` е изключен (чака разрешение). `10-example-site` е шаблон за нов. |
-| `.github/workflows/update-events.yml` | Дневното автоматично обновяване |
+| `.github/workflows/update-events.yml` | Автоматичното обновяване всяка неделя сутрин (GitHub закъснява, затова има няколко опита; обновява само първият в неделя) |
 | `docs/IZTOCHNICI.md` | **Всички източници по категории: кое работи, кое не и защо + как да разпознавате подходящи сайтове** |
 
 ## Правила за събитията

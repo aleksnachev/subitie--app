@@ -2,7 +2,11 @@ name: Обнови събитията
 
 on:
   schedule:
-    - cron: "0 4 * * *"   # всеки ден в 06:00 българско време (04:00 UTC)
+    # Веднъж седмично, в неделя сутрин. GitHub закъснява с 1–20 часа, затова има няколко
+    # опита (часовете са UTC); само първият, който се падне в неделя, обновява —
+    # виж scripts/should-update.mjs.
+    - cron: "17 10,13,16,19,22 * * 6"
+    - cron: "17 1,4 * * 0"
   workflow_dispatch:       # бутон „Run workflow“ в таб Actions за ръчно пускане
   push:
     paths:
@@ -12,32 +16,47 @@ on:
 permissions:
   contents: write
 
+# Да не вървят две обновявания от един вид едновременно
+concurrency:
+  group: update-events-${{ github.event_name }}
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: scripts/package-lock.json
+      - name: Време ли е за седмичното обновяване?
+        id: guard
+        if: github.event_name == 'schedule'
+        run: node scripts/should-update.mjs
       - name: Инсталирай Playwright (браузър за JavaScript сайтове като Ticketstation)
+        if: github.event_name != 'schedule' || steps.guard.outputs.run == 'true'
         working-directory: scripts
         run: npm ci --no-fund --no-audit
       - name: Кеширай браузъра
+        if: github.event_name != 'schedule' || steps.guard.outputs.run == 'true'
         uses: actions/cache@v4
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ hashFiles('scripts/package-lock.json') }}
       - name: Изтегли Chromium
+        if: github.event_name != 'schedule' || steps.guard.outputs.run == 'true'
         working-directory: scripts
         run: npx playwright install --with-deps chromium
       - name: Събери събитията
+        if: github.event_name != 'schedule' || steps.guard.outputs.run == 'true'
         run: node scripts/build-events.mjs
         env:
           SHEET_CSV_URL: ${{ vars.SHEET_CSV_URL }}
       - name: Запиши, ако има промени
+        if: github.event_name != 'schedule' || steps.guard.outputs.run == 'true'
         run: |
           if git diff --quiet data/events.json data/status.json; then
             echo "Няма промени."

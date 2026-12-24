@@ -4,16 +4,17 @@
  *
  *   node scripts/build-events.mjs
  *
- * Пуска се автоматично всеки ден от GitHub Actions (.github/workflows/update-events.yml).
+ * Пуска се автоматично всяка неделя сутрин от GitHub Actions (.github/workflows/update-events.yml).
  * Ако events.json се промени, GitHub Action-ът го commit-ва и Netlify публикува наново.
  *
  * Всеки източник е отделен файл в scripts/sources/ и връща масив от „сурови“ събития.
  * Тук те се уеднаквяват, премахват се дубликати и стари събития.
  */
-import { writeFile, readdir } from "node:fs/promises";
+import { writeFile, readFile, readdir } from "node:fs/promises";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 import { normalize, dedupe } from "./lib/normalize.mjs";
+import { carryOver } from "./lib/carry-over.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "data", "events.json");
@@ -23,6 +24,7 @@ const sourcesDir = path.join(ROOT, "scripts", "sources");
 const files = (await readdir(sourcesDir)).filter((f) => f.endsWith(".mjs")).sort();
 
 const all = [];
+const failedSources = new Set(); // дали са грешка или 0 събития
 const status = {}; // data/status.json — кой източник колко събития е дал и какви грешки е имал
 for (const file of files) {
   const mod = await import(pathToFileURL(path.join(sourcesDir, file)).href);
@@ -38,10 +40,12 @@ for (const file of files) {
     const ok = raw.map((r) => normalize(r, mod.sourceName || file)).filter(Boolean);
     console.log(`✓  ${file}: ${ok.length} събития`);
     all.push(...ok);
+    if (!ok.length) failedSources.add(mod.sourceName || file);
     status[name] = { status: "ok", events: ok.length };
   } catch (e) {
     // Един счупен източник не трябва да спира останалите
     console.warn(`✗  ${file}: ${e.message}`);
+    failedSources.add(mod.sourceName || file);
     status[name] = { status: "грешка", error: e.message.slice(0, 300) };
   } finally {
     console.warn = origWarn;
@@ -54,7 +58,12 @@ for (const file of files) {
 await (await import("./lib/browser.mjs")).closeBrowser();
 
 const cutoff = Date.now() - KEEP_AFTER_END_DAYS * 86400000;
-const events = dedupe(all)
+let previous = [];
+try { previous = JSON.parse(await readFile(OUT, "utf8")).events || []; } catch {}
+const kept = carryOver(previous, all, { now: Date.now(), cutoff, failedSources });
+console.log(`↺  запазени от предишното обновяване: ${kept.length}`);
+
+const events = dedupe([...all, ...kept])
   .filter((e) => new Date(e.end).getTime() >= cutoff)
   .sort((a, b) => a.start.localeCompare(b.start));
 

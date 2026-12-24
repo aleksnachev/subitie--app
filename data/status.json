@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:19:02.345Z",
+  "generatedAt": "2026-12-24T12:18:35.334Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -75,11 +75,8 @@
       "events": 7
     },
     "36-interactive-tennis": {
-      "status": "грешка",
-      "error": "Сайтът отказа достъп (403) — не заобикаляме",
-      "warnings": [
-        "✗  36-interactive-tennis.mjs: Сайтът отказа достъп (403) — не заобикаляме"
-      ]
+      "status": "ok",
+      "events": 1
     },
     "37-rowing": {
       "status": "ok",
