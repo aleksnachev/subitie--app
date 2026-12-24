@@ -14,7 +14,7 @@ const unwrap = (v) => Array.isArray(v)
 // Английските имена на места от сайта → български
 const PLACES = [
   [/Stadium Plovdiv/i, "Стадион „Пловдив“"], [/Plovdiv Province|Пловдивска област/i, ""],
-  [/Plovdiv/g, "Пловдив"], [/Asenovgrad/g, "Асеновград"], [/Karlovo/g, "Карлово"],
+  [/Plovdiv Rowing Canal( \(Гребна база\))?/i, "Гребна база"], [/Plovdiv/g, "Пловдив"], [/Asenovgrad/g, "Асеновград"], [/Karlovo/g, "Карлово"],
   [/Hisarya/g, "Хисаря"], [/,\s*България$/, ""],
 ];
 function bgPlace(s = "") {
@@ -34,7 +34,9 @@ export default async function () {
   const weekAgo = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10).replace(/-/g, "");
   const out = [];
   for (const r of rows) {
-    const p = r.payload || {};
+    // От декември 2026 името, видът и дистанциите са в race_translations, а не в payload
+    const tr = (r.race_translations || []).find((t) => t.locale === "bg") || r.race_translations?.[0] || {};
+    const p = { website: r.website, type: r.race_type, ...r.payload, ...tr };
     // Най-близката дата, която не е отминала с повече от седмица
     const next = (r.race_dates || []).filter(([, to]) => to >= weekAgo).sort((a, b) => a[0].localeCompare(b[0]))[0];
     if (!next || !p.name) continue;
@@ -56,11 +58,13 @@ export default async function () {
       description: [
         p.type_local ? `Вид: ${p.type_local}` : "",
         typeof p.distance_verbose === "string" ? `Дистанции: ${p.distance_verbose}` : "",
-        tentative ? "⚠ Ориентировъчна дата (по миналогодишното издание) — проверете при организатора." : "",
+        tentative ? "⚠ Датата може да е ориентировъчна — проверете при организатора." : "",
       ].filter(Boolean).join("\n"),
       tentative: tentative || undefined,
       source: sourceName,
     });
   }
+  // Има състезания на страницата, но не разчетохме нито едно → сайтът е сменил структурата си
+  if (rows.length && !out.length) throw new Error(`${rows.length} състезания на страницата, 0 разчетени — сменена структура`);
   return out;
 }
