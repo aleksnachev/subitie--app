@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T12:23:04.225Z",
+  "generatedAt": "2026-12-24T12:27:36.858Z",
   "demo": false,
-  "count": 155,
+  "count": 164,
   "events": [
     {
       "id": "vp-16124",
@@ -629,7 +629,7 @@
     {
       "id": "spk-8628",
       "title": "Церемония \"Спортист на годината\" на Община Банско",
-      "category": "sport-other",
+      "category": "classical",
       "ages": [
         "all"
       ],
@@ -2362,6 +2362,22 @@
       "source": "Endurance.bg"
     },
     {
+      "id": "kb-natsionalen_shampionat_10_000m_pista-20270424",
+      "title": "Национален шампионат 10 000м - писта",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-04-23T21:00:00.000Z",
+      "end": "2027-04-24T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Хисаря",
+      "url": "https://bfla.org",
+      "description": "Вид: Друго\nДистанции: 10 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
       "id": "end-asenovgradski-bairi",
       "title": "Асеновградски баири 2027",
       "category": "running",
@@ -2411,6 +2427,38 @@
       "url": "https://opoznaiplovdiv.bg/listing/the-fun-halm-2027/",
       "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/07/the-fun-halm-2027-768x403.jpg",
       "source": "Опознай Пловдив"
+    },
+    {
+      "id": "kb-mezhdunaroden_turnir_plovdiv-20270522",
+      "title": "Международен турнир \"Пловдив\"",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-05-21T21:00:00.000Z",
+      "end": "2027-05-22T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Стадион „Пловдив“, Пловдив",
+      "url": "https://sportenkalendar.bg/sybitie/mezdunaroden-turnir-plovdiv-4798",
+      "description": "Вид: Писта\nДистанции: 1500 метра, 0.8 km, 0.4 km, 0.2 km, 0.1 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
+      "id": "kb-memorial_iordanka_arizanova-20270529",
+      "title": "Мемориал \"Йорданка Аризанова\"",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-05-28T21:00:00.000Z",
+      "end": "2027-05-29T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Пловдив",
+      "url": "https://www.atletikabg.com/2025/10/05/%D1%88%D0%B0%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B8-%D0%B1%D1%8F%D0%B3%D0%B0%D1%85%D0%B0-%D0%B2-%D0%BF%D0%B0%D0%BC%D0%B5%D1%82-%D0%BD%D0%B0-%D0%B9%D0%BE%D1%80%D0%B4%D0%B0%D0%BD%D0%BA%D0%B0-%D0%B0%D1%80/",
+      "description": "Вид: Друго\nДистанции: 0.8 km, 0.4 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
     },
     {
       "id": "ts-25990",
@@ -2556,6 +2604,86 @@
       "source": "Songkick"
     },
     {
+      "id": "kb-natsionalen_shampionat_po_shoseini_biaganiia-20270731",
+      "title": "Национален шампионат по шосейни бягания",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-07-30T21:00:00.000Z",
+      "end": "2027-07-31T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Пловдив",
+      "url": "https://www.atletikabg.com/2025/02/13/%D0%BF%D1%8A%D1%80%D0%B2%D0%B8%D1%8F%D1%82-%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%B5%D0%BD-%D1%88%D0%B0%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD%D0%B0%D1%82-%D0%BF%D0%BE-%D1%88%D0%BE%D1%81%D0%B5/",
+      "description": "Вид: Друго\nДистанции: 10 km, 5 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
+      "id": "kb-shoseini_biaganiia_plovdiv_2026_1_milia-20270731",
+      "title": "ШОСЕЙНИ БЯГАНИЯ ПЛОВДИВ - 1 миля",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-07-30T21:00:00.000Z",
+      "end": "2027-07-31T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Гребният канал, Пловдив",
+      "url": "https://skactive2013.com/road-running-plovdiv/",
+      "description": "Вид: Шосейно бягане\nДистанции: 1.61 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
+      "id": "kb-khisaria_r_n-20270815",
+      "title": "Хисаря рън",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-08-14T21:00:00.000Z",
+      "end": "2027-08-15T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Хисаря",
+      "url": "https://medianews.bg/bg/a/miroslav-spasov-ot-sk-atlet-mezdra-specheli-byaganeto-v-khisarya",
+      "description": "Вид: Друго\nДистанции: 7.8 km, 1500 метра\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
+      "id": "kb-decathlon_persenk_ultra_2026-20270820",
+      "title": "DECATHLON Persenk Ultra",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-08-19T21:00:00.000Z",
+      "end": "2027-08-20T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Асеновград",
+      "url": "https://persenk-ultra.com/",
+      "description": "Вид: Трейл\nДистанции: 100 km, 80 km, 50 km, 25 km, 20 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
+      "id": "kb-voaiazh_blagotvoritelen_kros_sreshchu_raka-20271002",
+      "title": "ВОАЯЖ - благотворителен Крос срещу Рака",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-10-01T21:00:00.000Z",
+      "end": "2027-10-02T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Гребна база, Пловдив",
+      "url": "https://tracksport.live/e/voaiaz-blagotvoritelen-kros-sreshhu-raka",
+      "description": "Вид: Друго\nДистанции: 5 km, 2.5 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
+    },
+    {
       "id": "end-balkaniada-sky-race",
       "title": "Балканиада Скай Рейс 2027",
       "category": "running",
@@ -2573,6 +2701,22 @@
       "image": "https://ffezqqsnllijfqwagwxt.supabase.co/storage/v1/object/public/race-images/races/balkaniada-sky-race.webp?v=eb1026bb",
       "description": "Вид: Планинско бягане\nДистанции: 44 км, 27 км, 12 км, 3,8 км\nСкайрънинг състезание по южните склонове на Централен Балкан над Карлово и Сопот, провеждано от 2020 г. През 2025 г. беше домакин на световното първенство по скайрънинг за ветерани.",
       "source": "Endurance.bg"
+    },
+    {
+      "id": "kb-liebherr_business_run_plovdiv-20271003",
+      "title": "LIEBHERR Business Run Plovdiv",
+      "category": "running",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-10-02T21:00:00.000Z",
+      "end": "2027-10-03T20:59:00.000Z",
+      "allDay": true,
+      "tentative": true,
+      "venue": "Пловдив",
+      "url": "https://plovdiv.businessrun.bg/en/",
+      "description": "Вид: Друго\nДистанции: 4 km\n⚠ Датата може да е ориентировъчна — проверете при организатора.",
+      "source": "Календар Бягане"
     }
   ]
 }

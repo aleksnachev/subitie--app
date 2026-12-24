@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:23:04.225Z",
+  "generatedAt": "2026-12-24T12:27:36.858Z",
   "sources": {
     "01-manual": {
       "status": "ok",
@@ -59,7 +59,7 @@
     },
     "31-kalendarbyagane": {
       "status": "ok",
-      "events": 0
+      "events": 16
     },
     "32-sportenkalendar": {
       "status": "ok",
