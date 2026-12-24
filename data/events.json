@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T12:18:35.334Z",
+  "generatedAt": "2026-12-24T12:23:04.225Z",
   "demo": false,
-  "count": 156,
+  "count": 155,
   "events": [
     {
       "id": "vp-16124",
@@ -629,7 +629,7 @@
     {
       "id": "spk-8628",
       "title": "Церемония \"Спортист на годината\" на Община Банско",
-      "category": "classical",
+      "category": "sport-other",
       "ages": [
         "all"
       ],
@@ -788,8 +788,8 @@
     },
     {
       "id": "entase-6b1a752d26a307ba6b06bac4",
-      "title": "Грозното малко пате",
-      "category": "puppet",
+      "title": "The Ugly Little Duckling",
+      "category": "theatre",
       "ages": [
         "all"
       ],
@@ -800,7 +800,7 @@
       "price": "от 7 €",
       "url": "https://www.entase.com/@theaterchameleon/productions/6b1a74e34760c6481f09ddce",
       "image": "https://img.entase.com/store/photos/6061/6b1a74b104bfc92a6903a767/6b1a74b104bfc92a6903a767_l6a7_480x673.jpg?v=1796895921",
-      "description": "С участието на: Мария Банова Димо Стоянов детскопредставление Куклено КУКЛЕНТЕАТЪР КукленаПостановка КукленСпектакъл ТеатърЗаДеца СпектакълЗаДеца куклентеатързадеца\nПродължителност: 40 мин.",
+      "description": "С участието на: Mariya Banova Dimo Stoyanov detskopredstavlenie Kukleno KUKLENTEATaR KuklenaPostanovka KuklenSpektakal TeatarZaDetsa SpektakalZaDetsa kuklenteatarzadetsa\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
@@ -821,8 +821,8 @@
     },
     {
       "id": "entase-6b1921acd134e3bd620f95b7",
-      "title": "Лече-Буболече",
-      "category": "puppet",
+      "title": "Little Buggy-Wuggy",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -834,7 +834,7 @@
       "price": "от 7 €",
       "url": "https://www.entase.com/@theaterchameleon/productions/6ad1ae3156bfd7185a029337",
       "image": "https://img.entase.com/store/photos/1971/6ad1ad19acd78a3f6404882f/6ad1ad19acd78a3f6404882f_zdiy_480x673.jpg?v=1792126233",
-      "description": "С участието на: Георги Авгарски Вивалди ТЕАТЪР КУКЛЕНТЕАТЪР ДраматиченТеатърСтоянБъчваров ДетскиТеатър семеентеатър СемеенСпектакъл ЗаДеца ДЕЦА куклен ПиесаЗаДеца\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "description": "С участието на: Georgi Avgarski Vivaldi TEATaR KUKLENTEATaR DramatichenTeatarStoyanBachvarov DetskiTeatar semeenteatar SemeenSpektakal ZaDetsa DETSA kuklen PiesaZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
@@ -951,6 +951,23 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "entase-6b129e67c3350c1bb700f5b9",
+      "title": "We Got a Little Carried Away",
+      "category": "theatre",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-13T17:00:00.000Z",
+      "end": "2027-01-13T18:30:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "address": "ул. „Гладстон“ 15",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dkthaskovo/productions/6aec8e3fffa10bcebc053833",
+      "image": "https://img.entase.com/store/photos/5185/6afc28e5d970bec53a03746d/6afc28e5d970bec53a03746d_r4pT_480x673.jpg?v=1794910437",
+      "description": "С участието на: MayaBezhanska Toncho Tokmakchiev Elin Rahnev Fanki Steliyan Nikolov Dobriela Popova Nikoleta Malcheva Mariya Bankova\nПродължителност: 90 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "vp-16136-8",
       "title": "Капан за самотен мъж",
       "category": "theatre",
@@ -1000,8 +1017,8 @@
     },
     {
       "id": "entase-6b1fa94b139e2f8dfe0e5822",
-      "title": "Дама Пика",
-      "category": "puppet",
+      "title": "The Queen of Spades",
+      "category": "theatre",
       "ages": [
         "all"
       ],
@@ -1012,7 +1029,7 @@
       "price": "от 10 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65a516ae3daea58e740f9cef",
       "image": "https://img.entase.com/store/photos/4271/65a51694fe118ed58306e979/65a51694fe118ed58306e979_RL5p_371x519.jpg?v=1705318036",
-      "description": "С участието на: щастие любов власт ИГРА желанията страст СпектакълЗаВъзрастни КукленСпектакъл Награди Пушкин Ина Божидарова Веселка Кунчева Мариета Голомехова Христо Намлиев Стефан Витанов Пламен Димов Поли Христова Мария Павлова Елин Стоянова Живко Джуранов Велизар Евтимов Наталия Василева Евдокия Енчева Андрей Иванов Ева Данаилова/  Александър Караманов Вилиана Димитрова\nВъзраст: 14+\nПродължителност: 70 мин.",
+      "description": "С участието на: shtastie lyubov vlast IGRA zhelaniyata strast SpektakalZaVazrastni KuklenSpektakal Nagradi Pushkin Ina Bozhidarova Veselka Kuncheva Marieta Golomehova Hristo Namliev Stefan Vitanov Plamen Dimov Poli Hristova Mariya Pavlova Elin Stoyanova ZHivko Dzhuranov Velizar Evtimov Nataliya Vasileva Evdokiya Encheva Andrey Ivanov Eva Danailova/  Aleksandar Karamanov Viliana Dimitrova\nВъзраст: 14+\nПродължителност: 70 мин.",
       "source": "Entase"
     },
     {
@@ -1048,9 +1065,27 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "entase-6af594679b47a2c3d4026c20",
+      "title": "The Queen’s Profession",
+      "category": "theatre",
+      "ages": [
+        "18-40",
+        "40plus"
+      ],
+      "start": "2027-01-15T18:00:00.000Z",
+      "end": "2027-01-15T19:20:00.000Z",
+      "venue": "Театър Хенд",
+      "address": "бул. „Руски“ 18",
+      "price": "от 15 €",
+      "url": "https://www.entase.com/@handtheatre/productions/6af593d8f5c6a2746203b323",
+      "image": "https://img.entase.com/store/photos/3792/6af593b3167596428e029f40/6af593b3167596428e029f40_KWqv_480x673.jpg?v=1794479027",
+      "description": "С участието на: Pixxie Dust drag shou\nВъзраст: 18+\nПродължителност: 80 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "entase-6b1fad78dad584b0d0011503",
-      "title": "Дядовата ръкавичка",
-      "category": "puppet",
+      "title": "Grandpa’s Mitten",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1062,13 +1097,13 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
       "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
-      "description": "С участието на: КукленСпектакъл СемеенСпектакъл ДетскиСпектакъл Димитър Николов - Шаблата Мария Йорданова Вилиана Димитрова\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b1fad794bdef7221905e11f",
-      "title": "Дядовата ръкавичка",
-      "category": "puppet",
+      "title": "Grandpa’s Mitten",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1080,7 +1115,7 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/671253c765262c0495055c7b",
       "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
-      "description": "С участието на: КукленСпектакъл СемеенСпектакъл ДетскиСпектакъл Димитър Николов - Шаблата Мария Йорданова Вилиана Димитрова\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
@@ -1109,7 +1144,7 @@
       "start": "2027-01-16T17:00:00.000Z",
       "end": "2027-01-16T20:00:00.000Z",
       "venue": "Военен клуб - Пловдив",
-      "price": "от 38 €",
+      "price": "от 40 €",
       "url": "https://feverup.com/m/349884",
       "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/a6458ad6-1ab5-11f0-ae39-428e7df71db3.jpg",
       "source": "Fever"
@@ -1131,7 +1166,7 @@
     },
     {
       "id": "entase-6b1faee5f8fd658c6c0b2d5c",
-      "title": "Принцесата и граховото зърно",
+      "title": "The Princess and the Pea",
       "category": "theatre",
       "ages": [
         "all",
@@ -1144,13 +1179,13 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/6af435b074cc42e8a0085025",
       "image": "https://img.entase.com/store/photos/0023/6af434638f60e991de077b2b/6af434638f60e991de077b2b_iVIK_480x673.jpg?v=1794389091",
-      "description": "С участието на: Х. К. Андерсен Елица Матева Ана-Мария Пламенова Андрей Иванов Ламбрети Колев Мария Павлова\nВъзраст: 3+\nПродължителност: 45 мин.",
+      "description": "С участието на: H. K. Andersen Elitsa Mateva Ana-Mariya Plamenova Andrey Ivanov Lambreti Kolev Mariya Pavlova\nВъзраст: 3+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b1921f4847a2447d60d4cb9",
-      "title": "Новите дрехи на царя",
-      "category": "puppet",
+      "title": "The Emperor’s New Clothes",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1162,12 +1197,12 @@
       "price": "от 7 €",
       "url": "https://www.entase.com/@theaterchameleon/productions/6ad22fed15292ea5d80e9469",
       "image": "https://img.entase.com/store/photos/3363/6ad22fa02169d448d102200b/6ad22fa02169d448d102200b_2LaX_480x673.jpg?v=1792159648",
-      "description": "С участието на: Ханс Кристиан Андерсен Йохан Себастиан Бах Приказка МузикалнаПриказка кукли КУКЛЕНТЕАТЪР ПРЕДСТАВЛЕНИЕ ПредставлениеЗаДеца куклентеатързадеца Семеен ПредставелениеЗаМалкиИГолеми СемеенСпектакъл ТеатърХамелеон ЗаДеца КукленаПостановка\nВъзраст: 4+\nПродължителност: 40 мин.",
+      "description": "С участието на: Hans Kristian Andersen Yohan Sebastian Bah Prikazka MuzikalnaPrikazka kukli KUKLENTEATaR PREDSTAVLENIE PredstavlenieZaDetsa kuklenteatarzadetsa Semeen PredstavelenieZaMalkiIGolemi SemeenSpektakal TeatarHameleon ZaDetsa KuklenaPostanovka\nВъзраст: 4+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b1faee622fc29fd870c166a",
-      "title": "Принцесата и граховото зърно",
+      "title": "The Princess and the Pea",
       "category": "theatre",
       "ages": [
         "all",
@@ -1180,7 +1215,7 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/6af435b074cc42e8a0085025",
       "image": "https://img.entase.com/store/photos/0023/6af434638f60e991de077b2b/6af434638f60e991de077b2b_iVIK_480x673.jpg?v=1794389091",
-      "description": "С участието на: Х. К. Андерсен Елица Матева Ана-Мария Пламенова Андрей Иванов Ламбрети Колев Мария Павлова\nВъзраст: 3+\nПродължителност: 45 мин.",
+      "description": "С участието на: H. K. Andersen Elitsa Mateva Ana-Mariya Plamenova Andrey Ivanov Lambreti Kolev Mariya Pavlova\nВъзраст: 3+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
@@ -1345,8 +1380,8 @@
     },
     {
       "id": "entase-6b1faf921c6383486b02f3f6",
-      "title": "Малкият принц",
-      "category": "puppet",
+      "title": "The Little Prince",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1358,7 +1393,7 @@
       "price": "от 10 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65a5343d744104fd990e7b22",
       "image": "https://img.entase.com/store/photos/9515/65a5341aeea78c034d07c0bd/65a5341aeea78c034d07c0bd_wdMy_371x519.jpg?v=1705325594",
-      "description": "С участието на: Стоян Дойчев Живко Джуранов Вилиана Димитрова Наталия Василева СемеенСпектакъл КУКЛЕНТЕАТЪР Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
+      "description": "С участието на: Stoyan Doychev ZHivko Dzhuranov Viliana Dimitrova Nataliya Vasileva SemeenSpektakal KUKLENTEATaR Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
       "source": "Entase"
     },
     {
@@ -1428,8 +1463,8 @@
     },
     {
       "id": "entase-6b1fafe6ecad9f7f820c9a0b",
-      "title": "Доктор Дулитъл",
-      "category": "puppet",
+      "title": "Doctor Dolittle",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1441,13 +1476,13 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/678e0ff7ca5f9b03e7039d9c",
       "image": "https://img.entase.com/store/photos/2783/6798c95aff3855b86b00a32b/6798c95aff3855b86b00a32b_sMec_371x519.jpg?v=1738066266",
-      "description": "С участието на: ДетскиСпектакъл ЗаДецата КукленСпектакъл СемеенСпектакъл Велизар Евтимов Елин Стоянова Андрей Иванов Ламбрети Колев Евдокия Енчева\nВъзраст: 6+\nПродължителност: 45 мин.",
+      "description": "С участието на: DetskiSpektakal ZaDetsata KuklenSpektakal SemeenSpektakal Velizar Evtimov Elin Stoyanova Andrey Ivanov Lambreti Kolev Evdokiya Encheva\nВъзраст: 6+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b2302cc067a99e0ea0911d9",
-      "title": "Хитранка Лисанка",
-      "category": "puppet",
+      "title": "Sly Lisanka the Fox",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1459,13 +1494,13 @@
       "price": "от 7 €",
       "url": "https://www.entase.com/@theaterchameleon/productions/6b23029d5d2880d4ed010737",
       "image": "https://img.entase.com/store/photos/8099/6b23023cfbcd1da6380f3ee9/6b23023cfbcd1da6380f3ee9_AE8H_480x673.jpg?v=1797456444",
-      "description": "С участието на: народни приказки ТЕАТЪР куклен КукленаПостановка КукленСпектакъл КУКЛЕНТЕАТЪР куклентеатързадеца ДетскиТеатър кукленспекткъл ТеатърХамелеон ТеатърЗаДеца\nВъзраст: 3+\nПродължителност: 45 мин.",
+      "description": "С участието на: narodni prikazki TEATaR kuklen KuklenaPostanovka KuklenSpektakal KUKLENTEATaR kuklenteatarzadetsa DetskiTeatar kuklenspektkal TeatarHameleon TeatarZaDetsa\nВъзраст: 3+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b1fafe61c6383486b02f3fc",
-      "title": "Доктор Дулитъл",
-      "category": "puppet",
+      "title": "Doctor Dolittle",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1477,7 +1512,7 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/678e0ff7ca5f9b03e7039d9c",
       "image": "https://img.entase.com/store/photos/2783/6798c95aff3855b86b00a32b/6798c95aff3855b86b00a32b_sMec_371x519.jpg?v=1738066266",
-      "description": "С участието на: ДетскиСпектакъл ЗаДецата КукленСпектакъл СемеенСпектакъл Велизар Евтимов Елин Стоянова Андрей Иванов Ламбрети Колев Евдокия Енчева\nВъзраст: 6+\nПродължителност: 45 мин.",
+      "description": "С участието на: DetskiSpektakal ZaDetsata KuklenSpektakal SemeenSpektakal Velizar Evtimov Elin Stoyanova Andrey Ivanov Lambreti Kolev Evdokiya Encheva\nВъзраст: 6+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
@@ -1514,8 +1549,8 @@
     },
     {
       "id": "entase-6b1fb06aecad9f7f820c9a30",
-      "title": "Храбрият дървар",
-      "category": "puppet",
+      "title": "The Brave Woodcutter",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1527,13 +1562,13 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65d309cad55ec5492b0c54bc",
       "image": "https://img.entase.com/store/photos/6558/65fbe41c3c137ce688036150/65fbe41c3c137ce688036150_89YI_371x519.jpg?v=1711006748",
-      "description": "С участието на: КукленСпектакъл СемеенСпектакъл Йордан Стоянов Ана-Мария Пламенова Мария Йорданова\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal Yordan Stoyanov Ana-Mariya Plamenova Mariya Yordanova\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b1fb06b3d329404b401dce7",
-      "title": "Храбрият дървар",
-      "category": "puppet",
+      "title": "The Brave Woodcutter",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1545,7 +1580,7 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65d309cad55ec5492b0c54bc",
       "image": "https://img.entase.com/store/photos/6558/65fbe41c3c137ce688036150/65fbe41c3c137ce688036150_89YI_371x519.jpg?v=1711006748",
-      "description": "С участието на: КукленСпектакъл СемеенСпектакъл Йордан Стоянов Ана-Мария Пламенова Мария Йорданова\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal Yordan Stoyanov Ana-Mariya Plamenova Mariya Yordanova\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
@@ -1694,7 +1729,7 @@
     },
     {
       "id": "entase-6b1fb0cbecad9f7f820c9a43",
-      "title": "ПУК по Валери Петров",
+      "title": "Puk by Valeri Petrov",
       "category": "theatre",
       "ages": [
         "all",
@@ -1707,7 +1742,7 @@
       "price": "от 10 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/692da53a806449a4a00460aa",
       "image": "https://img.entase.com/store/photos/2475/692da412b8fe1ac33307063e/692da412b8fe1ac33307063e_INXu_371x519.jpg?v=1764598802",
-      "description": "С участието на: Пук ВалериПетров\nВъзраст: 6+\nПродължителност: 60 мин.",
+      "description": "С участието на: Puk ValeriPetrov\nВъзраст: 6+\nПродължителност: 60 мин.",
       "source": "Entase"
     },
     {
@@ -1743,27 +1778,9 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "entase-6b1fb16eaf4c10ca5606cb72",
-      "title": "Мечо Пух",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-30T08:30:00.000Z",
-      "end": "2027-01-30T09:15:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a52f833daea58e740f9d6b",
-      "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
-      "description": "С участието на: КукленСпектакъл СпектакълЗаДеца СемеенСпектакъл Анна-Валерия ГостанянСценография Наталия Гочева Пламен Петков Стайко Стайков Мария Йорданова Димитър Николов - Шаблата Велизар Евтимов\nВъзраст: 5+\nПродължителност: 45 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "entase-6b210190727cb5b99f0fe5dd",
-      "title": "Пепеляшка",
-      "category": "puppet",
+      "title": "Cinderella",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1775,25 +1792,7 @@
       "price": "от 7 €",
       "url": "https://www.entase.com/@theaterchameleon/productions/6b21012aa71a05069a0df5cc",
       "image": "https://img.entase.com/store/photos/3286/6b2100bb798911c82b08e6d9/6b2100bb798911c82b08e6d9_o2gr_480x673.jpg?v=1797324987",
-      "description": "С участието на: Шарл Перо Приказка приказки КУКЛЕНТЕАТЪР КукленаПостановка КукленСпектакъл куклентеатързадеца ЗаДеца семейство СпекакълЗаДеца ТеатърЗаДеца\nВъзраст: 3+\nПродължителност: 40 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "entase-6b1fb16e005a3cd828053ccb",
-      "title": "Мечо Пух",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2027-01-30T09:45:00.000Z",
-      "end": "2027-01-30T10:30:00.000Z",
-      "venue": "ДКТ Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 6 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a52f833daea58e740f9d6b",
-      "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
-      "description": "С участието на: КукленСпектакъл СпектакълЗаДеца СемеенСпектакъл Анна-Валерия ГостанянСценография Наталия Гочева Пламен Петков Стайко Стайков Мария Йорданова Димитър Николов - Шаблата Велизар Евтимов\nВъзраст: 5+\nПродължителност: 45 мин.",
+      "description": "С участието на: SHarl Pero Prikazka prikazki KUKLENTEATaR KuklenaPostanovka KuklenSpektakal kuklenteatarzadetsa ZaDetsa semeystvo SpekakalZaDetsa TeatarZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
@@ -1813,27 +1812,9 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "entase-6b238a6a90581c4fcb08a1a1",
-      "title": "Приятели мои четат Мръсни приказки 18+",
-      "category": "theatre",
-      "ages": [
-        "18-40",
-        "40plus"
-      ],
-      "start": "2027-01-30T17:30:00.000Z",
-      "end": "2027-01-30T19:30:00.000Z",
-      "venue": "ELUM club",
-      "address": "бул. „Христо Ботев“ 82",
-      "price": "от 25 €",
-      "url": "https://www.entase.com/@kutiata/productions/6b238a2f2158a3d50504f0a9",
-      "image": "https://img.entase.com/store/photos/2822/6b238995374f0742ae0120df/6b238995374f0742ae0120df_wPtF_480x673.jpg?v=1797491093",
-      "description": "С участието на: ПощенскаКутияЗаПриказки Георги Блажев\nВъзраст: 18+\nПродължителност: 120 мин.",
-      "source": "Entase"
-    },
-    {
       "id": "entase-6b1fdd723bbada68510de3d8",
-      "title": "Невидимият Тонино",
-      "category": "puppet",
+      "title": "The Invisible Tonino",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1845,13 +1826,13 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65a51faf6b3a10bf7c03a30a",
       "image": "https://img.entase.com/store/photos/7479/65a51f6bfe118ed58306e97b/65a51f6bfe118ed58306e97b_3Pgk_371x519.jpg?v=1705320299",
-      "description": "С участието на: дете щастие КукленСпектакъл СемеенСпектакъл ДетскиСпектакъл Джани Родари Елица ПетковаСценография Ива Гикова Ивайло Николов Пламен Петков Велизар Евтимов Даниела Русева Димитър Николов - Шаблата Евдокия Енчева Елин Стоянова \nВъзраст: 5+\nПродължителност: 55 мин.",
+      "description": "С участието на: dete shtastie KuklenSpektakal SemeenSpektakal DetskiSpektakal Dzhani Rodari Elitsa PetkovaStsenografiya Iva Gikova Ivaylo Nikolov Plamen Petkov Velizar Evtimov Daniela Ruseva Dimitar Nikolov - SHablata Evdokiya Encheva Elin Stoyanova \nВъзраст: 5+\nПродължителност: 55 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b22bab9c3817b0b9102179b",
-      "title": "Смелите пчелички",
-      "category": "puppet",
+      "title": "The Brave Little Bees",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1863,13 +1844,13 @@
       "price": "от 7 €",
       "url": "https://www.entase.com/@theaterchameleon/productions/6b22ba7f516032716d0c8223",
       "image": "https://img.entase.com/store/photos/5411/6b22ba39c2001c1a9709f343/6b22ba39c2001c1a9709f343_r4o4_480x673.jpg?v=1797438009",
-      "description": "С участието на: Бояна Минковска Куклено КУКЛЕНТЕАТЪР кукленспекткъл КукленаПостановка куклентеатързадеца КукленСпектакъл ДЕЦА ЗаДеца ПиесаЗаДеца ПредставлениеЗаДеца\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "description": "С участието на: Boyana Minkovska Kukleno KUKLENTEATaR kuklenspektkal KuklenaPostanovka kuklenteatarzadetsa KuklenSpektakal DETSA ZaDetsa PiesaZaDetsa PredstavlenieZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b1fdd72d12ae8ed390c8307",
-      "title": "Невидимият Тонино",
-      "category": "puppet",
+      "title": "The Invisible Tonino",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -1881,12 +1862,12 @@
       "price": "от 6 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65a51faf6b3a10bf7c03a30a",
       "image": "https://img.entase.com/store/photos/7479/65a51f6bfe118ed58306e97b/65a51f6bfe118ed58306e97b_3Pgk_371x519.jpg?v=1705320299",
-      "description": "С участието на: дете щастие КукленСпектакъл СемеенСпектакъл ДетскиСпектакъл Джани Родари Елица ПетковаСценография Ива Гикова Ивайло Николов Пламен Петков Велизар Евтимов Даниела Русева Димитър Николов - Шаблата Евдокия Енчева Елин Стоянова \nВъзраст: 5+\nПродължителност: 55 мин.",
+      "description": "С участието на: dete shtastie KuklenSpektakal SemeenSpektakal DetskiSpektakal Dzhani Rodari Elitsa PetkovaStsenografiya Iva Gikova Ivaylo Nikolov Plamen Petkov Velizar Evtimov Daniela Ruseva Dimitar Nikolov - SHablata Evdokiya Encheva Elin Stoyanova \nВъзраст: 5+\nПродължителност: 55 мин.",
       "source": "Entase"
     },
     {
       "id": "entase-6b18fa3f6c1683c979024018",
-      "title": "Банкерът от Мумбай",
+      "title": "The Banker from Mumbai",
       "category": "theatre",
       "ages": [
         "all"
@@ -1898,7 +1879,7 @@
       "price": "от 20 €",
       "url": "https://www.entase.com/@theatrobg/productions/6aa9ad0b30a3c907920006cc",
       "image": "https://img.entase.com/store/photos/2105/6aa9a79be5f0b5d2b8029347/6aa9a79be5f0b5d2b8029347_zVxG_480x673.jpg?v=1789503387",
-      "description": "С участието на: Себастиан Тиери Михаил Билалов\nПродължителност: 90 мин.",
+      "description": "С участието на: Sebastian Tieri Mihail Bilalov\nПродължителност: 90 мин.",
       "source": "Entase"
     },
     {
@@ -1921,8 +1902,8 @@
     },
     {
       "id": "entase-6b1fddd0eca1f34fd504f847",
-      "title": "Кентървилският призрак",
-      "category": "puppet",
+      "title": "The Canterville Ghost",
+      "category": "theatre",
       "ages": [
         "all"
       ],
@@ -1933,7 +1914,7 @@
       "price": "от 10 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/6710efeecc15e99f5d011654",
       "image": "https://img.entase.com/store/photos/6433/671ba78696c4616466039ac6/671ba78696c4616466039ac6_sBqZ_371x519.jpg?v=1729865606",
-      "description": "С участието на: КукленСпектакъл СемеенСпектакъл КУКЛЕНТЕАТЪР Елица ПетковаСценография Ивайло Николов Ива Гикова Пламен Петков Стайко Стайков Елин Стоянова Велизар Евтимов Наталия Василева Ламбрети Колев Вилиана Димитрова Даниела Русева\nВъзраст: 10+\nПродължителност: 60 мин.",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal KUKLENTEATaR Elitsa PetkovaStsenografiya Ivaylo Nikolov Iva Gikova Plamen Petkov Stayko Staykov Elin Stoyanova Velizar Evtimov Nataliya Vasileva Lambreti Kolev Viliana Dimitrova Daniela Ruseva\nВъзраст: 10+\nПродължителност: 60 мин.",
       "source": "Entase"
     },
     {
@@ -1988,6 +1969,24 @@
       "source": "Songkick"
     },
     {
+      "id": "entase-6b1fde2bd12ae8ed390c8355",
+      "title": "Momo, or Life Ahead",
+      "category": "theatre",
+      "ages": [
+        "18-40",
+        "40plus"
+      ],
+      "start": "2027-02-11T17:00:00.000Z",
+      "end": "2027-02-11T18:10:00.000Z",
+      "venue": "Куклен театър Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 10 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/678e1386bb1a475dcd01e3cd",
+      "image": "https://img.entase.com/store/photos/4864/67bee42c70c1f45e2b02ca53/67bee42c70c1f45e2b02ca53_LQLH_371x519.jpg?v=1740563500",
+      "description": "С участието на: Monospektakal SpektakalZaVazrastni Dimitar Nikolov - SHablata\nВъзраст: 18+\nПродължителност: 70 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "opera-562-202721119",
       "title": "Симфоничен концерт",
       "category": "opera",
@@ -2002,24 +2001,6 @@
       "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/bca72520fe816ea9f7bcb433ae1ee1ed917195f6d4e02fe64c355e89d70c6925.jpeg&w=1500",
       "description": "Симфоничен концерт",
       "source": "Опера Пловдив"
-    },
-    {
-      "id": "entase-6b1fde2bd12ae8ed390c8355",
-      "title": "Момо или животът пред теб",
-      "category": "theatre",
-      "ages": [
-        "18-40",
-        "40plus"
-      ],
-      "start": "2027-02-11T17:00:00.000Z",
-      "end": "2027-02-11T18:10:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 10 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/678e1386bb1a475dcd01e3cd",
-      "image": "https://img.entase.com/store/photos/4864/67bee42c70c1f45e2b02ca53/67bee42c70c1f45e2b02ca53_LQLH_371x519.jpg?v=1740563500",
-      "description": "С участието на: Моноспектакъл СпектакълЗаВъзрастни Димитър Николов - Шаблата\nВъзраст: 18+\nПродължителност: 70 мин.",
-      "source": "Entase"
     },
     {
       "id": "sk-43554949",
@@ -2123,8 +2104,8 @@
     },
     {
       "id": "entase-6b1fde6305115cf75b0e6b45",
-      "title": "Малкият принц",
-      "category": "puppet",
+      "title": "The Little Prince",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -2136,7 +2117,7 @@
       "price": "от 10 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65a5343d744104fd990e7b22",
       "image": "https://img.entase.com/store/photos/9515/65a5341aeea78c034d07c0bd/65a5341aeea78c034d07c0bd_wdMy_371x519.jpg?v=1705325594",
-      "description": "С участието на: Стоян Дойчев Живко Джуранов Вилиана Димитрова Наталия Василева СемеенСпектакъл КУКЛЕНТЕАТЪР Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
+      "description": "С участието на: Stoyan Doychev ZHivko Dzhuranov Viliana Dimitrova Nataliya Vasileva SemeenSpektakal KUKLENTEATaR Plovdiv\nВъзраст: 6+\nПродължителност: 60 мин.",
       "source": "Entase"
     },
     {
@@ -2204,8 +2185,8 @@
     },
     {
       "id": "entase-6b1fdecdd617551b42068d0b",
-      "title": "По ръба на небето",
-      "category": "puppet",
+      "title": "On the Edge of the Sky",
+      "category": "theatre",
       "ages": [
         "all",
         "under18"
@@ -2217,7 +2198,7 @@
       "price": "от 10 €",
       "url": "https://www.entase.com/@dktplovdiv/productions/65cb88147e3ecde6970e11f7",
       "image": "https://img.entase.com/store/photos/4829/65e1d248a62dce981d085d3c/65e1d248a62dce981d085d3c_fWHg_371x519.jpg?v=1709298248",
-      "description": "С участието на: КукленСпектакъл СемеенСпектакъл мюзикъл Ина Божидарова Веселка КунчеваРежисьор Веселка Кунчева Мариета Голомехова Христо Намлиев Явор Кунчев Живко Джуранов Елин Стоянова Мария Павлова Наталия Василева Стайко Стайков Велизар Евтимов Мария Йорданова\nВъзраст: 6+\nПродължителност: 80 мин.",
+      "description": "С участието на: KuklenSpektakal SemeenSpektakal myuzikal Ina Bozhidarova Veselka KunchevaRezhisyor Veselka Kuncheva Marieta Golomehova Hristo Namliev YAvor Kunchev ZHivko Dzhuranov Elin Stoyanova Mariya Pavlova Nataliya Vasileva Stayko Staykov Velizar Evtimov Mariya Yordanova\nВъзраст: 6+\nПродължителност: 80 мин.",
       "source": "Entase"
     },
     {
