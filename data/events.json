@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T12:27:36.858Z",
+  "generatedAt": "2026-12-26T22:50:21.171Z",
   "demo": false,
-  "count": 164,
+  "count": 156,
   "events": [
     {
       "id": "vp-16124",
@@ -86,320 +86,6 @@
       "url": "https://opoznaiplovdiv.bg/listing/sabitiya-na-amtii-prof-asen-diamandiev-plovdiv-vhod-svoboden-5/",
       "image": "https://opoznaiplovdiv.bg/wp-content/uploads/listing-uploads/logo/2026/12/14.12-1-768x1086.jpg",
       "source": "Опознай Пловдив"
-    },
-    {
-      "id": "op-19414",
-      "title": "Коледен базар „Душата на Коледа“ в Капана",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-16T22:00:00.000Z",
-      "end": "2026-12-27T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Капана",
-      "url": "https://opoznaiplovdiv.bg/listing/koleden-bazar-dushata-na-koleda-v-kapana-4-12-27-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/koleden-bazar-„dushata-na-koleda-v-kapana-4.12-27.12.2026-768x432.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
-      "id": "pp-510-202612171800",
-      "title": "Коледата на Пин и Поли",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-17T16:00:00.000Z",
-      "end": "2026-12-17T19:00:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
-      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "vp-16113-20",
-      "title": "Влюбеният дирижабъл",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-17T17:00:00.000Z",
-      "end": "2026-12-17T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/vlubeniqt-dirijabal",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "по стихове и спомени от и за Иван Методиев, Добромир Тонев, Миряна Башева и Гриша Трифонов",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "entase-6afd55ab6ed8e5f3300b836e",
-      "title": "The Happy Prince",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T16:00:00.000Z",
-      "end": "2026-12-18T16:35:00.000Z",
-      "venue": "ул. „Екзарх Йосиф“ 16",
-      "address": "ул. „Екзарх Йосиф“ 16",
-      "price": "Безплатно",
-      "url": "https://www.entase.com/@theaterchameleon/productions/6afd55756ed8e5f3300b8362",
-      "image": "https://img.entase.com/store/photos/1854/6afd552bd970bec53a037575/6afd552bd970bec53a037575_OhWs_480x673.jpg?v=1794987307",
-      "description": "С участието на: Oskar Uayld Detsata ZaDetsa zadetsa TeatarZaDetsa\nПродължителност: 35 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "vp-16113-21",
-      "title": "Английски прозорец",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/angliiski-prozorec",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Рей Куни",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-22",
-      "title": "Нирвана",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Камерна зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/nirvana",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "от Константин Илиев",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16112-6",
-      "title": "Семирамида",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T17:00:00.000Z",
-      "end": "2026-12-18T20:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=552",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Опера – премиера",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "bilet-8966",
-      "title": "No More Many More live at Rock Bar Download",
-      "category": "party",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T19:00:00.000Z",
-      "end": "2026-12-18T22:00:00.000Z",
-      "venue": "Rock Bar Download",
-      "address": "ул. \"Лейди Странгфорд\" 5, 4000 Пловдив, 4000 Пловдив, Пловдив",
-      "price": "21.99 EUR",
-      "organizer": "Радула 24 ЕООД",
-      "url": "https://bilet.bg/bg/events/no-more-many-more-live-at-rock-bar-download-8966",
-      "image": "https://panel.bilet.bg/media/events/3c4a8cee1c3471a123ca0b25aff3a71d.png",
-      "description": "NO MORE MANY MORE е българска алтернативна рок група, създадена през 2013 г. Стилът на бандата съчетава алтернативен рок, хип-хоп и съвременно звучене, а характерните вокали преминават от мелодично пеене и речитатив до мощни, агресивни партии. Текстовете на български език са пряко отражение на реалния живот, личните избори и света около нас. След повече от десетилетие на сцена NO MORE MANY MORE продължава да развива собствен разпознаваем звук, без да се ограничава в рамките на един жанр. NO MORE MANY MORE са: Методи Кръстев - вокал, китара Радослав Гергов - вокал Камен Александров - китара Гриша Георгиев - бас Владимир Иванов - барабани За да осигурите своето място ви препоръчваме предварителна покупка на билети тъй като местата са ограничени ! Деца под 18 годишна възраст ще се допускат само с декларации!",
-      "source": "bilet.bg"
-    },
-    {
-      "id": "op-19412",
-      "title": "Светлина и надежда",
-      "category": "other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-18T22:00:00.000Z",
-      "end": "2026-12-19T21:59:00.000Z",
-      "allDay": true,
-      "venue": "Стария град",
-      "address": "Стария град",
-      "url": "https://opoznaiplovdiv.bg/listing/svetlina-i-nadezhda-v-stariya-grad-02-12-19-12-2026/",
-      "image": "https://opoznaiplovdiv.bg/wp-content/uploads/2026/12/„svetlina-i-nadezhda-v-stariya-grad-02.12-19.12.2026-768x510.webp",
-      "source": "Опознай Пловдив"
-    },
-    {
-      "id": "spk-8627",
-      "title": "Откриване на сезон 2026/2027",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T07:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "venue": "Бъндеришка поляна - ски-зона Банско пл. Никола Вапцаров, Пловдив",
-      "address": "Бъндеришка поляна - ски-зона Банско",
-      "organizer": "ЮЛЕН АД и Община Банско",
-      "url": "https://sportenkalendar.bg/sybitie/otkrivane-na-sezon-2026-2027-8627",
-      "image": "https://sportenkalendar.bg//uploads/events/bansko-open-26-27-programa-6b24de48b98f0535624298.jpg",
-      "description": "На 19 декември Курорт №1 на Балканите дава старт на новия зимен сезон, с ден, изпълнен със спорт, забавления и музика.\n\nПрограмата започва в 09:30 ч. на Бъндеришка поляна с регистрация за игрите „Влез в отбора на шампиона“ и „Ловци на съкровища“.\n\nВ 11:00 ч. е стартът на първото състезание, а от 12:00 ч. предстоят масово спускане със ски звездите Дейв Райдър и Марк Жирардели и децата от ски училище „Юлен“, както и музикална програма с DJ Alexandros Traw и Anastasis Voukis Percussion Show.В 13:00 ч. започва играта „Ловци на съкровища“, последвана от награждаването на победителите.\n\nПразникът продължава в центъра на Банско. От 17:30 ч. на площад „Никола Вапцаров“ ще се състои кулинарното представяне „Уникално Банско“, посветено на традиционната местна кухня, а в 18:00 ч. е официалното откриване на сезона.\nВечерта ще завърши с фолклорен спектакъл на самодейците към Народно читалище „Никола ",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "spk-8591",
-      "title": "ДЕТСКИ КОЛЕДЕН ПРАЗНИК ПО БАДМИНТОН",
-      "category": "sport-other",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T08:00:00.000Z",
-      "end": "2026-12-19T10:00:00.000Z",
-      "venue": "Спортна зала \"Берое\", Пловдив",
-      "address": "Градска спортна зала , ул.&quot;Цар Иван Шишман&quot; № 60 Стара Загора България, Стара Загора",
-      "organizer": "СК &quot;Бадминтон Стара Загора&quot;, Община Стара Загора",
-      "url": "https://sportenkalendar.bg/sybitie/detski-koleden-praznik-po-badminton-8591",
-      "image": "https://sportenkalendar.bg//uploads/events/img-0046-6b11732619d70516127295.jpg",
-      "description": "На 19 декември /събота/ ще се проведе ежегоден Коледен детски празник по бадминтон. На него умения ще покажат близо 60 малки състезатели на възраст от 5 до 12 години. Състезателната част ще премине под формата на забавни игри, които целят да приобщят децата към спорта.",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "pp-510-202612191030",
-      "title": "Коледата на Пин и Поли",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-19T08:30:00.000Z",
-      "end": "2026-12-19T11:30:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
-      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "spk-/sybitie/tepe-dzambore-maraton",
-      "title": "Тепе Джамборе - маратон",
-      "category": "running",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T12:00:00.000Z",
-      "venue": "Международен панаир Пловдив Коледния базар „Капана“, Пловдив",
-      "address": "бул. &quot;Цар Борис III Обединител&quot; 37 Пловдив България, Коледния базар „Капана“",
-      "url": "https://sportenkalendar.bg/sybitie/tepe-dzambore-maraton",
-      "image": "https://sportenkalendar.bg//uploads/events/935988151-2631627653984255-2051511783973229635-n-6b255f3944b0a024885133.jpg",
-      "description": "На 19 декември се събираме на Коледния базар „Капана“, в пространството над ул. „Гладстон“.\n\nСтартът е в 11:00 ч., затова ви молим да бъдете на място малко по-рано.\n\nПърви ще стартират най-малките участници, а след тяхното завръщане потегляме и с големите.\n\nЩе бягаме спокойно, ще се изчакваме и ще се наслаждаваме на празничния Пловдив. Коледният крос няма състезателен характер, никой не гони време, класиране или рекорди.\n\nНяколко важни указания:\n\nДвижим се заедно, без да се отделяме от групата или да спираме без необходимост.\n\nСледваме указанията на организаторите и органите на реда, които ще съдействат за безопасното ни придвижване.\n\nБъдем особено внимателни по Главната, в Стария град и при пресичането на улици.\n\nИзчакваме се, съобразяваме се с пешеходците и уважаваме останалите участници.\n\nВсеки носи лична отговорност за поведението си и се грижи за собствената си безопасност и тази на",
-      "source": "Спортен календар"
-    },
-    {
-      "id": "entase-6af4bc6e4c7053393b045322",
-      "title": "What Is Christmas?",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-19T09:00:00.000Z",
-      "end": "2026-12-19T09:35:00.000Z",
-      "venue": "ул. „Екзарх Йосиф“ 16",
-      "address": "ул. „Екзарх Йосиф“ 16",
-      "price": "от 7 €",
-      "url": "https://www.entase.com/@theaterchameleon/productions/6af1c0465172762b200b2223",
-      "image": "https://img.entase.com/store/photos/9921/6af1bd36bb1e9bb8ac0a4db9/6af1bd36bb1e9bb8ac0a4db9_3Htl_480x673.jpg?v=1794227510",
-      "description": "С участието на: mumintroli koleda detskopredstavlenie Kukleno KUKLENTEATaR kuklenspektkal TeatarZaDetsa SpektakalZaDetsa SemeenSpektakal PredstavlenieZaDetsa DyadoKoleda veselazimazadetsata\nВъзраст: 3+\nПродължителност: 35 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "pp-510-202612191145",
-      "title": "Коледата на Пин и Поли",
-      "category": "puppet",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-19T09:45:00.000Z",
-      "end": "2026-12-19T12:45:00.000Z",
-      "venue": "Държавен куклен театър Пловдив",
-      "address": "ул. „Христо Г. Данов“ 14",
-      "url": "https://pptheatre.com/bg/plays/p/510-%D0%BA%D0%BE%D0%BB%D0%B5%D0%B4%D0%B0%D1%82%D0%B0-%D0%BD%D0%B0-%D0%BF%D0%B8%D0%BD-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B8",
-      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_510/small_grid-pin-i-poli.jpg?f=108861",
-      "description": "Подходящо за 3+ г.\n„Щом мечтата е голяма – тя стига за двама!”",
-      "source": "Куклен театър Пловдив"
-    },
-    {
-      "id": "entase-6afd7c0fdb390e4eff0b0f05",
-      "title": "Pin and Polly’s Christmas",
-      "category": "theatre",
-      "ages": [
-        "all",
-        "under18"
-      ],
-      "start": "2026-12-19T09:45:00.000Z",
-      "end": "2026-12-19T10:20:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 7 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/673c9d370cf1fb2d0b0639b4",
-      "image": "https://img.entase.com/store/photos/3259/674ddb9fbe136997190ce22f/674ddb9fbe136997190ce22f_QV50_371x519.jpg?v=1733155743",
-      "description": "С участието на: KuklenSpektakal ZaDetsata DetskiSpektakal KUKLENTEATaR SpektakalZaDetsa Evelina Kyosovska Virzhiniya Petkova Plamen Mirchev-Mirona Andrey Ivanov Lambreti Kolev Elin Stoyanova\nВъзраст: 3+\nПродължителност: 35 мин.",
-      "source": "Entase"
-    },
-    {
-      "id": "vp-16112-7",
-      "title": "Лепило за брада",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T15:00:00.000Z",
-      "end": "2026-12-19T18:00:00.000Z",
-      "venue": "Дом на културата „Борис Христов“",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=514",
-      "image": "https://www.visitplovdiv.com/sites/default/files/615868393_1438573887631507_7134188443181417681_n.jpg",
-      "description": "Мюзикъл за деца",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "vp-16113-23",
-      "title": "Коприна",
-      "category": "theatre",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T17:00:00.000Z",
-      "end": "2026-12-19T20:00:00.000Z",
-      "venue": "Драматичен театър Пловдив – Голяма зала",
-      "organizer": "Драматичен театър – Пловдив",
-      "url": "https://dtp.bg/show/koprina",
-      "image": "https://www.visitplovdiv.com/sites/default/files/Screenshot%202026-11-11%20124238.png",
-      "description": "по Алесандро Барико",
-      "source": "Visit Plovdiv"
-    },
-    {
-      "id": "fever-625832",
-      "title": "Candlelight: Коледна класика",
-      "category": "classical",
-      "ages": [
-        "all"
-      ],
-      "start": "2026-12-19T19:00:00.000Z",
-      "end": "2026-12-19T22:00:00.000Z",
-      "venue": "Военен клуб - Пловдив",
-      "price": "от 45 €",
-      "url": "https://feverup.com/m/625832",
-      "image": "https://applications-media.feverup.com/image/upload/f_auto,w_308,h_308,q_auto:good,c_fill,g_north/fever2/plan/photo/fe5444ee-3f93-11f0-a5a4-6ee326aa2bcb.jpg",
-      "source": "Fever"
     },
     {
       "id": "spk-8614",
@@ -1016,21 +702,22 @@
       "source": "Visit Plovdiv"
     },
     {
-      "id": "entase-6b1fa94b139e2f8dfe0e5822",
-      "title": "The Queen of Spades",
-      "category": "theatre",
+      "id": "pp-127-20271141900",
+      "title": "Дама Пика",
+      "category": "puppet",
       "ages": [
-        "all"
+        "under18",
+        "18-40",
+        "40plus"
       ],
       "start": "2027-01-14T17:00:00.000Z",
-      "end": "2027-01-14T18:10:00.000Z",
-      "venue": "Куклен театър Пловдив",
-      "address": "ул. \"Христо Г. Данов\" 14",
-      "price": "от 10 €",
-      "url": "https://www.entase.com/@dktplovdiv/productions/65a516ae3daea58e740f9cef",
-      "image": "https://img.entase.com/store/photos/4271/65a51694fe118ed58306e979/65a51694fe118ed58306e979_RL5p_371x519.jpg?v=1705318036",
-      "description": "С участието на: shtastie lyubov vlast IGRA zhelaniyata strast SpektakalZaVazrastni KuklenSpektakal Nagradi Pushkin Ina Bozhidarova Veselka Kuncheva Marieta Golomehova Hristo Namliev Stefan Vitanov Plamen Dimov Poli Hristova Mariya Pavlova Elin Stoyanova ZHivko Dzhuranov Velizar Evtimov Nataliya Vasileva Evdokiya Encheva Andrey Ivanov Eva Danailova/  Aleksandar Karamanov Viliana Dimitrova\nВъзраст: 14+\nПродължителност: 70 мин.",
-      "source": "Entase"
+      "end": "2027-01-14T20:00:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/127-%D0%B4%D0%B0%D0%BC%D0%B0-%D0%BF%D0%B8%D0%BA%D0%B0",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_127/small_Untitled%20design.jpg?f=46289",
+      "description": "Подходящо за 14+ г.\nИграта на карти или играта на съдбата. Играта, в която жадуваме да спечелим и да се домогнем до щастие, любов, реализация, власт..",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "vp-16138-3",
@@ -1083,6 +770,39 @@
       "source": "Entase"
     },
     {
+      "id": "spk-/sybitie/svetovnata-kupa-po-alpijski-snoubord",
+      "title": "Световната купа по алпийски сноуборд",
+      "category": "sport-other",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-01-16T08:00:00.000Z",
+      "end": "2027-01-17T01:00:00.000Z",
+      "venue": "Бъндеришка поляна, Пловдив",
+      "address": "Банско България, Банско",
+      "url": "https://sportenkalendar.bg/sybitie/svetovnata-kupa-po-alpijski-snoubord",
+      "image": "https://sportenkalendar.bg//uploads/events/1793985734-tervel-ride-6b2d4d2d995ca716956337.jpg",
+      "description": "На 16 и 17 януари 2027 г. най-добрите състезатели в света ще се съберат под връх Тодорка за два дни, изпълнени със скорост, адреналин и оспорвани битки.\nБанско отново ще бъде в центъра на световния зимен спорт, посрещайки състезатели, фенове и гости от цял свят.\nЗапазете датите и станете част от емоцията!",
+      "source": "Спортен календар"
+    },
+    {
+      "id": "pp-42-20271161030",
+      "title": "Дядовата ръкавичка",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-16T08:30:00.000Z",
+      "end": "2027-01-16T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/42-%D0%B4%D1%8F%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%B0%D0%B2%D0%B8%D1%87%D0%BA%D0%B0",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_42/small_Untitled%20design(9).jpg?f=80338",
+      "description": "Подходящо за 3+ г.\nЛюбимите актьори разказват любимата приказка за животните, които намират дом в една... ръкавичка!",
+      "source": "Куклен театър Пловдив"
+    },
+    {
       "id": "entase-6b1fad78dad584b0d0011503",
       "title": "Grandpa’s Mitten",
       "category": "theatre",
@@ -1099,6 +819,23 @@
       "image": "https://img.entase.com/store/photos/9993/67125c634b4cd15b62086f84/67125c634b4cd15b62086f84_y895_371x519.jpg?v=1729256547",
       "description": "С участието на: KuklenSpektakal SemeenSpektakal DetskiSpektakal Dimitar Nikolov - SHablata Mariya Yordanova Viliana Dimitrova\nВъзраст: 3+\nПродължителност: 40 мин.",
       "source": "Entase"
+    },
+    {
+      "id": "pp-42-20271161145",
+      "title": "Дядовата ръкавичка",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-16T09:45:00.000Z",
+      "end": "2027-01-16T12:45:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/42-%D0%B4%D1%8F%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B0-%D1%80%D1%8A%D0%BA%D0%B0%D0%B2%D0%B8%D1%87%D0%BA%D0%B0",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_42/small_Untitled%20design(9).jpg?f=80338",
+      "description": "Подходящо за 3+ г.\nЛюбимите актьори разказват любимата приказка за животните, които намират дом в една... ръкавичка!",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "entase-6b1fad794bdef7221905e11f",
@@ -1165,6 +902,23 @@
       "source": "Fever"
     },
     {
+      "id": "pp-691-20271171030",
+      "title": "Принцесата и граховото зърно",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-17T08:30:00.000Z",
+      "end": "2027-01-17T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/691-princesata-i-grahovoto-zyrno",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_691/small_960x639.jpg?f=310796",
+      "description": "Подходящо за 3+ г.\nЕдна приказна история за мечтите, любовта и смелостта да следваш сърцето си – с много въображение, хумор и щипка звезден прах.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
       "id": "entase-6b1faee5f8fd658c6c0b2d5c",
       "title": "The Princess and the Pea",
       "category": "theatre",
@@ -1199,6 +953,23 @@
       "image": "https://img.entase.com/store/photos/3363/6ad22fa02169d448d102200b/6ad22fa02169d448d102200b_2LaX_480x673.jpg?v=1792159648",
       "description": "С участието на: Hans Kristian Andersen Yohan Sebastian Bah Prikazka MuzikalnaPrikazka kukli KUKLENTEATaR PREDSTAVLENIE PredstavlenieZaDetsa kuklenteatarzadetsa Semeen PredstavelenieZaMalkiIGolemi SemeenSpektakal TeatarHameleon ZaDetsa KuklenaPostanovka\nВъзраст: 4+\nПродължителност: 40 мин.",
       "source": "Entase"
+    },
+    {
+      "id": "pp-691-20271171145",
+      "title": "Принцесата и граховото зърно",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-17T09:45:00.000Z",
+      "end": "2027-01-17T12:45:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/691-princesata-i-grahovoto-zyrno",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_691/small_960x639.jpg?f=310796",
+      "description": "Подходящо за 3+ г.\nЕдна приказна история за мечтите, любовта и смелостта да следваш сърцето си – с много въображение, хумор и щипка звезден прах.",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "entase-6b1faee622fc29fd870c166a",
@@ -1379,6 +1150,23 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "pp-34-20271211900",
+      "title": "Малкият принц",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-21T17:00:00.000Z",
+      "end": "2027-01-21T20:00:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/34-%D0%BC%D0%B0%D0%BB%D0%BA%D0%B8%D1%8F%D1%82-%D0%BF%D1%80%D0%B8%D0%BD%D1%86",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_34/small_Untitled%20design.jpg?f=64712",
+      "description": "Подходящо за 6+ г.\nСпектакъл за възрастни с деца.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
       "id": "entase-6b1faf921c6383486b02f3f6",
       "title": "The Little Prince",
       "category": "theatre",
@@ -1462,6 +1250,23 @@
       "source": "bilet.bg"
     },
     {
+      "id": "pp-513-20271231030",
+      "title": "Доктор Дулитъл",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-23T08:30:00.000Z",
+      "end": "2027-01-23T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/513-doctor-dolittle",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_513/small_grid-dulitul-a.jpg?f=94921",
+      "description": "Подходящо за 6+ г.\nПриключение, изпълнено с хумор, което напомня, че за да разберем другите, първо трябва да се научим да слушаме.",
+      "source": "Куклен театър Пловдив"
+    },
+    {
       "id": "entase-6b1fafe6ecad9f7f820c9a0b",
       "title": "Doctor Dolittle",
       "category": "theatre",
@@ -1496,6 +1301,23 @@
       "image": "https://img.entase.com/store/photos/8099/6b23023cfbcd1da6380f3ee9/6b23023cfbcd1da6380f3ee9_AE8H_480x673.jpg?v=1797456444",
       "description": "С участието на: narodni prikazki TEATaR kuklen KuklenaPostanovka KuklenSpektakal KUKLENTEATaR kuklenteatarzadetsa DetskiTeatar kuklenspektkal TeatarHameleon TeatarZaDetsa\nВъзраст: 3+\nПродължителност: 45 мин.",
       "source": "Entase"
+    },
+    {
+      "id": "pp-513-20271231145",
+      "title": "Доктор Дулитъл",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-23T09:45:00.000Z",
+      "end": "2027-01-23T12:45:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/513-doctor-dolittle",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_513/small_grid-dulitul-a.jpg?f=94921",
+      "description": "Подходящо за 6+ г.\nПриключение, изпълнено с хумор, което напомня, че за да разберем другите, първо трябва да се научим да слушаме.",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "entase-6b1fafe61c6383486b02f3fc",
@@ -1546,6 +1368,23 @@
       "image": "https://www.visitplovdiv.com/sites/default/files/656454768_1358600072969410_4959590982373355790_n.jpg",
       "description": "авторски спектакъл на Камен Донев",
       "source": "Visit Plovdiv"
+    },
+    {
+      "id": "pp-432-20271241030",
+      "title": "Храбрият дървар",
+      "category": "puppet",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-24T08:30:00.000Z",
+      "end": "2027-01-24T11:30:00.000Z",
+      "venue": "Държавен куклен театър Пловдив",
+      "address": "ул. „Христо Г. Данов“ 14",
+      "url": "https://pptheatre.com/bg/plays/p/432-%D1%85%D1%80%D0%B0%D0%B1%D1%80%D0%B8%D1%8F%D1%82-%D0%B4%D1%8A%D1%80%D0%B2%D0%B0%D1%80",
+      "image": "https://pptheatre.com/data/kimo_images/kimo_grid2_image_unit_432/small_grid_durvar.jpg?f=101155",
+      "description": "Подходящо за 3+ г.\nСъвременна приказка с неочакван, храбър герой",
+      "source": "Куклен театър Пловдив"
     },
     {
       "id": "entase-6b1fb06aecad9f7f820c9a30",
@@ -1778,6 +1617,24 @@
       "source": "Visit Plovdiv"
     },
     {
+      "id": "entase-6b1fb16eaf4c10ca5606cb72",
+      "title": "Winnie-the-Pooh",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-30T08:30:00.000Z",
+      "end": "2027-01-30T09:15:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/65a52f833daea58e740f9d6b",
+      "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
+      "description": "С участието на: KuklenSpektakal SpektakalZaDetsa SemeenSpektakal Anna-Valeriya GostanyanStsenografiya Nataliya Gocheva Plamen Petkov Stayko Staykov Mariya Yordanova Dimitar Nikolov - SHablata Velizar Evtimov\nВъзраст: 5+\nПродължителност: 45 мин.",
+      "source": "Entase"
+    },
+    {
       "id": "entase-6b210190727cb5b99f0fe5dd",
       "title": "Cinderella",
       "category": "theatre",
@@ -1793,6 +1650,24 @@
       "url": "https://www.entase.com/@theaterchameleon/productions/6b21012aa71a05069a0df5cc",
       "image": "https://img.entase.com/store/photos/3286/6b2100bb798911c82b08e6d9/6b2100bb798911c82b08e6d9_o2gr_480x673.jpg?v=1797324987",
       "description": "С участието на: SHarl Pero Prikazka prikazki KUKLENTEATaR KuklenaPostanovka KuklenSpektakal kuklenteatarzadetsa ZaDetsa semeystvo SpekakalZaDetsa TeatarZaDetsa\nВъзраст: 3+\nПродължителност: 40 мин.",
+      "source": "Entase"
+    },
+    {
+      "id": "entase-6b1fb16e005a3cd828053ccb",
+      "title": "Winnie-the-Pooh",
+      "category": "theatre",
+      "ages": [
+        "all",
+        "under18"
+      ],
+      "start": "2027-01-30T09:45:00.000Z",
+      "end": "2027-01-30T10:30:00.000Z",
+      "venue": "ДКТ Пловдив",
+      "address": "ул. \"Христо Г. Данов\" 14",
+      "price": "от 6 €",
+      "url": "https://www.entase.com/@dktplovdiv/productions/65a52f833daea58e740f9d6b",
+      "image": "https://img.entase.com/store/photos/5534/65a52f73eea78c034d07c0ba/65a52f73eea78c034d07c0ba_kMmh_371x519.jpg?v=1705324403",
+      "description": "С участието на: KuklenSpektakal SpektakalZaDetsa SemeenSpektakal Anna-Valeriya GostanyanStsenografiya Nataliya Gocheva Plamen Petkov Stayko Staykov Mariya Yordanova Dimitar Nikolov - SHablata Velizar Evtimov\nВъзраст: 5+\nПродължителност: 45 мин.",
       "source": "Entase"
     },
     {
@@ -1969,6 +1844,22 @@
       "source": "Songkick"
     },
     {
+      "id": "opera-562-202721119",
+      "title": "Симфоничен концерт",
+      "category": "opera",
+      "ages": [
+        "all"
+      ],
+      "start": "2027-02-11T17:00:00.000Z",
+      "end": "2027-02-11T20:00:00.000Z",
+      "venue": "Дом на културата \"Борис Христов\"",
+      "organizer": "Държавна опера Пловдив",
+      "url": "https://operaplovdiv.bg/bg/performance/details?id=562",
+      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/bca72520fe816ea9f7bcb433ae1ee1ed917195f6d4e02fe64c355e89d70c6925.jpeg&w=1500",
+      "description": "Симфоничен концерт",
+      "source": "Опера Пловдив"
+    },
+    {
       "id": "entase-6b1fde2bd12ae8ed390c8355",
       "title": "Momo, or Life Ahead",
       "category": "theatre",
@@ -1985,22 +1876,6 @@
       "image": "https://img.entase.com/store/photos/4864/67bee42c70c1f45e2b02ca53/67bee42c70c1f45e2b02ca53_LQLH_371x519.jpg?v=1740563500",
       "description": "С участието на: Monospektakal SpektakalZaVazrastni Dimitar Nikolov - SHablata\nВъзраст: 18+\nПродължителност: 70 мин.",
       "source": "Entase"
-    },
-    {
-      "id": "opera-562-202721119",
-      "title": "Симфоничен концерт",
-      "category": "opera",
-      "ages": [
-        "all"
-      ],
-      "start": "2027-02-11T17:00:00.000Z",
-      "end": "2027-02-11T20:00:00.000Z",
-      "venue": "Дом на културата \"Борис Христов\"",
-      "organizer": "Държавна опера Пловдив",
-      "url": "https://operaplovdiv.bg/bg/performance/details?id=562",
-      "image": "https://operaplovdiv.bg/timthumb.php?src=/media/images/bca72520fe816ea9f7bcb433ae1ee1ed917195f6d4e02fe64c355e89d70c6925.jpeg&w=1500",
-      "description": "Симфоничен концерт",
-      "source": "Опера Пловдив"
     },
     {
       "id": "sk-43554949",
